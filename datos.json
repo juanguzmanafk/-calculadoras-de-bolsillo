@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T22:28:23-03:00",
+  "actualizado": "2026-11-28T22:26:36-03:00",
   "dolar": {
     "oficial": {
       "compra": 1575,
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1605
     },
-    "fuente": "dolarapi.com, 27/11/2026"
+    "fuente": "dolarapi.com, 28/11/2026"
   },
   "riesgoPais": {
-    "valor": 1067,
-    "fuente": "JP Morgan vía argentinadatos.com, 27/11/2026"
+    "valor": 960,
+    "fuente": "JP Morgan vía argentinadatos.com, 28/11/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 27/11/2026"
+    "fuente": "BCRA vía argentinadatos.com, 28/11/2026"
   },
   "noticias": [
     {
-      "titulo": "Cayó fuerte el riesgo país de la Argentina y se acomodó debajo de los 1.000 puntos",
+      "titulo": "Dólar blue: a cuánto cotizan hoy en Mendoza 28 noviembre 2026",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUxNRzdua2tpNnBlMnFrM3A3ZW9iQk5VcWJwY1ZSZmhJUHI4bW1HRU00bHJzT0RmNHAybXVQUVh0MURfZ1V3WUFHdDBJR1ZMTWlhdWRKTHdTeFFvX19Ia2tETFE2ZDZ1NUg5OTFiMlRUOWhQNThYejJMclppdnZZMUlac2tDSUxLUmpsMi1jenIzNmJyUUpkeTVmdVZDRGxKOFBtNVcxelhNekxlZ2x6RzRKbW82NnhrbW43Nld2M2YyRFnSAd4BQVVfeXFMTVVlY2tRN0hPTGFiUkxkd1RaRVFiNkNKQ1VFV2poR1VkUTk5MUtzVHVPMWxsZmZjUVVleGxKSjJKRUhGaWxsU242NUlQOERUYkJBczlnaUM4UlY3R0U0enhIWUhlaUhBTXhBX3gteVdoRTdDa3IwUV9mcEliMjROOFFpUnhZR285aDVDNS1tS202Um9XMVZ0RWVfUmpjVEdtTExqeUdBWWR2T3VyMkZJbnlQdE9waFVVQlh6SEZPN0lpcWhQQ05jd0VvWXlnODFGcV9TOGlUbFRJeXI5bmlR?oc=5"
+      "fuente": "Infocampo",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTZQcGR4M1gyZjJRWFppbGQ2aXFid29FRzgzRUllb2FRX1FWRFc5SEZyVHlBdjl5eFlzUDk5cUNWTzBvaWdMeVFwUE9rXzdua1VTTTdZdHNhbWFaek1YTHJiVjB0dGVZUjFZeVNKLVZuVVhXUmwwWlMyTlU2S3VmQnR0dkgxQXJ0eWhWRVlBUGlVUk0?oc=5"
     },
     {
-      "titulo": "RDEco: qué alternativas tiene la Argentina ante la falta de financiamiento externo",
+      "titulo": "Salarios en Argentina: cuánto recuperaron frente a la inflación y por qué crece la preocupación por los costos",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Perfil",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUJsSVJVTlZ0SHBRYmVqZElOOTFYX0d3TTVxTklwcFhwTTFtSDAxZEVpajVLcXNtWENjU2hhT3FmcTNwdjVKLUFXam45LXJjZnFQMVNVYmxteXpXMElvd0EwWWJob0gzTW5zVEdvN1Jxbi0wdGptUndNcC1SUUQwMThydUdBWTFOYWc5UF9Mb2s5YUhDV1o0WjRZV250OU5mRTVPbnRUWGpxenU1dWtOS1NTWUlrM1FZdHdsaGxmTm1GN3hyNERB?oc=5"
+      "fuente": "Filo News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2pMWmFDSUZBX3ZhNkt1cFZWdWE2Zk1kZ2d1Ukp1M05Sbk12SnRaMVIyc2d6WVhBclJzVG9QZmhsZzdFWExZMVN1dDlheEhPSVFmU3MtdkgzcmszampSR3h1NjNnU2tzOWVYNnpiSDRmSDI3WE5STFhQd3pBb0JWVFFCeU04NDhmcjVZUzNQZUdQRUN5dVRNQzlTYmtMNWRXOGdWbTVOTnFJeWp4ZDhtTGVvSS1JOGtDOTdQajNTQW1iOWp0VDR0OTlnMTQydXVWYWUzbGNCRks4eHd5RkwxT3hZaWc?oc=5"
     },
     {
-      "titulo": "Cierre de semana para los mercados: cayó el riesgo país y el dólar se mantuvo",
+      "titulo": "Mayor riesgo país, caída de la industria, inflación en alza y un dólar más alto, así arrancó el cuarto trimestre en Argentina",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Diario El Día de La Plata",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmc3SFlmeklleDRyaHRoWWhhMHNMQVpDM0tieXczRHhuTWdRZVB5cVRSTnp4bHc0SG5mVF9mcFVfZm5POFpjNmx3ckEzZ0hjUG9ZdWdQZWZXUENwWnZQUU8tVzZLbUdyYXcyU3hZblphV3hsZ19vdFBFdmZyV2N6NldybVBrOFVUTUdmMEZCcnhaRmtXYUpTVy1HYS1tRUFDM3lFb0hSbVdrMEFDN2VCSGhKcjNkTWNjaU9ib0Q3a1JhM1pPWlE?oc=5"
+      "fuente": "Aire de Santa Fe",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZFVNWEYzTkxKZ2hVYzFaV29yMERJeTl1OHE0bXRYWGdCalRjX2VnUldpMUYyTU5YMEgwVkNDYzJvY2FWZThoQW12ZGdIVElUbjZ1SFNjNzJuUjJOaG03cURxQzFtamlwMVgtNXI2aUdnM1hPbXp3TXJOMzdXR3RJWF8tSEJkS3lVWWk0bDl6aVoxd3ZOWGFISWtnVTRHckROUURFc3RLeDJfcmNxaEVMcDNYR1BxSHBIQ2hsN1pVY0p2VmQ0TjF0bnJFNmQwdGpnYkRhdmFqeDViZHhfb2JNZHpEZXBNelJMNG82bzFhUFI4ZGZoMFE?oc=5"
     },
     {
-      "titulo": "Dólar oficial, blue, MEP y CCL: a cuánto cerró cada cotización en el cierre semanal",
+      "titulo": "La demanda de dólares se aceleró y la economía entró en recesión en la antesala del año electoral",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVExSTVNPNkYxcXhxbjUxdV9EWVFpT0FfUGpBeV9wVWJHb1B5dUxFMFZHeWQtQ0RNaUZGdzBlZVRySGRLUFNPX3Jnc0Q2ZmhQaXZmSVdIWWxCOUc5bTJZNVpsUG12VkZiYmphMUV5Z0hoV3Fwb3dwZHc4UXpaYUlpbGlBckVxVHp2eGdoVkxDNGxxMDJFVjA2RnFjWE1hbFVFRmh0b3pRRzdlcWhEc0FvelRDaFPSAbwBQVVfeXFMT3QwS205UEluRXAxYWZOcDVmZGZnLUJndHktUEx0aUgwZkNOWDNhLTFaRHFTOVNOTzM2S3ZFWDd3Um9ZNC0wZzQ3VFZUSDRpZXdkbzVEb1VEX1N6RXRxZ0tyVmNvRVh0ZEVfZzhOdE9UbFctSjZRNTZBZi14U2JHYWlBQWdEazdBcjRBaTZVeWo0UTdtYTE0UDRSd1ctdXA5YUZ2bl8zb2x4NlZsMnlOUTNOakphalU5SWw5eWo?oc=5"
+      "fuente": "LA17",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQk1ybnpwWE5PV3JFNVo2Q01qZmNSWVdjMTZnUXV1NElKWnNWUERKekdUSWFwOW1QMUpjM3ZXazBHVnRCeVptRjRPQXV4R2NrNGZqNWlLWDNDODdHamZGbFpEVEozSjE0THlfUVVLcGxVNnh1aUhMQkZYeUYwSV85NFpfeUdTRVAtd05UZHhLN3NOUTBlSTJvMVMxaTYxUmJkU3cyeWZOQ1NtQThWZGpRejlobjF1dUhUXzdHOHh5S0c4NVBiSVRTV05oVQ?oc=5"
     },
     {
-      "titulo": "Fuerte rebote de bonos y el riesgo país volvió a tres dígitos",
+      "titulo": "Tensión por el oro del BCRA en Londres y avance judicial",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Diario El Norte - San Nicolás",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFc3VkZXcGNlb0dzZzBGNUZfT3praTBLSkMybXhKMl95OGlQNUk5bzAzOGJDcW5HX1R3WEZjeDJueWcwdDRrNjJlQXZYM0dwQldldjJ1WWZTZXl0RXVCZTV5QkRna2NjWEs2RXVCaDI4YTJhTmthaFV4RDNfN3AtTm1xOGlJZU9QeWNvMkJpMmNaazlLTXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVlsaG1VNldwS0tuZGdKZUJoLUVwbUduYUFOUTRSU0pEMnFrLWI0dENmN2JHUWU2NkU4ZlN4UFI0WnRoSm1MUklTNmtic1RSTDUwQWp1b29LYVo0elkxcTFqaExSRE5JNVl4RUMzY3Z0OE5NR1dsYXdpaThPYnRSV0pQdUk3SlZ4WkxYc3hXSQ?oc=5"
     },
     {
-      "titulo": "Cae el riesgo país de Argentina y se ubica debajo de los 1.000 puntos",
+      "titulo": "Riesgo país argentino: la elección 2027, una moneda al aire",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "ANSA Latina",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNZ0dEM3piX21ORTJZUm9kaENzVlZBUnVjMXdrYlRnQzZlVzBBVHdkSGNER2tsOFliY24xZGlrYVpyOW8zTVlwV3BDRmFrZ2sxRHRCNDVBekpnVjR5dGtfeUpKSGFjVjlWdzZCRjQ2bjl6MmVDQ2ZDXzdSU0Y3QzN3Mk1SWnZWRVlORVdIaWZOYUJVei1rLWJQRUpCdFhBZDVRQVNaeWs4UTE0T3JBQjE1ZVFmZjM3NnA0dVNsRmQyT3Z2a0QycjhYRE1icTlESHVwTmRnWjRqQTYxdGRlWHFXd1NLZHJWUkNmOGZSOFJiRW05NkcwQk1xclpkSGRYcS1GRkl3WEQxa0JxOWlWdHZFN2MyS2x3MDJz0gGYAkFVX3lxTE1nR0QzemJfbU5FMllSb2RoQ3NWVkFSdWMxd2tiVGdDNmVXMEFUd2RIY0RHa2w4WWJjbjFkaWthWnI5bzNNWXBXcENGYWtnazFEdEI0NUF6SmdWNHl0a195SkpIYWNWOVZ3NkJGNDZuOXoyZUNDZkNfN1JTRjdDM3cyTVJadlZFWU5FV0hpZk5hQlV6LWstYlBFSkJ0WEFkNVFBU1p5azhRMTRPckFCMTVlUWZmMzc2cDR1U2xGZDJPdnZrRDJyOFhETWJxOURIdXBOZGdaNGpBNjF0ZGVYcVd3U0tkclZSQ2Y4ZlI4UmJFbTk2RzBCTXFyWmRIZFhxLUZGSXdYRDFrQnE5aVZ0dkU3YzJLbHcwMnM?oc=5"
+      "fuente": "El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWFoN0dFalp6RllBdlFKUVp3TXNKUkwxQ1AxbFg4ZHNsMXRKUUpqS0Y5THpzUWNWbkZJbF8xTUZJVC01SFRKTTZCQ1lsc1RVLTNHdVFfUlhZRlRzT0tCZEpsZ25JRV9uNzhtb25WVWVoU2UzX2JpTGpWVm5KY3RQa21lNjdXVENRQ3A0TnVSeTRLQQ?oc=5"
     }
   ]
 }
