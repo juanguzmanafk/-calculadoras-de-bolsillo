@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T22:26:36-03:00",
+  "actualizado": "2026-11-29T22:33:46-03:00",
   "dolar": {
     "oficial": {
       "compra": 1575,
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1605
     },
-    "fuente": "dolarapi.com, 28/11/2026"
+    "fuente": "dolarapi.com, 29/11/2026"
   },
   "riesgoPais": {
     "valor": 960,
-    "fuente": "JP Morgan vía argentinadatos.com, 28/11/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 29/11/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 28/11/2026"
+    "fuente": "BCRA vía argentinadatos.com, 29/11/2026"
   },
   "noticias": [
     {
-      "titulo": "Dólar blue: a cuánto cotizan hoy en Mendoza 28 noviembre 2026",
+      "titulo": "Proyecciones de Goldman Sachs sobre el dólar y el carry trade en la |",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "lagacetaonline.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0g2aTh6VWU3Z29Obm5UeGhoUHVWZGJ2eWIwUlJTR0UzWmZycVRDZWZtbWxRVVFTNnhMVDdad1VRNVQyOE1rX25ZV250ZlNkRERENTZJVTdUbmg1dzQ1M3FjalNJNWxnMGpwZ2E1VDVEamhudmVFX0lobWJmN3JHXzBGbXlDNmlBVmVvcXhDRVJsUHJnUHpGZmhmaG85VTZlSnZnRGlRa1JneTNRYUc5bm53cVI?oc=5"
+    },
+    {
+      "titulo": "Dólar blue: a cuánto cotizan hoy en Mendoza 29 noviembre 2026",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infocampo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTZQcGR4M1gyZjJRWFppbGQ2aXFid29FRzgzRUllb2FRX1FWRFc5SEZyVHlBdjl5eFlzUDk5cUNWTzBvaWdMeVFwUE9rXzdua1VTTTdZdHNhbWFaek1YTHJiVjB0dGVZUjFZeVNKLVZuVVhXUmwwWlMyTlU2S3VmQnR0dkgxQXJ0eWhWRVlBUGlVUk0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmpDOHpJRVpydmUtWVFHeFdnY1VSMVpYbzNFZWR6TnljbmxvN1JyRGxxbzM3c3lqdFBLc3ZTcmFQcEcyZGNsOWp0TGN1NE8tSG02Q1JCYjl5anlMT1V4dXlSNlhWS0VkRHhHaEdQLUNXNWNLMm5GQjRsd1RxUDQxejJXVTlxSVZhdVR6YnlIdWJESXc?oc=5"
     },
     {
-      "titulo": "Salarios en Argentina: cuánto recuperaron frente a la inflación y por qué crece la preocupación por los costos",
+      "titulo": "Cuáles son las fuentes de “dinero estable” que propone Horacio Liendo para ordenar la economía argentina",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Filo News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2pMWmFDSUZBX3ZhNkt1cFZWdWE2Zk1kZ2d1Ukp1M05Sbk12SnRaMVIyc2d6WVhBclJzVG9QZmhsZzdFWExZMVN1dDlheEhPSVFmU3MtdkgzcmszampSR3h1NjNnU2tzOWVYNnpiSDRmSDI3WE5STFhQd3pBb0JWVFFCeU04NDhmcjVZUzNQZUdQRUN5dVRNQzlTYmtMNWRXOGdWbTVOTnFJeWp4ZDhtTGVvSS1JOGtDOTdQajNTQW1iOWp0VDR0OTlnMTQydXVWYWUzbGNCRks4eHd5RkwxT3hZaWc?oc=5"
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOW1wdjdhTk5URDFLcEFJU1N3bENneEJncTVFUkNLUEl2VEpudmJWUHpIcjd0cEN5MG5tWk1jSkZTYVRPbXJPbDljMFcwODQtbE5jV1h5OC1RbHUtdUR3QUlINnItY3JpOUVxWXdqN0IwMGF1VmJPVTZIdU5Ma2JlUUtjRjBDY2k4clhWdngwUmxrTDh1bUhCaHZfX19iN3NzZm1nQmJoWEtrUFRoVVZLUF9TTXhCQk1WQjhMaUZyVVlTMkdWR1NFT05zLXRrVkJYMXNxV2ROQTQzejY5OWtVdtIB-wFBVV95cUxNZzRYX2MzZE5sZk1RY09kbjNYNl9hMW9aSlNGWVJlTmxQVFp5Tk9Ba1VXemZwb3kyRWZqRUpIeEFTSklhaDdkOW0tZ25BNnJiTkdzcXlUY1NLWnZSVGdJSm9FeXhKRU1iTWxlRnhZekpVRDVHUHVVY1FoZl85N0YtS3Q5Vk51VERlOHdpcUtQNldDbzl2aDNCMDJucjVnZ2RkS1FWVUszTWE4ckxpOFZQSEVZWjFLVVFWeEFOUFI2OVgxd1lOT1pSZVU1aktST2d2VFNtM1pIUzdSUE9ZUVRsYTFMWXBWbjc2RDFOeEthcU5TSGViRGtrQ2Zmaw?oc=5"
     },
     {
-      "titulo": "Mayor riesgo país, caída de la industria, inflación en alza y un dólar más alto, así arrancó el cuarto trimestre en Argentina",
+      "titulo": "Oro del Banco Central: la Justicia aguarda informes de la AGN y el BCRA para definir si abre una investigación",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Aire de Santa Fe",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZFVNWEYzTkxKZ2hVYzFaV29yMERJeTl1OHE0bXRYWGdCalRjX2VnUldpMUYyTU5YMEgwVkNDYzJvY2FWZThoQW12ZGdIVElUbjZ1SFNjNzJuUjJOaG03cURxQzFtamlwMVgtNXI2aUdnM1hPbXp3TXJOMzdXR3RJWF8tSEJkS3lVWWk0bDl6aVoxd3ZOWGFISWtnVTRHckROUURFc3RLeDJfcmNxaEVMcDNYR1BxSHBIQ2hsN1pVY0p2VmQ0TjF0bnJFNmQwdGpnYkRhdmFqeDViZHhfb2JNZHpEZXBNelJMNG82bzFhUFI4ZGZoMFE?oc=5"
+      "fuente": "Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVFZMWGE4MjY4T3p1cjdtZjIydVoxZ0tCZXBZU3lLdGlIVjdrSTYtbkNGdnRxVUxWMFI1R1BGSi1xcUZHRUtBVmxhRUNoV1dqVVRkTzFVMnpTdVhURUIxZGFlakg1RFJuSGRRaDdmT0x1NUJVbzRTZ1QyT0FidENZMnBnWWU1a0wtVWFKbFZMX1hDbXAtUHJER0pXSHlpUHBYcFd1WnBaZGFMcnRkQWZqTHM1V3BlSGtjVkpKTmxndndtbVnSAcsBQVVfeXFMTURBSFJqUmpzV3BOY29qUkNyQlQ4SDNMNHpZcTVnblIxTnQ5b3Mza0NTMTdlTzA4aXI1UEwyWk9DV1VIWjFqaFB5T1J1aUVtcXhJMTEwSkhSRk01NWJva1RGa0d1eXlhMlVlQXVDOVRFXzVyMDFlY1BkYkN3YUxTNVFQZFM1NWdzRHRBcGxTZWNXUi1xUXhFWlpidHJmWDVsR0s3SE4tUm9STGcxZHUyRm55RDNWd1JsX0pxMkczRVdBc3lqaHZ5dmVVZ0U?oc=5"
     },
     {
-      "titulo": "La demanda de dólares se aceleró y la economía entró en recesión en la antesala del año electoral",
+      "titulo": "Claudio Zuchovicki: la economía en \"K\", el dólar, los impuestos y por qué Argentina es el mejor país del mundo",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "LA17",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQk1ybnpwWE5PV3JFNVo2Q01qZmNSWVdjMTZnUXV1NElKWnNWUERKekdUSWFwOW1QMUpjM3ZXazBHVnRCeVptRjRPQXV4R2NrNGZqNWlLWDNDODdHamZGbFpEVEozSjE0THlfUVVLcGxVNnh1aUhMQkZYeUYwSV85NFpfeUdTRVAtd05UZHhLN3NOUTBlSTJvMVMxaTYxUmJkU3cyeWZOQ1NtQThWZGpRejlobjF1dUhUXzdHOHh5S0c4NVBiSVRTV05oVQ?oc=5"
+      "fuente": "La Opinión Semanario",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONFpMUlluYWlLclE0elRDMFowY1R4Qy1US2tsV0VvekdJY3MxdFR5V3F1akJadzl3dnVaRURKQjZzcE1oWjBQekd4SEpSazNaWjdzSWo2UktNMjVRNjI0M0ZpaDZMS1Q5ZHlLYTA5VjdrR3BKU2pOSEY3eWl0VXNScFptUUpmTXF2VmNJQlQwbHlhV1R2dUtScXdUeHctUmJqZTd3ME9YMEVWSkM0bkMyeG5mUHg2ZF9UUHdCSE1rS2pZMlhXNTRFNy0wajJSanF3aGRJU0t0bnMzMXRoMzFCV3dKTEFKUQ?oc=5"
     },
     {
-      "titulo": "Tensión por el oro del BCRA en Londres y avance judicial",
+      "titulo": "Las crisis que se evitan: ¿por qué nadie les da importancia?",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Diario El Norte - San Nicolás",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVlsaG1VNldwS0tuZGdKZUJoLUVwbUduYUFOUTRSU0pEMnFrLWI0dENmN2JHUWU2NkU4ZlN4UFI0WnRoSm1MUklTNmtic1RSTDUwQWp1b29LYVo0elkxcTFqaExSRE5JNVl4RUMzY3Z0OE5NR1dsYXdpaThPYnRSV0pQdUk3SlZ4WkxYc3hXSQ?oc=5"
-    },
-    {
-      "titulo": "Riesgo país argentino: la elección 2027, una moneda al aire",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWFoN0dFalp6RllBdlFKUVp3TXNKUkwxQ1AxbFg4ZHNsMXRKUUpqS0Y5THpzUWNWbkZJbF8xTUZJVC01SFRKTTZCQ1lsc1RVLTNHdVFfUlhZRlRzT0tCZEpsZ25JRV9uNzhtb25WVWVoU2UzX2JpTGpWVm5KY3RQa21lNjdXVENRQ3A0TnVSeTRLQQ?oc=5"
+      "fuente": "Prensa Libre Online",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGRNeGpzUlJ3d3BqaGhyb2tsY3JTRXJfa1RGZnBWUWkxRjFJTldibjRtSVF1NW9lbVBTV29YNktlNkpXd3F2ck1OazE3MGI0M01uZGVIUUhDa3BBQjZCeVNiWnV2bVR4dm16c29pdmZaUU56QlRSWjV3bmt3QWp0VjRtbmdhSlRtMTJSaG5UNzh2QlgxV2RrS3pEQ3Z4dThl?oc=5"
     }
   ]
 }
