@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-11-29T22:33:46-03:00",
+  "actualizado": "2026-11-30T23:02:41-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1575,
-      "venta": 1625,
+      "compra": 1580,
+      "venta": 1630,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1675,
-      "venta": 1695
+      "compra": 1660,
+      "venta": 1680
     },
     "mep": {
-      "venta": 1661.9
+      "venta": 1668.4
     },
     "ccl": {
-      "venta": 1751.3
+      "venta": 1752.6
     },
     "tarjeta": {
-      "venta": 2112.5
+      "venta": 2119
     },
     "mayorista": {
-      "venta": 1605
+      "venta": 1610
     },
-    "fuente": "dolarapi.com, 29/11/2026"
+    "fuente": "dolarapi.com, 30/11/2026"
   },
   "riesgoPais": {
     "valor": 960,
-    "fuente": "JP Morgan vía argentinadatos.com, 29/11/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 30/11/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 29/11/2026"
+    "fuente": "BCRA vía argentinadatos.com, 30/11/2026"
   },
   "noticias": [
     {
-      "titulo": "Proyecciones de Goldman Sachs sobre el dólar y el carry trade en la |",
+      "titulo": "Riesgo país, dólar y acciones: así opera HOY el mercado",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "lagacetaonline.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0g2aTh6VWU3Z29Obm5UeGhoUHVWZGJ2eWIwUlJTR0UzWmZycVRDZWZtbWxRVVFTNnhMVDdad1VRNVQyOE1rX25ZV250ZlNkRERENTZJVTdUbmg1dzQ1M3FjalNJNWxnMGpwZ2E1VDVEamhudmVFX0lobWJmN3JHXzBGbXlDNmlBVmVvcXhDRVJsUHJnUHpGZmhmaG85VTZlSnZnRGlRa1JneTNRYUc5bm53cVI?oc=5"
+      "fuente": "TN",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3VRVWtwQURjZVJacEowSUE1SDNrZjdsQUJCc1RPSGlsWVktLVAxTGlJLUtrNEs3a25fN0lBLXRpbzJ0alJxNDhaSzFVU2RxdFU3RzhDbm5BdFkzVVI3Y2c0QUdpWldRSkRFRDd3WktzMnkwOHowak9ROXNMSkRGbURvYmEzQ2RPd1JjT0EzbVFNOElrV3VucHpKdmR3Rmw4X3ZIY1kxZlNUdWRTOWk0YnI0NHRUR0UwX0pDQ2I5NGxOS3FFM2o4UDV3cWlwV2xL0gHkAUFVX3lxTE5uM00tYm4zb0VFUTA1VVA1OTRCUTk5dHpuazBsNW5VdkJScXRwVFRYNDE1Z3JLZ3BmZTVWZEJkNjFHNFBHdnRRLU1WYWtZb28xNzlyN2NRNFRsLTVRVGhSQVFUeHhmTW56b09zdE9ITEJFLXdxcUZWMnlVTlkxMzNFWkkwS0lxZk5NS0JJMllsMmFIWUpGSDdYWm9yY2xzVERyR1h0UmZiLXFUMTdzMjlLcjVuT2Q4OTRodHIwREN3SVhmejBMcVgyeDNva3FDdXFOby10eDVNbnNRQmRSenppU1ZmTQ?oc=5"
     },
     {
-      "titulo": "Dólar blue: a cuánto cotizan hoy en Mendoza 29 noviembre 2026",
+      "titulo": "RDEco: el dólar se mantuvo estable pese a la suba del riesgo país y la caída de las acciones",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infocampo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmpDOHpJRVpydmUtWVFHeFdnY1VSMVpYbzNFZWR6TnljbmxvN1JyRGxxbzM3c3lqdFBLc3ZTcmFQcEcyZGNsOWp0TGN1NE8tSG02Q1JCYjl5anlMT1V4dXlSNlhWS0VkRHhHaEdQLUNXNWNLMm5GQjRsd1RxUDQxejJXVTlxSVZhdVR6YnlIdWJESXc?oc=5"
+      "fuente": "Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSFhFOEJZY3ZsSzh4LW91dGRKX1RmMTFjaGctaWVXU1NuSjFFU04tTGwxUUt4WXZ0RUZrb2RSNFpHX0dOeHFrdTRoN0NhQWJiTHd5ME0zX3BYMFlycS12ODg5cXJhX2VuVnlfWGwxTlFYeUViak85bElQcXREQ3g5NmVHRHpnUTdBT2tHTFd3V0xBSkhMY2VxalFEZjJCQzdJOVh2R2EzdUQ5cU9PRFZCdXE2a0dhdHJvQkktR3JEc1o2R3lzTlYtVlhzbE5VWUdlZ3hWSA?oc=5"
     },
     {
-      "titulo": "Cuáles son las fuentes de “dinero estable” que propone Horacio Liendo para ordenar la economía argentina",
+      "titulo": "El riesgo país volvió a acercarse a los 1.000 puntos y subieron las acciones argentinas en Wall Street",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOW1wdjdhTk5URDFLcEFJU1N3bENneEJncTVFUkNLUEl2VEpudmJWUHpIcjd0cEN5MG5tWk1jSkZTYVRPbXJPbDljMFcwODQtbE5jV1h5OC1RbHUtdUR3QUlINnItY3JpOUVxWXdqN0IwMGF1VmJPVTZIdU5Ma2JlUUtjRjBDY2k4clhWdngwUmxrTDh1bUhCaHZfX19iN3NzZm1nQmJoWEtrUFRoVVZLUF9TTXhCQk1WQjhMaUZyVVlTMkdWR1NFT05zLXRrVkJYMXNxV2ROQTQzejY5OWtVdtIB-wFBVV95cUxNZzRYX2MzZE5sZk1RY09kbjNYNl9hMW9aSlNGWVJlTmxQVFp5Tk9Ba1VXemZwb3kyRWZqRUpIeEFTSklhaDdkOW0tZ25BNnJiTkdzcXlUY1NLWnZSVGdJSm9FeXhKRU1iTWxlRnhZekpVRDVHUHVVY1FoZl85N0YtS3Q5Vk51VERlOHdpcUtQNldDbzl2aDNCMDJucjVnZ2RkS1FWVUszTWE4ckxpOFZQSEVZWjFLVVFWeEFOUFI2OVgxd1lOT1pSZVU1aktST2d2VFNtM1pIUzdSUE9ZUVRsYTFMWXBWbjc2RDFOeEthcU5TSGViRGtrQ2Zmaw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2puYWNseDFVUzAxTk92Ymk2aTBGeUs4U3lyaFlUc1NGa3JIVjJvLWlCRG1oRUJoWERpSVJzRkJrMnJQRUlvUVpEM0UxSnFrUWpSaUJoRzA5Ym5rLTdHa0xiWVEwUHFya0pCWTZ3emlHdWJuMi1EbWt2eHo4NG5ZbkZBSUt1bTVKeWVyLTB4OFJfX29OTms0UXdKdkNINmNfbUxSVlFjRUlmcmp2M3pQQW9pLTJXWnpFb3E0MUtrQTVXSWpjR0ZDUXBKLVB1YUVYanJCWC01S2x1LTBYalZV0gH6AUFVX3lxTE56TGlLVTJoZjFMOUlTTzFYZl9lUEpLcVZBTnA5djlzMnRTY2gxN0NQMzJGWGhRcEZSN2x6TUVZRzEzbWFabC1sblpJUF90dV9XUzJlZERuZHl4RkwwTVR1WjhjQzZQTVBnU2NFLXVlVE9WY3lkZC1zU2M3Q1lCWFFwTlZmZ1JCeUMxQ3F1UlhBaDR5NGRKVEpqdWRLRzlTbFU2ellEQXFMQjJ6VlFLdW0yVHRrMGRBUnN5QXVnRXVNZVJPYWRKaW9FbUdSekJ5UHpBYmlERnoyNU9maWVnaUs1b3lBdDNlTnVYb0tMTFV6RFRfamNiZXdBU1E?oc=5"
     },
     {
-      "titulo": "Oro del Banco Central: la Justicia aguarda informes de la AGN y el BCRA para definir si abre una investigación",
+      "titulo": "El dólar y el riesgo país cerraron noviembre al alza",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVFZMWGE4MjY4T3p1cjdtZjIydVoxZ0tCZXBZU3lLdGlIVjdrSTYtbkNGdnRxVUxWMFI1R1BGSi1xcUZHRUtBVmxhRUNoV1dqVVRkTzFVMnpTdVhURUIxZGFlakg1RFJuSGRRaDdmT0x1NUJVbzRTZ1QyT0FidENZMnBnWWU1a0wtVWFKbFZMX1hDbXAtUHJER0pXSHlpUHBYcFd1WnBaZGFMcnRkQWZqTHM1V3BlSGtjVkpKTmxndndtbVnSAcsBQVVfeXFMTURBSFJqUmpzV3BOY29qUkNyQlQ4SDNMNHpZcTVnblIxTnQ5b3Mza0NTMTdlTzA4aXI1UEwyWk9DV1VIWjFqaFB5T1J1aUVtcXhJMTEwSkhSRk01NWJva1RGa0d1eXlhMlVlQXVDOVRFXzVyMDFlY1BkYkN3YUxTNVFQZFM1NWdzRHRBcGxTZWNXUi1xUXhFWlpidHJmWDVsR0s3SE4tUm9STGcxZHUyRm55RDNWd1JsX0pxMkczRVdBc3lqaHZ5dmVVZ0U?oc=5"
+      "fuente": "Canal 12 Web",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFRmQkJsR0JKcjNuUHhjMFBQTXREUnlVbFNZdy1TbEtqT3pKVmVZNHRWR0ZiZGpMbnNuUEJsLXFfX0Z4b2JEcnVqQ09JYkc4cTFqYW5rQzlodlFrRWFhVUtMSGJqVHhlSVd5ZnVVQVFTbEpXRENsZE03N21Hd0dwNmlR?oc=5"
     },
     {
-      "titulo": "Claudio Zuchovicki: la economía en \"K\", el dólar, los impuestos y por qué Argentina es el mejor país del mundo",
+      "titulo": "Los mercados globales rebotan, pero Argentina no logra recuperar la fe",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Opinión Semanario",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONFpMUlluYWlLclE0elRDMFowY1R4Qy1US2tsV0VvekdJY3MxdFR5V3F1akJadzl3dnVaRURKQjZzcE1oWjBQekd4SEpSazNaWjdzSWo2UktNMjVRNjI0M0ZpaDZMS1Q5ZHlLYTA5VjdrR3BKU2pOSEY3eWl0VXNScFptUUpmTXF2VmNJQlQwbHlhV1R2dUtScXdUeHctUmJqZTd3ME9YMEVWSkM0bkMyeG5mUHg2ZF9UUHdCSE1rS2pZMlhXNTRFNy0wajJSanF3aGRJU0t0bnMzMXRoMzFCV3dKTEFKUQ?oc=5"
+      "fuente": "laGacetaOnline",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMnQtNFFlb19paHpNcmNwY2psWmRxblVvRzZwSEZ2bWZMRm9hX0J6X19CWlVSY3BqdTQ4MTk3bWhPYndFcVhrX3c3X1doc0dBT01kcWpHS09vbDdtcFBtNml6ZGRBaG1nc2hLQ2lFeWVhTFFJTG85cFo0cWtyOExhTWRPSGtINUJ4QnZ2bHdETUpnZ0t6RDBFMllFMktjNXJuQ2hRbXBBd19qendUZXNIOG03VUl2MmR2YzI3Uy15WmcwT0N6dlNFV0hnczdSa29ZN3EyVjVodw?oc=5"
     },
     {
-      "titulo": "Las crisis que se evitan: ¿por qué nadie les da importancia?",
+      "titulo": "Economía en 10 minutos: ¿Adonde van los dólares en la Argentina de Milei?",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Prensa Libre Online",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGRNeGpzUlJ3d3BqaGhyb2tsY3JTRXJfa1RGZnBWUWkxRjFJTldibjRtSVF1NW9lbVBTV29YNktlNkpXd3F2ck1OazE3MGI0M01uZGVIUUhDa3BBQjZCeVNiWnV2bVR4dm16c29pdmZaUU56QlRSWjV3bmt3QWp0VjRtbmdhSlRtMTJSaG5UNzh2QlgxV2RrS3pEQ3Z4dThl?oc=5"
+      "fuente": "La Izquierda Diario",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNUtWNWVqemt6TVdNUU1sbUdFR2diNFlOUTBUa2RPaDdObFU2U3lKVmtnZVNhcFdSSVBmRERKUHFja0NWWmJpZDZESzZfTG04dnhCS2RXeF9lQXU3clk1dVA3bllJYUtUeGlOZWVtOHdxVGdVTzVWTTV2YU5KU1lhYzk0MFplLWl4U1AtdUlORS10R1dUR1VDSGRWek9OdWxrLVhTczBYSdIBrwFBVV95cUxOYlVjUGpfLWo2LW4wdlozT1VIbVgtMUt1TnFoQkV5WEVtTm8tY0JiRHY3eWJKNnpaYndmOS1IYlV4LXZ2ZC1kbTV6eWdRSHJXOGk1WkxiVnh5SWljYlUxYTFrTGpzR2MzQ1ZJSnFJVG02TUl2S0FiMmRDRmhzTnRldkJIdzlRUFFCSzRMS05YNkRsZTR0RGNLVDZsSUdHU1pKejhaY1laOW9MSHV0S1J3?oc=5"
     }
   ]
 }
