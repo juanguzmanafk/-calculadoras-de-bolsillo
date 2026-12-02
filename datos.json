@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-11-30T23:02:41-03:00",
+  "actualizado": "2026-12-01T23:27:06-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1580,
-      "venta": 1630,
+      "compra": 1590,
+      "venta": 1640,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1660,
-      "venta": 1680
+      "compra": 1645,
+      "venta": 1665
     },
     "mep": {
-      "venta": 1668.4
+      "venta": 1659.7
     },
     "ccl": {
-      "venta": 1752.6
+      "venta": 1747.1
     },
     "tarjeta": {
-      "venta": 2119
+      "venta": 2132
     },
     "mayorista": {
-      "venta": 1610
+      "venta": 1617
     },
-    "fuente": "dolarapi.com, 30/11/2026"
+    "fuente": "dolarapi.com, 01/12/2026"
   },
   "riesgoPais": {
-    "valor": 960,
-    "fuente": "JP Morgan vía argentinadatos.com, 30/11/2026"
+    "valor": 985,
+    "fuente": "JP Morgan vía argentinadatos.com, 01/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,7 +81,7 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 30/11/2026"
+    "fuente": "BCRA vía argentinadatos.com, 01/12/2026"
   },
   "noticias": [
     {
