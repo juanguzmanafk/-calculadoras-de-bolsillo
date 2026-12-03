@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T23:27:06-03:00",
+  "actualizado": "2026-12-02T23:38:11-03:00",
   "dolar": {
     "oficial": {
       "compra": 1590,
@@ -7,26 +7,26 @@
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1645,
-      "venta": 1665
+      "compra": 1650,
+      "venta": 1670
     },
     "mep": {
-      "venta": 1659.7
+      "venta": 1659.5
     },
     "ccl": {
-      "venta": 1747.1
+      "venta": 1750.7
     },
     "tarjeta": {
       "venta": 2132
     },
     "mayorista": {
-      "venta": 1617
+      "venta": 1615
     },
-    "fuente": "dolarapi.com, 01/12/2026"
+    "fuente": "dolarapi.com, 02/12/2026"
   },
   "riesgoPais": {
-    "valor": 985,
-    "fuente": "JP Morgan vía argentinadatos.com, 01/12/2026"
+    "valor": 969,
+    "fuente": "JP Morgan vía argentinadatos.com, 02/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 01/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 02/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Riesgo país, dólar y acciones: así opera HOY el mercado",
+      "titulo": "La Argentina cerró la jornada financiera con un riesgo país de 995 puntos",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "TN",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3VRVWtwQURjZVJacEowSUE1SDNrZjdsQUJCc1RPSGlsWVktLVAxTGlJLUtrNEs3a25fN0lBLXRpbzJ0alJxNDhaSzFVU2RxdFU3RzhDbm5BdFkzVVI3Y2c0QUdpWldRSkRFRDd3WktzMnkwOHowak9ROXNMSkRGbURvYmEzQ2RPd1JjT0EzbVFNOElrV3VucHpKdmR3Rmw4X3ZIY1kxZlNUdWRTOWk0YnI0NHRUR0UwX0pDQ2I5NGxOS3FFM2o4UDV3cWlwV2xL0gHkAUFVX3lxTE5uM00tYm4zb0VFUTA1VVA1OTRCUTk5dHpuazBsNW5VdkJScXRwVFRYNDE1Z3JLZ3BmZTVWZEJkNjFHNFBHdnRRLU1WYWtZb28xNzlyN2NRNFRsLTVRVGhSQVFUeHhmTW56b09zdE9ITEJFLXdxcUZWMnlVTlkxMzNFWkkwS0lxZk5NS0JJMllsMmFIWUpGSDdYWm9yY2xzVERyR1h0UmZiLXFUMTdzMjlLcjVuT2Q4OTRodHIwREN3SVhmejBMcVgyeDNva3FDdXFOby10eDVNbnNRQmRSenppU1ZmTQ?oc=5"
+      "fuente": "GN Noticias",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0RyUzNoMUdEOVRsOEhFRkEybmlXN01LUi1taEYwREdoMTdZNk5GMmU1bEZWZEhSdFEzUHo1WmZCa09rTVlDSE1kVk9VWlNGUWdkSTIxems1aVhXSDlDWGVDRXJfWVJoT3RwTFBVVDdsSVhoWTl6NnFFZlUtMFJFczRkRWsyNUZwU0kwM2szMlFxalZmTDliOE9PMzYtSGNWZWpNMEtjS3pNaDJF?oc=5"
     },
     {
-      "titulo": "RDEco: el dólar se mantuvo estable pese a la suba del riesgo país y la caída de las acciones",
+      "titulo": "El riesgo país de la Argentina cerró la jornada en 995 puntos básicos",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSFhFOEJZY3ZsSzh4LW91dGRKX1RmMTFjaGctaWVXU1NuSjFFU04tTGwxUUt4WXZ0RUZrb2RSNFpHX0dOeHFrdTRoN0NhQWJiTHd5ME0zX3BYMFlycS12ODg5cXJhX2VuVnlfWGwxTlFYeUViak85bElQcXREQ3g5NmVHRHpnUTdBT2tHTFd3V0xBSkhMY2VxalFEZjJCQzdJOVh2R2EzdUQ5cU9PRFZCdXE2a0dhdHJvQkktR3JEc1o2R3lzTlYtVlhzbE5VWUdlZ3hWSA?oc=5"
+      "fuente": "Agencia Noticias Argentinas",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYXdRUzQ5RmZtOUo1dGFRNXRreU5HdldHblo2M2MyX2V6TExjUVBnaFJiOERORUNSbkh6ay1vSTVoUTdxekdYWTF3ZVdCMVN3WExIUGNHS0tWdGxRdnd0TGZCR2xFYzA4RkFHS3o2Nk1vLTNEVEQ3UlJES2NoVTd5OS1oRzBYMlVlZkFCS1hDenlwZWc2T3lDRXFTNjRkY0hWX0NZOXBhS3hzbU5OLVhIWFljV2NzR0dfNDAwNzVlRmhsUktVZktXRXp4SlpkTFRQ0gHfAUFVX3lxTFBPMzJIdFRXV0xBemNLY2preTd3TnU0NVdjRmh6RWRTSFR2al8zcVFubmxhYVV5YS1kZGxBZG42ZWpPenY2NkxjZVZ4aWl0b3N5UWxKMDdLT0UxTElJTUUyb2NHV205WDlXcktrNjc5VldmbFZoUE1fU0dCYk5oSXliQnU2RFhrWHcyU2NyQzM3ek5PTWlhMlpTNVFUSklOaDB4bnMydnFJaTNJV1B1SEdpbUh3V25kcTNoczJ1blJyYXE2Tk1PZHRjc05wNmh3aTdGUGI0VnVkOXU4aFJGNVk?oc=5"
     },
     {
-      "titulo": "El riesgo país volvió a acercarse a los 1.000 puntos y subieron las acciones argentinas en Wall Street",
+      "titulo": "El BID pidió \"paciencia para bajar la inflación\" y destacó los avances de Argentina | 2 de",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2puYWNseDFVUzAxTk92Ymk2aTBGeUs4U3lyaFlUc1NGa3JIVjJvLWlCRG1oRUJoWERpSVJzRkJrMnJQRUlvUVpEM0UxSnFrUWpSaUJoRzA5Ym5rLTdHa0xiWVEwUHFya0pCWTZ3emlHdWJuMi1EbWt2eHo4NG5ZbkZBSUt1bTVKeWVyLTB4OFJfX29OTms0UXdKdkNINmNfbUxSVlFjRUlmcmp2M3pQQW9pLTJXWnpFb3E0MUtrQTVXSWpjR0ZDUXBKLVB1YUVYanJCWC01S2x1LTBYalZV0gH6AUFVX3lxTE56TGlLVTJoZjFMOUlTTzFYZl9lUEpLcVZBTnA5djlzMnRTY2gxN0NQMzJGWGhRcEZSN2x6TUVZRzEzbWFabC1sblpJUF90dV9XUzJlZERuZHl4RkwwTVR1WjhjQzZQTVBnU2NFLXVlVE9WY3lkZC1zU2M3Q1lCWFFwTlZmZ1JCeUMxQ3F1UlhBaDR5NGRKVEpqdWRLRzlTbFU2ellEQXFMQjJ6VlFLdW0yVHRrMGRBUnN5QXVnRXVNZVJPYWRKaW9FbUdSekJ5UHpBYmlERnoyNU9maWVnaUs1b3lBdDNlTnVYb0tMTFV6RFRfamNiZXdBU1E?oc=5"
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tVkpzMW5kUXNWV244TVZQREpRTUNiQndXZ2oyQzhJQ2V1YnJ3Qlp2T2JTRDg3Z0d5NE1iaVlwcFp1amRISS1OYVFYRUJtQkVpaF9nME85SHRYTTJnQmk0bnNPbHZTNnd4RUViY1NfVFJmd2PSAXhBVV95cUxOLTRrY0VmaGhWanZ4bkhEOW4wRlhkQzVPcFE1azdIM3RKazhKVkJnQmI5TzVyeEZuY01KSm5NYVVnUmk2TUhEa1RHVmI5Y3pnLXUzZVFHS0JRVUJGTXc3TWhqNHN5V0JHLWZEQ1FHV1E5dFJnQUMxRUY?oc=5"
     },
     {
-      "titulo": "El dólar y el riesgo país cerraron noviembre al alza",
+      "titulo": "Mercado Libre arranca por Argentina su conversión en banco digital",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Canal 12 Web",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFRmQkJsR0JKcjNuUHhjMFBQTXREUnlVbFNZdy1TbEtqT3pKVmVZNHRWR0ZiZGpMbnNuUEJsLXFfX0Z4b2JEcnVqQ09JYkc4cTFqYW5rQzlodlFrRWFhVUtMSGJqVHhlSVd5ZnVVQVFTbEpXRENsZE03N21Hd0dwNmlR?oc=5"
+      "fuente": "EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODNrUHNFUk1SVFEtZ0xzZlpWbUxWZWEwdHF4RWItdnFJRVZZdjg1US1xRnRqazNkWnBkd0F2d010WkwzRmppa3V2b3Y5N19BUTNPSnpEM0FEdGEyN1JFMUFCdHRWS2V5ZUZ4NGZhVGJISlJUVUpRa0REdWdJMkFzM1pTS1JpZGxRMzNxSUg0Wm9raXhKR09ZMVdQUU1wRGt2Q1ZCRzVEaG9ubGJ5VkNFT9IBxAFBVV95cUxOUWpVSE5vLURqQjhrNW5QX2VUUDg3UmxYN0NFYkpUNHF0bmlmNThfUWRlVE9FX2F5UWx6dkx1NWV3UFNTTFVwNHF3UGFGSlBqWVhOUTExYlE0RU9zSF9YLWgtR1VuZmUzUllUdWYxendJWkhaRUFZQ1JVb1pkS0FROFoxQjdfVDV3TnRUZXlHV2dDQWdXd2hGd2RneGNyR0F5bFJCY2djQmlNbk5oVlRqTTI0SHpHendKNVcxbnVfSzhtRFRr?oc=5"
     },
     {
-      "titulo": "Los mercados globales rebotan, pero Argentina no logra recuperar la fe",
+      "titulo": "El valor del riesgo país en Argentina este miércoles y la operación de las acciones en Wall Street",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "laGacetaOnline",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMnQtNFFlb19paHpNcmNwY2psWmRxblVvRzZwSEZ2bWZMRm9hX0J6X19CWlVSY3BqdTQ4MTk3bWhPYndFcVhrX3c3X1doc0dBT01kcWpHS09vbDdtcFBtNml6ZGRBaG1nc2hLQ2lFeWVhTFFJTG85cFo0cWtyOExhTWRPSGtINUJ4QnZ2bHdETUpnZ0t6RDBFMllFMktjNXJuQ2hRbXBBd19qendUZXNIOG03VUl2MmR2YzI3Uy15WmcwT0N6dlNFV0hnczdSa29ZN3EyVjVodw?oc=5"
+      "fuente": "El Litoral",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUmdiS1pNUUdSYkVaVGdvbHRZNlJHMVFZRWxHN0kwVFB3azR4bFZFcjRHY2xaZWdHZ0IxS1h5N1hPdUJrTm5TUC1CUjVrc1lPaGMxemp1RHRweEVXWE5rbnEzWmZscXJncW80RHBoVWVFV0V2Ti01ZTBqNm11LXNlSmRqeThKUHUxY2hycU8xbVpsNHZXd05iNkdvdGR1SmdoWVI0OW9PUzRRMWxRUWxfUG1OMjlkbVBXTXBEbWMxV3FmVjZnS2VwX2ozUUtUTUc0N09oblZKZWtTZw?oc=5"
     },
     {
-      "titulo": "Economía en 10 minutos: ¿Adonde van los dólares en la Argentina de Milei?",
+      "titulo": "Riesgo país, deuda y dólares: los desafíos que enfrenta la Argentina en 2027",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Izquierda Diario",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNUtWNWVqemt6TVdNUU1sbUdFR2diNFlOUTBUa2RPaDdObFU2U3lKVmtnZVNhcFdSSVBmRERKUHFja0NWWmJpZDZESzZfTG04dnhCS2RXeF9lQXU3clk1dVA3bllJYUtUeGlOZWVtOHdxVGdVTzVWTTV2YU5KU1lhYzk0MFplLWl4U1AtdUlORS10R1dUR1VDSGRWek9OdWxrLVhTczBYSdIBrwFBVV95cUxOYlVjUGpfLWo2LW4wdlozT1VIbVgtMUt1TnFoQkV5WEVtTm8tY0JiRHY3eWJKNnpaYndmOS1IYlV4LXZ2ZC1kbTV6eWdRSHJXOGk1WkxiVnh5SWljYlUxYTFrTGpzR2MzQ1ZJSnFJVG02TUl2S0FiMmRDRmhzTnRldkJIdzlRUFFCSzRMS05YNkRsZTR0RGNLVDZsSUdHU1pKejhaY1laOW9MSHV0S1J3?oc=5"
+      "fuente": "El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3UzYTF0S1FFOUdIbnlyZS1KQ1U2eEVlb1VYWjU3MnV4Z3Nhd0JsWW1xaXpnVzNlVUJacEl1a1R5ZHl0QUVoTWNUUDRZMWxSeGthY1FPbTMzOUUtSkdCWTc0Rjlvb2MydTlvZlYzTzlDeF9pdGVVUnJtUDhsM2F5anpzcUFjX0Q5NkpzWkpxaFRpX0J0OERrNlZiSWFpUVBoZ0p0ckMzbUhvTHJtemc?oc=5"
     }
   ]
 }
