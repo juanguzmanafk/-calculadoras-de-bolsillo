@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T23:32:06-03:00",
+  "actualizado": "2026-12-04T22:40:20-03:00",
   "dolar": {
     "oficial": {
       "compra": 1595,
@@ -7,26 +7,26 @@
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1645,
-      "venta": 1665
+      "compra": 1640,
+      "venta": 1660
     },
     "mep": {
-      "venta": 1662.3
+      "venta": 1659.4
     },
     "ccl": {
-      "venta": 1750.6
+      "venta": 1749.1
     },
     "tarjeta": {
       "venta": 2138.5
     },
     "mayorista": {
-      "venta": 1618
+      "venta": 1621
     },
-    "fuente": "dolarapi.com, 03/12/2026"
+    "fuente": "dolarapi.com, 04/12/2026"
   },
   "riesgoPais": {
-    "valor": 996,
-    "fuente": "JP Morgan vía argentinadatos.com, 03/12/2026"
+    "valor": 984,
+    "fuente": "JP Morgan vía argentinadatos.com, 04/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 03/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 04/12/2026"
   },
   "noticias": [
     {
-      "titulo": "El riesgo país dejó atrás una suba inicial y retrocedió frente al cierre del día previo",
+      "titulo": "El riesgo país de la Argentina cerró la semana en 923 puntos básicos",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZElWWDFYVDZKRzhFTWFadHM3dURZbW9xX091YV81OEppNVBJR0NyVjZrRXZvX3NacVRFcUtmMk5fVnRZd0w1ZDNGcXB6ekcxQmQ2VGFhd3RNeTY2MVdOb1dDdkZLeEdfb0RjMzRsdldDc3NyMWZxcDZHYWo2ampJRXFwTkZITXBBRWJuV3VRZk00RkRQYnAzMGdwLVZxZ1RXeUk3TEw4THlfUVo2RXJwNGdCLVRMWWtFTjFOYjEwM21FR0NCZGhVNjZlTnp0UVQ1U0dJ0gHuAUFVX3lxTE5jeGNYVHNrTEVzQkY5dFYxbWVqMFRxc2FyQmJXY3dFSm9lQi00QkxINEY3UDFKRFh3eXIwSUZVYllnOTFRNEl3RUhpQ3hsNkxrT0hVQ1lfdjk0ZkR0LUpEXzFRanVhZlVGbXFmaXpzdlFNMk5YblhTZHFVOGNqQU1tSjBiSjkyTDU4cHJPdDluN1Z3SGRVZ1VkaGFESkhtZk9oTlV0ZkxLRzd0Q2daUFFyRHJrbmx6bEVqZmkzMmFzekgxQjFCR2RzZ1ZJdmpLdGRTdmFrMjZrVUEzYnI5ZG9yNzZXODdpcHRJeThPQXc?oc=5"
+      "fuente": "La Nueva Provincia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY29rM2RHeC1vYXFqNjA0eDIwSXNrR0RhbGpleXA5YTdIMXJ5MS1QQnZPV1lGU3BTaVh0SkxocFB1VVJIYk9DdWJJVEF6TlRPZ1oyQjFvOS1oQTFTR01rdEhCZjU1bF9wY1BZZTlfU1k1T08zaHpsQzBFTWhLT1hScXZ4YmNYeHNMMUkyMmNWeDl1ai1reDhrMlVBbk9xTlZlNXlVMC1Qcmhlc25WcUxxNEhYRFFKUQ?oc=5"
     },
     {
-      "titulo": "Argentina desempolva viejas herramientas para frenar la caída del peso ante las elecciones",
+      "titulo": "Plazo fijo o dólar en Argentina: qué inversión le rindió más al ahorrista en noviembre de 2026",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPei1kUm1UbTNmWG1BLTdpZExNUlFVbXR5X2FXU3BORnJjSS1vNFlYMUx5THcwOTlacTNUNGtPZkFVYzRHbURPS3dBaEdiSmJwUnhBeFI0TFFMcDVheEl5bk5Nc3EzeE53UFdobDZsemxSZjBqa3ZDTGVBWWpTRGIzWmJ6TlJRWjRabzFKdEZfc1NTRWdQMWhuaHNPeDc0dU9xbTBRckUzVnRBUEpLb3ZmSFJzNWJSNXJwdGRqSzNlS0lXZw?oc=5"
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGg3OF93Z0UtdkhZQnc3cnYtNGdHTzhLNkNTTURrTWMtSG05Zm1wMUhYam9yVV9FNlh2SWh5c1N5STdnX0ZIbE5DYWxfNDNDV0FlWHc0MjdORlU5MVdEUWdvYW5LSW1fR2xEeklfcFpTWlRjY2ZzalJyc05RSDNxaVJBOFZUZU5VWkVSUG9DVDZvU01Wa0J1Ri1hR1pPN05DVXg2TEZRVFdfbHJpTzFKUUMwSWhta0V0cnRDMEdCX3I4MDNGTWludUVHTmdMSG56WWhhT3l3S0MwTXFWVzVNZGlpc9IB9wFBVV95cUxPemhNX2pCSGYyTFc1VjBJc2lOcENraGsyd0NnanR3bEtNUzZTMEk2VFdCdk5VQXhpdU5wcl84OVZNMWJrY05PaWJsZV9MS21EbE5LTndwRlFnak5xV1VaMFJWb2xaNUVrd1ZSc0xjbnA3dm9oel82YjZ2bThIYmJhSjdDZk9jU0prenNZZTl5VHcyZmNPc3NfenhZNG93RHVPTzRzUy1tR1VXNVhyek5keTIzT3BwNHNPQ1BPenQyRmh2TG9yQlJyVDFqeGlZMDhsSVhYcDNFMS1hdmptUXV5SlNISWk2NlNsVzdEX1M4Ym9IcjJRbHVJ?oc=5"
     },
     {
-      "titulo": "Riesgo país de Argentina retoma nivel superior a 1.000 puntos intradiario, activos caen",
+      "titulo": "Inflación de Argentina terminaría 2026 en 31,1%: encuesta banco central",
       "resumen": "",
       "bolsillo": "",
       "fuente": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NOTlBQWJMVVN2NEpHOGk0YnV0MjJLaFF5ZkNNM1EyTmxnM2J2VGtwVGZWT2VCaHdjM2lZLTE5dlhWT0UyS09zM25xZ1htU1lKVHN2Y19rcFJnUHU3MXBENTF1ZmtTdEJHV0xpZzZrTFkwSHoxT1Iw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByNURPVlhZSktzb0dEYWFROWVpaWFyR1hGU3VpcDh1RWJpTU5tTkwwM0xwR3dmOXZCYVBiUkFvUVVHbDQyY2tPWDJtd1BsMDVvbjdLQW9KXy1UVUlnTF9uVE40NndPVzc5UUF3cUI4WHRiSmNvSDlv?oc=5"
     },
     {
-      "titulo": "El dólar oficial volvió a subir y alcanzó su valor más alto del año: qué pasó con el blue",
+      "titulo": "RDEco: por qué el riesgo país no logra bajar y qué necesita Argentina para sostener el programa económico",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Gaceta",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcTBscUJsSW5oVUtOdG9lR0t2OEsya1VxVGRTd3NvYnVpU3BZWkFfZ0h4RGFfWU01bENWNHB2T1RKS1BSbW1vSkw4Umg3eTNMQy1iR1NJWk9KWEdjR0R5OHNtMWgtVWUwZkxfZ2ZVRzA0LUlDN1p6aFViUDNqbF9OWHphYVBHZW5MTTdaT1VhVVUzOWJ0N3hmZDA2c1JKeC1hNGN2cFRTLUhFS3dIcGdyWUtjaWV5eFY3ZWfSAb8BQVVfeXFMT0Mta0oxNmdwZkh3TGdGMmxWaHE4Mk5CZS15LXNzTmdESjhRbzFoMGFZcUlJYVlRUWJ3c21aam5FTXM5T21WalZuVENQMWRXTTJzcHJBMnlFYXBRR2J3ZDBFR0NkT0IybjU4YXFYcHdrQXlERXVfeF9YcUJFSmtKSDB2Q0d1MUM3azVGWmVQeTM0N1J0OWFpZDRLdWplVXlsRG5sMzJ5QkFtQmJuSC1rLUl6QXNZU0g1bUxBall6VVU?oc=5"
+      "fuente": "Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDlrbEg2U3pkMFJRRnE2QWFDTW4yMFltaC1GOHFGM3pIeE11WmFmMFdyNGJzMHFya3NwaEZBZlMtS0paNDBBY25KVkNxVVdFemtucXJfV1JYaXNTM25tUnVraDBnOEVjSXdiZmdFb0J5eFJGUklKU0pBYzNKXzg2WUhkMGVFdlFhcUloLVNUbWRjREU2bk9SLUFhQ3Z0RDhvWW9MSlF2b1VLZXRBb3VrSGRLTktTenlNN2tBRDZxTGo4ZEVBZkZXdF81bGdablpDRHlCTmJoRXJxVUVkazd1U0tTVUl0dw?oc=5"
     },
     {
-      "titulo": "¿Se puede anticipar una suba del dólar? El novedoso índice que mide la fiebre del precio más importante de la Argentina",
+      "titulo": "Riesgo País: Argentina cerró la jornada en 923 puntos tras caer 61 unidades",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "El Economista - Últimas noticias económicas y financieras",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNG9kRl9JQmVwYVB2YUJ5clJWblRHRXdfMU9aX3JaLTlpd2VJRWtTa1ltN1RpV1dINXFFRVloQkJpZ2lhOVhTektVNkRwWnp2eHNUR2Y4a21ZLTUxX2p1TFZ6UEhxMjhhZll0WDUxZlFSX09aSkRlMXA4WW5lbmkyX2otd2tnb2psa3NNSzZIOVNRRmNmR1R2WVVieFFxS0gxelhQcnQ1ZWlXbUo0RE9PV0hISi03OXFYX3VuUWpxR2dJVWhyaWN0ZmFxYWRjd3YwNU95a9IB2gFBVV95cUxQc0ExOUxVM2wyWWZLODNua0pyUTVkZ1R5cnVWeWxrTUtMUTNhY3h2a3JHLUJlT2otYW9lVHY5eUlvWl9GNVpfbXFicTBveXAwVFBJXzJmX1prNkFRZ0FSVGk3cTMteEpLY0Uza1AxQkpSRGtKMzBRTkVwMkZMNTVhRHVRcDl6ZkhLVGVIQmdpT01PczVhUU1sUkw1cktYVzVsWXlNUWhjQ2lRV2RDdGtGUnpMWDhrMmtITVlteWpXTk5XaENPTVQtT2N3dnVUcUp4eUhaUFQ1TjQ0QQ?oc=5"
+      "fuente": "El Intransigente",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnhIRjMyT1JyTm1zS0U5TEI5SFpUNG5rSVdsS0hRMU1LdDVuTWZLV1BWcG92ZU1WZUhTZUpYU05EcXliUzA3X29NVE5tc1JtQVdvWlkwNFBFMUVjQXdHd1huOV85bGRocVAxa2pGWjdiYlVOR3U5cjFUaHdhNTNxNVdTMFZmeWxiNTlia3QwZURlYU1pTmpaVTFxSlNmTEtjYWN3ZFRB?oc=5"
     },
     {
-      "titulo": "Martín Redrado y la economía en Argentina: Cuando hay riesgo país hay que mostrar el color del dinero",
+      "titulo": "Jornada financiera: el riesgo país bajó con fuerza y las acciones argentinas rebotaron hasta 8% en Wall Street",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Voz del Interior",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHNYLXJTTGhSNUxlNjl2XzFQcE5fMnFuNkNoMG51cGp2MVRYRUhPZXdUN2VNZ291Y1lhSjlxMUJUcTRtdXRsZnNMaGtpNERvT19qczlKeUpCMl9vSUx5UlZyZy1FVFk3aUtGUVBBUTNjTlEyVnpnSjFZYXJhQmdvX0VfQjFkMHJlam9ET2d3Q2hRYnp0Z1NHaXV3ZDFDc1JiYVFoeGNWMUZjcktiOUlManU0OVZYMkcwSnc?oc=5"
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWoxTi1NZlV4cUlGTVdDZlR6S0tWZXd3MWhURDNXVDF6UE9pN3cxd0RUYmh0cUVrMC0xZ0picmt3UXJSYjd4T1BEQ0E0M3lWSTR2QjBBZXhCNldsbU5IQXFxaUVDcXZZXy0takh3a01SeHZBYmswMkhHUjdmWnVvN2RTUVZRejJjSXBKTnprNjRKc3dNSUd4MTNyMUQ0TGNlRzdKZU5QTEpmTmVJSVVDbzFTS0xVR0hUNEhJaE9oZElLV3FHUXRZV015OGFnYVZKeFRYSVg3T1E5WlFMS2JfdUxmZWo0OXVE0gGDAkFVX3lxTFBiUEpyNVJIaGgyRmotd1pDa2xXS2IwOG1hM3FuMVdicmF1bGp5d3A2TmNfYU0wOUljSWNsR1gyYnBrV1dLSlVrbmxKOVhNRFVJZG4tblJnbVpaZGs1eVQ3bWIwaTlSZERnREljQzVLa2pLMFJ1X1BfMGFEd3JvTE9na0ZraVplTkl6SFFvdnhwanJnemU3TWZvQmgzem5YQUxKbklwTk5PTEhic3A0OTNNY1ZDcV9UNEh3bmJVdzZNTUNVbkcxaExFNi1LX0w3WFRlQmFfczc0WWFpYkJwNFdpUVNfMU1fQkI5aV93U3VuRHItNnJEcHVEUE1aZDB0SjdnZDA?oc=5"
     }
   ]
 }
