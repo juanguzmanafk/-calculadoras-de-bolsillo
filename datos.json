@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T22:26:39-03:00",
+  "actualizado": "2026-12-06T22:30:13-03:00",
   "dolar": {
     "oficial": {
       "compra": 1595,
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1621
     },
-    "fuente": "dolarapi.com, 05/12/2026"
+    "fuente": "dolarapi.com, 06/12/2026"
   },
   "riesgoPais": {
     "valor": 923,
-    "fuente": "JP Morgan vía argentinadatos.com, 05/12/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 06/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 05/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 06/12/2026"
   },
   "noticias": [
     {
-      "titulo": "El riesgo país de la Argentina cerró la semana en 923 puntos básicos",
+      "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 6 diciembre 2026",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Nueva Provincia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY29rM2RHeC1vYXFqNjA0eDIwSXNrR0RhbGpleXA5YTdIMXJ5MS1QQnZPV1lGU3BTaVh0SkxocFB1VVJIYk9DdWJJVEF6TlRPZ1oyQjFvOS1oQTFTR01rdEhCZjU1bF9wY1BZZTlfU1k1T08zaHpsQzBFTWhLT1hScXZ4YmNYeHNMMUkyMmNWeDl1ai1reDhrMlVBbk9xTlZlNXlVMC1Qcmhlc25WcUxxNEhYRFFKUQ?oc=5"
+      "fuente": "Infocampo",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlBjdTEwZmJsLW54d1RFQ3U1VWRubmVBX3NJenBXaC1nak1oZkNGbXh2SlJocUg1WEJPUS0xSHRDaW1FMWh4b1pUcU1VWGhXQXhEbHBEWjNBSXpoMjQtdGZGYXVndk9XeVByaFg3SDZVWmphdUUzbklGZEdsT3FTZkhZTFlqUllySjFTVmZmbERBUQ?oc=5"
     },
     {
-      "titulo": "Plazo fijo o dólar en Argentina: qué inversión le rindió más al ahorrista en noviembre de 2026",
+      "titulo": "El dólar siempre está barato: las dudas que inquietan a la economía argentina, por Sebastián Dumont",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGg3OF93Z0UtdkhZQnc3cnYtNGdHTzhLNkNTTURrTWMtSG05Zm1wMUhYam9yVV9FNlh2SWh5c1N5STdnX0ZIbE5DYWxfNDNDV0FlWHc0MjdORlU5MVdEUWdvYW5LSW1fR2xEeklfcFpTWlRjY2ZzalJyc05RSDNxaVJBOFZUZU5VWkVSUG9DVDZvU01Wa0J1Ri1hR1pPN05DVXg2TEZRVFdfbHJpTzFKUUMwSWhta0V0cnRDMEdCX3I4MDNGTWludUVHTmdMSG56WWhhT3l3S0MwTXFWVzVNZGlpc9IB9wFBVV95cUxPemhNX2pCSGYyTFc1VjBJc2lOcENraGsyd0NnanR3bEtNUzZTMEk2VFdCdk5VQXhpdU5wcl84OVZNMWJrY05PaWJsZV9MS21EbE5LTndwRlFnak5xV1VaMFJWb2xaNUVrd1ZSc0xjbnA3dm9oel82YjZ2bThIYmJhSjdDZk9jU0prenNZZTl5VHcyZmNPc3NfenhZNG93RHVPTzRzUy1tR1VXNVhyek5keTIzT3BwNHNPQ1BPenQyRmh2TG9yQlJyVDFqeGlZMDhsSVhYcDNFMS1hdmptUXV5SlNISWk2NlNsVzdEX1M4Ym9IcjJRbHVJ?oc=5"
+      "fuente": "QZ | Noticias",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkdGNGtXbHBqNXFqVFBfWVFZcHZLdGxnRjl1VHE4WDVmZ095ZHB2RVdmTWhITzBzaDFDSDJLOHBTV2FVRmVlZTlvekd3MGtPOTcwU0dRMGF4amlHN3Y0cFJockNtaVAxa0pCV3FOSXZaaDB4VjRmQW5yTm1CVkJUaTF0M1JORGNtaHU1cFVEY21HNWs5d1JRRDhjMllGVVczTmU0ekpiMnpNQ281SVRuYlRsVm1adEhoRjNJajliSjJSaVZJcXVsMm52OEY?oc=5"
     },
     {
-      "titulo": "Inflación de Argentina terminaría 2026 en 31,1%: encuesta banco central",
+      "titulo": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByNURPVlhZSktzb0dEYWFROWVpaWFyR1hGU3VpcDh1RWJpTU5tTkwwM0xwR3dmOXZCYVBiUkFvUVVHbDQyY2tPWDJtd1BsMDVvbjdLQW9KXy1UVUlnTF9uVE40NndPVzc5UUF3cUI4WHRiSmNvSDlv?oc=5"
+      "fuente": "EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0RWLVFub2FBd1BJTlJEN1JYZUFBRDY0MUdySjdzdm5OcDdnMGotalJzVTg1ZDNBMk9MNlpleW1hb2dRVlo5R3lWZUM1MEJkR1ZFcC02VWFxRjU4akV3NW9TTVhBWG82X283OHVGSkpFZWVBcGNVNUVYbzdhXzhZa2w4YUE4aGxmLUNuNUNYNkFLR2FyR1p5c01sS2oyLVNDWGdNcUt6SGdQUTlUc1VpOW1uYlhqMkRKZFVv0gHPAUFVX3lxTE0zaTQ2VUdwUEIzYmRZbFRHQWlHUDY1OERnZkdHVk84bWZENFVtTW5KdmxlcTRoNWIxY2pXZ1NLdFhJT1VuZ0tYT0lnb2tXa3o1eWVhaXAtY2tzc0l0Y292RHF1U1d4Mkt2cXpBOTJ5a3BxLXRVMDdVYTBXNEVIbXNBdl9rbFc4U2N1bmUzbTVNanZoQ3k1ZmdTQ3N3VVFUYTRfQk1FZUxvNG42THJ3a1BjakNzdXVrcHBxSlg5MXZ3QWJhNEJqUG9iWFJaUDE5UQ?oc=5"
     },
     {
-      "titulo": "RDEco: por qué el riesgo país no logra bajar y qué necesita Argentina para sostener el programa económico",
+      "titulo": "El mercado ajustó sus proyecciones: espera un dólar más alto y una inflación superior al 31% anual",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDlrbEg2U3pkMFJRRnE2QWFDTW4yMFltaC1GOHFGM3pIeE11WmFmMFdyNGJzMHFya3NwaEZBZlMtS0paNDBBY25KVkNxVVdFemtucXJfV1JYaXNTM25tUnVraDBnOEVjSXdiZmdFb0J5eFJGUklKU0pBYzNKXzg2WUhkMGVFdlFhcUloLVNUbWRjREU2bk9SLUFhQ3Z0RDhvWW9MSlF2b1VLZXRBb3VrSGRLTktTenlNN2tBRDZxTGo4ZEVBZkZXdF81bGdablpDRHlCTmJoRXJxVUVkazd1U0tTVUl0dw?oc=5"
+      "fuente": "elheraldo.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMXI4bkNCZVc4YUkxUGpTeXlac09DNmRXbTF5aGlxV0dzV1l3QjBWekJQZXA0c2YyZG91VGFFWXJQZEppUjh2LW9zMVZsdjMxSEdMTWk1SHA2VVVIdnFjT3p4cmFNbWdIbmF0SlRFdklfMTk2RWo0NDNYeVN0RGdXeC1NT2l2S0tBMkI5dkdlZkhnVlNZRF9RU2RxM2lwelJSOHg3WS1Zak5PaThWdWFaV1lUbFJNbk5McGsxY3gyalZTcEhwTXdlUjJVYmhQQjM3dVlKSEVGcmZXVEk?oc=5"
     },
     {
-      "titulo": "Riesgo País: Argentina cerró la jornada en 923 puntos tras caer 61 unidades",
+      "titulo": "➡️ Elaborado sobre datos de la UCA, el INDEC y el BCRA, sostiene que la suba de la pobreza no es un error de cálculo del Gobierno nacional, sino el resultado de un modelo que el país ya conoció con la dictadura y los expresidentes Carlos Menem y Maur",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "El Intransigente",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnhIRjMyT1JyTm1zS0U5TEI5SFpUNG5rSVdsS0hRMU1LdDVuTWZLV1BWcG92ZU1WZUhTZUpYU05EcXliUzA3X29NVE5tc1JtQVdvWlkwNFBFMUVjQXdHd1huOV85bGRocVAxa2pGWjdiYlVOR3U5cjFUaHdhNTNxNVdTMFZmeWxiNTlia3QwZURlYU1pTmpaVTFxSlNmTEtjYWN3ZFRB?oc=5"
+      "fuente": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LeFZKSUZKOU5vYjdEMlNyM0cxR1hDV1o5NzdyLWNTN3IzNzJRaUdlQXlHaWk0eGdqOE5zZzYza3VKLUpkeHpBV3YwSkQ3YzJFbkE?oc=5"
     },
     {
-      "titulo": "Jornada financiera: el riesgo país bajó con fuerza y las acciones argentinas rebotaron hasta 8% en Wall Street",
+      "titulo": "Dólar 2027: los gurúes de la city ya lo ven por encima de los $2.000 en el año electoral",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWoxTi1NZlV4cUlGTVdDZlR6S0tWZXd3MWhURDNXVDF6UE9pN3cxd0RUYmh0cUVrMC0xZ0picmt3UXJSYjd4T1BEQ0E0M3lWSTR2QjBBZXhCNldsbU5IQXFxaUVDcXZZXy0takh3a01SeHZBYmswMkhHUjdmWnVvN2RTUVZRejJjSXBKTnprNjRKc3dNSUd4MTNyMUQ0TGNlRzdKZU5QTEpmTmVJSVVDbzFTS0xVR0hUNEhJaE9oZElLV3FHUXRZV015OGFnYVZKeFRYSVg3T1E5WlFMS2JfdUxmZWo0OXVE0gGDAkFVX3lxTFBiUEpyNVJIaGgyRmotd1pDa2xXS2IwOG1hM3FuMVdicmF1bGp5d3A2TmNfYU0wOUljSWNsR1gyYnBrV1dLSlVrbmxKOVhNRFVJZG4tblJnbVpaZGs1eVQ3bWIwaTlSZERnREljQzVLa2pLMFJ1X1BfMGFEd3JvTE9na0ZraVplTkl6SFFvdnhwanJnemU3TWZvQmgzem5YQUxKbklwTk5PTEhic3A0OTNNY1ZDcV9UNEh3bmJVdzZNTUNVbkcxaExFNi1LX0w3WFRlQmFfczc0WWFpYkJwNFdpUVNfMU1fQkI5aV93U3VuRHItNnJEcHVEUE1aZDB0SjdnZDA?oc=5"
+      "fuente": "Ambito",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVlWUmVYV1cyMTIzYkJmaFp6TW5zTWxyUGh2YU9kSVlTRXhmVU1SRmdkY2dISzZ1bS1xek9uR05hcUJLNDA1T0JTaFhZbmtNSXk1eENJb1hPTlBvbkViUi1qbXN6Rk8zc3JHMGxBUTd2UzF4cE1Jbm9nb0pGaDdtamxQWmJJMDZvV2l0enBNNmNJUnlkVmh3cjZtTmdmNTd2ZnUzMUIzdkpFdWtlQ2thNlE3UdIBuAFBVV95cUxOak5BV0JuRmVmSVJjWnFZOXh4ZjgySWdISG52aUR1VkctZ0h5Z0NQTy1DMjRFRGNwbGJkYVd1ZE9qU05GUG15NngzT21pUjVJM1ZUVXJlQUk4bU14X2VPZ0F3MHVnMTIxcVJxbExxZ1FfbG1POU90RkgzRkZGRFIxdHBIUEc0UDhFREVOR3pGM0tqQ25idXo0TEswdk9hdjhiZGppcXgtQy1YU3I2Qm5GOFZCV1R6U1pE?oc=5"
     }
   ]
 }
