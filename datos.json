@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T22:30:13-03:00",
+  "actualizado": "2026-12-07T22:30:38-03:00",
   "dolar": {
     "oficial": {
       "compra": 1595,
@@ -11,7 +11,7 @@
       "venta": 1660
     },
     "mep": {
-      "venta": 1659.4
+      "venta": 1662.9
     },
     "ccl": {
       "venta": 1749.1
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1621
     },
-    "fuente": "dolarapi.com, 06/12/2026"
+    "fuente": "dolarapi.com, 07/12/2026"
   },
   "riesgoPais": {
     "valor": 923,
-    "fuente": "JP Morgan vía argentinadatos.com, 06/12/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 07/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 06/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 07/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 6 diciembre 2026",
+      "titulo": "Bonos argentinos retroceden en Wall Street este lunes y rebota el riesgo país",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infocampo",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlBjdTEwZmJsLW54d1RFQ3U1VWRubmVBX3NJenBXaC1nak1oZkNGbXh2SlJocUg1WEJPUS0xSHRDaW1FMWh4b1pUcU1VWGhXQXhEbHBEWjNBSXpoMjQtdGZGYXVndk9XeVByaFg3SDZVWmphdUUzbklGZEdsT3FTZkhZTFlqUllySjFTVmZmbERBUQ?oc=5"
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRWFDNm56MEJRak5UWlYtalQ5cVAwVVNDdGs0Mk9Udzh2ZjhpamF2bnV0bWNUTExLaEtzcjBKUDZnN2NValU2UGlPT01aRnRxSFBlbS16eVNsNTBUdWUwYUtpZXhWVXBBY2RwLTlYLXljYl92NTVEWVJNWXhTenEwR2dzZjRfRTlaODBwaTVnWE5rX09lLXJuQ0VpSkxZZnU0ZWZkdHVyOUROTWhKUkl6TlY1ZVZLdHptZ3RaWTVfVHNlSVNzUmVxTlJqOG9qUdIB4gFBVV95cUxPSU1mZ2gxQnVyOUR2a1lSMTh5dkxuajlzRUhtR3kwaHRLeDFSdzhuZHBOX1FEeFpHUUhCTWdqaHcwWFZEOXVISW9QWTJPT0g3dlExWTNsX3BicGVOMEhLRUdxb3RPR3YyVG9XMnRZQnVIbG5ianZEaXZveDBRQmd2ajBtcDcycU1XY1BXZzNsOWRGYzNDN1RBUTJtZUJjclFPS2FKVnNjNnN0N1EzQlk3MnBHU1dVU2ZSMllBUi1jN0NlV3B1MWdvTWd1Wld3dUFoUHFfX3AxYU14WUViMHRQWG53?oc=5"
     },
     {
-      "titulo": "El dólar siempre está barato: las dudas que inquietan a la economía argentina, por Sebastián Dumont",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "QZ | Noticias",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkdGNGtXbHBqNXFqVFBfWVFZcHZLdGxnRjl1VHE4WDVmZ095ZHB2RVdmTWhITzBzaDFDSDJLOHBTV2FVRmVlZTlvekd3MGtPOTcwU0dRMGF4amlHN3Y0cFJockNtaVAxa0pCV3FOSXZaaDB4VjRmQW5yTm1CVkJUaTF0M1JORGNtaHU1cFVEY21HNWs5d1JRRDhjMllGVVczTmU0ekpiMnpNQ281SVRuYlRsVm1adEhoRjNJajliSjJSaVZJcXVsMm52OEY?oc=5"
-    },
-    {
-      "titulo": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0RWLVFub2FBd1BJTlJEN1JYZUFBRDY0MUdySjdzdm5OcDdnMGotalJzVTg1ZDNBMk9MNlpleW1hb2dRVlo5R3lWZUM1MEJkR1ZFcC02VWFxRjU4akV3NW9TTVhBWG82X283OHVGSkpFZWVBcGNVNUVYbzdhXzhZa2w4YUE4aGxmLUNuNUNYNkFLR2FyR1p5c01sS2oyLVNDWGdNcUt6SGdQUTlUc1VpOW1uYlhqMkRKZFVv0gHPAUFVX3lxTE0zaTQ2VUdwUEIzYmRZbFRHQWlHUDY1OERnZkdHVk84bWZENFVtTW5KdmxlcTRoNWIxY2pXZ1NLdFhJT1VuZ0tYT0lnb2tXa3o1eWVhaXAtY2tzc0l0Y292RHF1U1d4Mkt2cXpBOTJ5a3BxLXRVMDdVYTBXNEVIbXNBdl9rbFc4U2N1bmUzbTVNanZoQ3k1ZmdTQ3N3VVFUYTRfQk1FZUxvNG42THJ3a1BjakNzdXVrcHBxSlg5MXZ3QWJhNEJqUG9iWFJaUDE5UQ?oc=5"
-    },
-    {
-      "titulo": "El mercado ajustó sus proyecciones: espera un dólar más alto y una inflación superior al 31% anual",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "elheraldo.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMXI4bkNCZVc4YUkxUGpTeXlac09DNmRXbTF5aGlxV0dzV1l3QjBWekJQZXA0c2YyZG91VGFFWXJQZEppUjh2LW9zMVZsdjMxSEdMTWk1SHA2VVVIdnFjT3p4cmFNbWdIbmF0SlRFdklfMTk2RWo0NDNYeVN0RGdXeC1NT2l2S0tBMkI5dkdlZkhnVlNZRF9RU2RxM2lwelJSOHg3WS1Zak5PaThWdWFaV1lUbFJNbk5McGsxY3gyalZTcEhwTXdlUjJVYmhQQjM3dVlKSEVGcmZXVEk?oc=5"
-    },
-    {
-      "titulo": "➡️ Elaborado sobre datos de la UCA, el INDEC y el BCRA, sostiene que la suba de la pobreza no es un error de cálculo del Gobierno nacional, sino el resultado de un modelo que el país ya conoció con la dictadura y los expresidentes Carlos Menem y Maur",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LeFZKSUZKOU5vYjdEMlNyM0cxR1hDV1o5NzdyLWNTN3IzNzJRaUdlQXlHaWk0eGdqOE5zZzYza3VKLUpkeHpBV3YwSkQ3YzJFbkE?oc=5"
-    },
-    {
-      "titulo": "Dólar 2027: los gurúes de la city ya lo ven por encima de los $2.000 en el año electoral",
+      "titulo": "Los ADRs cayeron y el riesgo país se mantuvo cerca de los 1.000 puntos",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Ambito",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVlWUmVYV1cyMTIzYkJmaFp6TW5zTWxyUGh2YU9kSVlTRXhmVU1SRmdkY2dISzZ1bS1xek9uR05hcUJLNDA1T0JTaFhZbmtNSXk1eENJb1hPTlBvbkViUi1qbXN6Rk8zc3JHMGxBUTd2UzF4cE1Jbm9nb0pGaDdtamxQWmJJMDZvV2l0enBNNmNJUnlkVmh3cjZtTmdmNTd2ZnUzMUIzdkpFdWtlQ2thNlE3UdIBuAFBVV95cUxOak5BV0JuRmVmSVJjWnFZOXh4ZjgySWdISG52aUR1VkctZ0h5Z0NQTy1DMjRFRGNwbGJkYVd1ZE9qU05GUG15NngzT21pUjVJM1ZUVXJlQUk4bU14X2VPZ0F3MHVnMTIxcVJxbExxZ1FfbG1POU90RkgzRkZGRFIxdHBIUEc0UDhFREVOR3pGM0tqQ25idXo0TEswdk9hdjhiZGppcXgtQy1YU3I2Qm5GOFZCV1R6U1pE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtmai1BZjZacktBdWthSjFDR2otdDRPeENFZk81MnZPUW1sR3JXNWRza2NDQ3pLTVZvNU8wZG5WdnAtc21zeTM1c3RsREZEcXhCUGN5emEySXhSdW9SUmhUVlpOZ2lGbW5PN2NlRzlNeWJqcFd6UUJfTVhFanVuQTE5aWt3bWdIMHNJZkcwelpOcUJiREtJZjRqNHdMbnRWSkJpbHlMcTJNTlV0N2fSAbMBQVVfeXFMT0V1TFZIVmpLWE5XUEJnU2JpWWdWaGsxSWZSVk5ZUXhaTVVGMmNuMnFHZ3RBV0dfcklkR0NQZks0MERMUy1IeUhkSFJEU1VSYlhzQUdrd3dJMHBIU20yWmpYbngzLXdkbVIyVmZJRkYzU0dPdVhNSFJqRmhLOGxOLTlOWjhUWk8tQlVSMFY4Q3VOcVc3SllXQzNkTTVJM2NoRGhNdmEzWFM4d2tqV2p4RG5PV0E?oc=5"
+    },
+    {
+      "titulo": "El riesgo país sube a 937 puntos en un día de actividad financiera limitada",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "lagacetaonline.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTd0V0lXOWRObFBpajZPUFZ3VUxvUVVKYUlWLXdPYUlPNFZqX29WOGtsVHFIVDA1TlhpLURWUnlEclJKckI5aFpMbXF4YTZiU181eTRDTlo0VkJ0YV83NEN6QjVjS1hJOE1keHVQNS1xMUZYRGdIaXowNENJWVVoVmkwWmJCQjIxVmdIa244czM4YUwtZFFJb3JjYWxiQmZzMXJhbXJ5OHM1aDlHX3BmYnREbmt5Zw?oc=5"
+    },
+    {
+      "titulo": "Reservas: pese a las compras del BCRA, la Argentina cubre apenas el 41% del nivel recomendado por el FMI",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZXZycmpjSGd6R3A1aW16QzJ1eHdFTEhqcWlXTzJIS0VHbnFWN3RpY1VoZy1YZjhSYVpsd1VLMDRZRzJPYnlzTGd1NXNaWW91SzNrNTlkYV9pRlB6N3VVcGZySTlyUDZHV0o0NS13M2RNRGRzTDNMNUxyNTY5RDhmR3d6NHY5Zmk1eHRDZWRvZ2RxQzZ3Q0lLaXg3ejNmcXg4NTBfRVVNM0RqWHZxTEd1Z0lfWl80QVVyOHJSM1dVSTVVeGxMaklBOG01bHFHRTNlN01BR2JXbkg0cXZYckdz0gH6AUFVX3lxTE05RDVyNlgzcUt6Tkw4NEtmUHJhdjBYUV9fTjZFdnlXTDZDazBqUTBGWG50SzN3THhMb290V0FwTFlVUXNxdExnTk82bG1ydnRVckFTemUyd0lyZmQyaEcwSVpxOVZ2MTV5Y1ZxRFZaZEhMNnJNTUo4RWsta3RJTU1DYVdCZ3pLNTJJT3pTWDBDM0lRWW82ZUc3YUNlQVRTZFp5X2FGYlE5MEVEc3R1Z0VsNmtpVEFvX2lGYXU2cWY5U085NnVra0FTUndJdi1nWGJsY1VvQjNNVFZianRoWWJ4aVJPcHd3czFCYlZGX19hVnFQZ1h4Z0hIRHc?oc=5"
+    },
+    {
+      "titulo": "Riesgo país hoy 07 de diciembre de 2026",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Infocampo",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQUTYtU0JRZ2ZHa2VDZ0o5cEhaaHJhTDBrR1EwdWxkOE4zZTVvU1lwN0Y2SExORkZNQzVyaDFMa0tnYTc1eUFOX0FqVENjTmJlN1NQZkZBdnRKdXI5RUdZVkxza2NIM0k?oc=5"
+    },
+    {
+      "titulo": "Milei y un acto para inaugurar la nueva carta orgánica del BCRA",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Corta",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDFRbE9aVlNwYVQzRC1qb3BhN1oySVR4VzBYQXBKOXZheHZ3ZVVMaS1IUmtxcGU5eU1DQ25mQ05KcGpVSzNkek5zYUxEUUpwUHFNLVRvRnJYSkE5VzhVX0FOZkVZMDdLbDNOSnpfazRYczM5UURTOUN0aU80N3RXZnBEb2JMTzTSAYwBQVVfeXFMTjhocEItQTlsOXhsMVJkWldiWHlocFBlZG5hNXk4RXluWTBlRVJIcWJXZHNVaGEyUGJ6YVNNSUdoSG91N3AtdmdLdWJLdVotWDZyM09ORy1oSHc0bVp0cHNJaDQ4aGJ1QmUyZU1mbFdrQ2JCRHFQbno2RXJOcVVHdWptcUI0UGVkLWhwSGw?oc=5"
     }
   ]
 }
