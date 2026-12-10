@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-08T22:34:32-03:00",
+  "actualizado": "2026-12-09T22:55:37-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1595,
-      "venta": 1645,
+      "compra": 1600,
+      "venta": 1650,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1640,
-      "venta": 1660
+      "compra": 1655,
+      "venta": 1675
     },
     "mep": {
-      "venta": 1662.9
+      "venta": 1674.4
     },
     "ccl": {
-      "venta": 1749.1
+      "venta": 1755.2
     },
     "tarjeta": {
-      "venta": 2138.5
+      "venta": 2145
     },
     "mayorista": {
-      "venta": 1621
+      "venta": 1625
     },
-    "fuente": "dolarapi.com, 08/12/2026"
+    "fuente": "dolarapi.com, 09/12/2026"
   },
   "riesgoPais": {
-    "valor": 951,
-    "fuente": "JP Morgan vía argentinadatos.com, 08/12/2026"
+    "valor": 898,
+    "fuente": "JP Morgan vía argentinadatos.com, 09/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 08/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 09/12/2026"
   },
   "noticias": [
     {
-      "titulo": "El riesgo país de la Argentina cerró la jornada en 898 puntos básicos",
+      "titulo": "El riesgo país de la Argentina cerró la jornada en 911 puntos básicos",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTU5iNk5sRlZXQmhrcHA5SFh2cmVtdDdHRnIxLUtRLXNvanh5M0JKeGdUQzV4dXNXdEpyNkJHSUEzNHVlSU5pXzNicmdSY09HdHpHVWV4RWMxdjNGbWY3cFVCR29od1VWejAzUVltODFuZXpxOHlsMHgzb0JmX1dZN1hCd3huSzNnR3NaODZndGxyM1FQLUN2TWtZemFIZXBWTU5aQUpvOFZBaXdFVzZUaU5jdUhVWWktNE9yNXNiN2xiVVlwamxJb1Jra1hZdGdudkHSAeABQVVfeXFMUEZrT2JiTHJHdnZQY08xMWZqeGt5RUNMeE5RbldmRVowN0cyUU42Z2xzZHM2a29kYnRXbGZWOFhBWjNyTmF1OXlQOUk0d0xtMTdFQzJiWWl2MjVJS2ZlN2I3QXI4N3NJajBGZ3FSWENRMm43end6TlFCZENzUy0yRTRBX2FTNUhJS0dMT3phLWFjaF9OSlk3Z1JYVzJWelFlTnRQRFZaY3ByVGlwWlFSMXM5a2lucHU2c3hTV3pwbGxNejlETWtTTW9WM201VVZwdVBCMXhfQ1p6VUtHOEkyQXE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzNiZUxTek9rdlJhNUdsdW0yMWI4M2dGeFdRWDBDVmQ1bl83enJtVzhpdXMzV1Z2MFdOXzZxeEswSC1jOENrMHc5U2R1ZlFWY190Ync2dEtIRE9YSG50RktFVkR5X0ZyTFEwZlhUcHYxZGF4ZEdyWmZ0aHR1dE1vVGlKYk5SamxuSkNOWEZZVE5xQ2pPYU0xR0NoTEpwT1lsVjJmM2VwQjlIUURBdmQ2MjMzYzlXZmRmOGh3ZUdVNGd5c0ZaSTM2SEZZQ2llQjZ1U1HSAeABQVVfeXFMTjlISUxOZzAzNWJMQ2NWM2twUTFONU5HR29QRElKVlk0UE9rZ0dtUy1NYmI5RnVaWlF4MUh2U2Y3OWI3UTl6SHd5NlJQVzVyTmFkMVpXa21oeWxRZGVqX1ZWUmF3V0ZjVUZKallXNVl4N0VaakZjNTY0WU1jUm13czJudEhzbjFWQk02bWsxeHhrWUpMQW1VeVBCb3dSRmhLVG4ybkFfRVVoMmpOS0Y3S05MWWxWQVlDOHlVbndzTHItbWFXaTBjOTI2clF5UFY4aW9MZGFRcGUzRWZnTzRvREc?oc=5"
     },
     {
-      "titulo": "El riesgo país perforó los 900 puntos y cerró en 898 unidades | 8 de diciembre de 2026",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IeVZYRVV1TEF6NGwybVM5bEpuSmdCeVRWQ0lFX1lvOWdqVUtiOEhtOGlLVmw1dEcwQXcxUjNyYzRySW5xYmZuektGSUJsQTYyT3pBNW1PMGRDMVNUUjRLdU9UVUJHNGVyVFNF0gFwQVVfeXFMTUdOYkxvLTJ3QXFjX1JhbjhaOEJWYThPYkJNdGV1Qnd1dWNaV3MtZzc3M0VnY3hVbnFFVS15SUx0N04zUFhMcUROS1JUd1YxOVk1eWpVMzVwZWFFeHN6dkNFQXZBY0ZrbDYtQl9IanN6NA?oc=5"
-    },
-    {
-      "titulo": "Dólar blue: a cuánto cotizan hoy en Mendoza 8 diciembre 2026",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Infocampo",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0wtQ3hrMHNjZXhtd0hycUhOdDI2MVQ0Vmt6SmpIamNFWnI5akpET2ZpemcyREhTZkltMUNTZUNwT1VDXzdDNmZmU082TlZHbWVEWmhhT0tWYjhKeUtONWp2UG40azhEdzdTYlRrNHJ5dW1QbV9oN0prYkZrNFZDaXhhYk5aX2xDMkFmdlEzMmN2UQ?oc=5"
-    },
-    {
-      "titulo": "Cayó el Riesgo País de la Argentina y se ubicó por debajo de los 900 puntos",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "TN24.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkpGNUJjT29lUXJjaV94aVVidF84SHBKRkk3cUxONFI5bUlxMkoxc051LVJLdjdQWEk2Mndzb2lvVGoybk52NDl0OW1EZ3c3d1lGY0hMZk1YNE4wRTQ3Qk5YZG1wRDZDS1NLWEJaRXlkMFlVZkNrSTFrc3RjQXlIa0RkUFUwUFREVVk5RGRKdmdRUDlPcnI5Y1ljc1ViVjAtV2ozQ3V4OA?oc=5"
-    },
-    {
-      "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
+      "titulo": "El riesgo país volvió a subir y las acciones locales avanzaron tras la decisión de tasas de la Fed",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkt1ODdWRGNVSEl5M3ZwWkw0MmVUbnd1SHZNdnlybUlJYXFZWkc2VGhXU2ZZR0ZPeEh2SEZwMUR6SkNKRDh6Wnk5VmF4cktMR1pmVWhkeG1SRWxVdG9pZkFvVkpaYnBEMHh3eW9HeEhQSEpkUEhlR0Y0eFZzM1F4VjFRLS1zcC0tNWY0U0I5SDJEYmxZNWltenlaNWZjaXA3VFFSVFBSLXJVbmlrbm12ZGs2NWVsNGVuQl9KNEVwTWtsZUpvckxUaUlGWdIB5gFBVV95cUxQQUhNTXBpNF9sVVVaNlhTRTRFcWIyMVBhOFZKUUZ0ZlNqODBsSW5pTE1iU1FkLTFWZVhVNXZXU29oYlhCUXVGSnFaU05Id2NFVjhYb0tpM25UU1dLSTNldUZfeHdHdEoyMVJPVlVVd0Q1ZDNVN01PM1VXeWFVWUxsSloyejlzUEpvclJLTGtjMFBZNmpudjMzWXJ5SXdjS19pT2cwX3V6SzljaXYzVE4yQlJwT3lRY0Z3Y0YzUDFFbDBBVERNUU5IQWwzTkxtclFzb3VyTE5xYkpiQWVoMHk5VkF2c0tqQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1VjSi1HNGNybnAySzRZUUxuOU9VY3d0eXdGSlVPU3Iyczl0cFhLMlpweS03dHRqbjRmUUN4YlJ0cUhDYU8wa0JWdmFFQWJ4YmZiekVFSGxDM0JseDc0QkpDN054TmR0ZHdLNHRmQklHYkhtNkFLeVhXRHNFWVdoZ2JkYS00dXpxbWg0WUpldXA2VUtfQzZwdHo2dko5bXdtM2Z4THBEY3ZXVjltYmM4aG05Slp4S3ptSl9aR3VYd0dIaFg3RjJmR3RSb3FUd21KVkNpbHBn0gHwAUFVX3lxTFBEcXBMZnU0dUJGQ2ZUc3lwU1NRcWFuWDc4VHIzSFljemxuRllTMFEzb1h1VmNnQ3Y2Q3UzZUtTdGRSRUFaR3lFN2lIa2hnN0lzTUdpSm9tM1FabUE0bVEyeC1jY19rNlhXTUlneUFhak5MOHQxRThGRXREVlVrTnRFRDBHbm90dUx6dUJjN2t4cHQwVFVmOTk5WXl3Rm1ick1ILVlpNWd4YzlqZ2xaV012LUxtRUhzNVRBeGREZkI3bzRrX1JUdE5DcTl6LVkxMmVBTGlielVsT002b2dZdFlWVmxydV9vTF8zMmg4Q2NZbQ?oc=5"
     },
     {
-      "titulo": "El riesgo país cede a 924 puntos en medio de la volatilidad de los bonos y la caída de los ADRs",
+      "titulo": "Banco que mide el riesgo país dejó a Argentina fuera de sus mercados preferidos para 2027",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcTdrOWVzVnZEVlpEUFVYTzAwQm9uOTNrdHR3SE5veFp4elRZLUI5UWkyTHhXZkRBZXQ0QWNRb29ocnBTODlPak9nUjl0U0E4eGJIUHV1dFdoZ2FSY3RqUHRtTHdnQWRuaEU5a1RHOHpJekx3TEF4TzVVMy1FQzJja3d0bnpQeHpBY2RINXYxUXBWTF9BR0NLRWIwTjVJcDUtX1V0UmlvU1o0NkUzMXZxQ1hqbE9odXFPcUZwUVktR3VfVnByOXJfbjlQcWNUendKUWtISnRtZ2PSAeABQVVfeXFMTlh1OGlqYVVSUk5rUXhNanpHZFdmc0NYdDNPakE4N1UxdXR2VmdnWXBCMzZjWF9CWV96a1pIVk9mY2RPdS03dEtkMHFfNGdHRkljSkRGQzZNZkl6elRqU0NxLXlhS1VmS3h2bXJOYWhFWUs4V0VqY0pRMHVHbW9ieFV1YkdfWXBBcXF0N05IcjNaQjhrbGZrSUVQNGRHSk85SFl2eVQ5eW8xbHJ1ZjI0azZlY01YWE5BV3dKRzF4a1M5emxROG81bG40R1o0SVBzSVl4Nm5hWmFFN2hYV3RxZVc?oc=5"
+      "fuente": "iProfesional",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmdrSE03ekgxLTZaVExackk0SGdjRENUZGQ3NVIwUUgtampMNnlCTl9uZkVsckkxUXQ2eU1HT2JKM1JNZjdHcF90QjB0RVVjdnNaYk9pcUw4YjRvUXpaR255ZWRuZXhNcU9wTTYtX2Jzc3JJOVdJZS1zd3RNSFNJTUJvZDg3VkR1dlEwQ3FXd1kxTWtoV0FDUERTN1NfblJaLTM2MlhOTnBKdG9CTzk2UVJxTm5Oc2FuRGdIdUZyR2VIaW1mc1Z2TXJJdTVHMEXSAdQBQVVfeXFMT2VCTmpZMERiTjM2OG1uaGtXSW1BRlkyZjVIc3k0bkN6RW1tbzNFN3hRTTJFb3BDNUw2RUtrV3lPQ1R1a0lxamF6LTF1cDd2WlhoYm80UnN1bEFzcFZtVXlDX21TUkVWcHFmUER4RjlObXlxVC0tSEhySjRLeFBLeFZJTVBVVU8xLTVjYUdTQnNzQmZZX0piMzZPZFNvN0RWS1g2LTdkeVRwdmdpUV9qeWFkTy1YRTF1X1JoZFczQmVGeENmcnh4QkhaWlFCU1p5RC1rbzU?oc=5"
+    },
+    {
+      "titulo": "Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cepo a la decadencia”",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMlJ0dXdHcXJqcnFXcmR2bzBMM3lkWm42NV9ja2N5U0NoWFpUSlNoY3VlaV8zOUtpZVl4RW1fY2FqeGRKRFl1dmIxaTBzOXBqZjNTaWlfLUdrRTN2a1NKYk0yejFMNVBicVZRdzhQeWwwMVRKOUNiT2RnVUhlQTZRMHBYM0pCbkNJM3RQQTcyTG5vS0QzbVdxZHJOaXM3N3JmYmQyVThfM3JXMHk2R2Y4ckJCMEVMU0hXZ3NiSGc2RGFZdFpkV1JXVzNySnJXaDQ?oc=5"
+    },
+    {
+      "titulo": "Milei encabezó el acto de reforma del BCRA y clamó: “Carta Orgánica kirchnerista, ¡afuera!” | 9 de diciembre",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmNtbmNEUy03Ym1NVGV0UUlhUlQtaGUyM2YzamtpMWFEcG1LR2tLRzNLTUJ0Mll3cE84SnFPRVVpS1RPaEg5XzJqeHVfeUJDUE9maC10dHpOTDVrUGR6blJQdk1wdDRmRE5DZVJpNmRuaVI5ZFA2ZkZkQVgyMklvN0ctV0VUaGtVaGZWelJxZTZsQ3VJU2E2OE9LbzBwMDZabkp4bEE1cnJJSTRPTHpzZS0zRFRXWGdKb2lSdjduZU1sc2Ja0gHKAUFVX3lxTE9XNklpUXFzUjd6aEdJRkUzcE5JRnRrMnZJdjNNTEVjSTVwUlQxUXRQM3h1bkplVTkzTnQxOTI0SUpRR3pNM0VJenFzdlFoR0dtUlJsN3hrVEU3ZVJ2dGpvRklDcVFnX1dQcVltYlhmX1kzejJCOGR2N2VJX1Z1WDctOEtYS3l6V25qbTV1RXBBY1JkZUFnOUJCYjlFUDVpVFlWdXVUSmlqOHRvc3RNWThYaVh5VXYtZ1EyM1BqOUZwQ0E3M1ZrSHVXYmc?oc=5"
+    },
+    {
+      "titulo": "\"Sacamos el infame cartel\": así fue el momento en el que Milei retiraba el letrero de la entrada del Banco Central",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Clarin.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTzVtOXgzTE5seERnMFlDUEVKTHNvbGVsSGZjaHFwWC1PN2FJdGFNdE1xdUZoN08zdUF3VWFwb2xzUVdHcGVrUXpJbzNCZXhvZkhOYlhFcXBwcDk1eVNCdTZZMG5jbmtYSlJNWEUtUnA4RFBpdHR1cGcwUU9DUWt1RkdoT21VVlF2dVItTklJRkdHTzJQZE9BM2hHbHJrMnNnUWJSc3JpUDNTdUNzLUpjVmNUY1VmeFJ2THkwQkMwYjE5dw?oc=5"
     }
   ]
 }
