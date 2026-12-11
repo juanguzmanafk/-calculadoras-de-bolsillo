@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-09T22:55:37-03:00",
+  "actualizado": "2026-12-11T12:08:15-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1600,
-      "venta": 1650,
+      "compra": 1605,
+      "venta": 1655,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1655,
-      "venta": 1675
+      "compra": 1650,
+      "venta": 1670
     },
     "mep": {
-      "venta": 1674.4
+      "venta": 1660.3
     },
     "ccl": {
-      "venta": 1755.2
+      "venta": 1756.4
     },
     "tarjeta": {
-      "venta": 2145
+      "venta": 2151.5
     },
     "mayorista": {
-      "venta": 1625
+      "venta": 1630
     },
-    "fuente": "dolarapi.com, 09/12/2026"
+    "fuente": "dolarapi.com, 11/12/2026"
   },
   "riesgoPais": {
-    "valor": 898,
-    "fuente": "JP Morgan vía argentinadatos.com, 09/12/2026"
+    "valor": 923,
+    "fuente": "JP Morgan vía argentinadatos.com, 11/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 09/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 11/12/2026"
   },
   "noticias": [
     {
-      "titulo": "El riesgo país de la Argentina cerró la jornada en 911 puntos básicos",
+      "titulo": "Javier Milei promulga en un acto la reforma del Banco Central de la República Argentina",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzNiZUxTek9rdlJhNUdsdW0yMWI4M2dGeFdRWDBDVmQ1bl83enJtVzhpdXMzV1Z2MFdOXzZxeEswSC1jOENrMHc5U2R1ZlFWY190Ync2dEtIRE9YSG50RktFVkR5X0ZyTFEwZlhUcHYxZGF4ZEdyWmZ0aHR1dE1vVGlKYk5SamxuSkNOWEZZVE5xQ2pPYU0xR0NoTEpwT1lsVjJmM2VwQjlIUURBdmQ2MjMzYzlXZmRmOGh3ZUdVNGd5c0ZaSTM2SEZZQ2llQjZ1U1HSAeABQVVfeXFMTjlISUxOZzAzNWJMQ2NWM2twUTFONU5HR29QRElKVlk0UE9rZ0dtUy1NYmI5RnVaWlF4MUh2U2Y3OWI3UTl6SHd5NlJQVzVyTmFkMVpXa21oeWxRZGVqX1ZWUmF3V0ZjVUZKallXNVl4N0VaakZjNTY0WU1jUm13czJudEhzbjFWQk02bWsxeHhrWUpMQW1VeVBCb3dSRmhLVG4ybkFfRVVoMmpOS0Y3S05MWWxWQVlDOHlVbndzTHItbWFXaTBjOTI2clF5UFY4aW9MZGFRcGUzRWZnTzRvREc?oc=5"
+      "fuente": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdIajduN2FkZWVab2pfV0ZUTDlxOTdEcW1tZXhvd3RQMS1acFJGb0ttSUlHMzYwSzZLY2RQYlhmcVZGekJMdFZObHN4S3A2X2l6bmFuVHVubDZqR1F6MW5QY2p6UURYVUhGN2Voc1E0LTljSldqcVpFVjQ3eGlxd1dHakRRbjF5VEN2UHFvbDZqSFoxdDFES0RzUFdma1NyWHfSAaIBQVVfeXFMTTI5ZFEzcHFMdFVmUmxNTFBJTlEwU1pKcmtBTWp5YjVUSTYzQVFjbFpJZ093eEJCX1Z0Z1c2UU1VV0ZrQ0tfRk01RjVtRTZ0MTZkQlVSYUR5bllQdzlOWlMwMFdoOVZqNlhDN2ZfVHRkREkyNE9VWXRha2ZBQmpiaWJZQXBySTI0Z0ZHVFN2MHJMS0VkemlYS0JmX2dLMUgtakJB?oc=5"
     },
     {
-      "titulo": "El riesgo país volvió a subir y las acciones locales avanzaron tras la decisión de tasas de la Fed",
+      "titulo": "Banco Central de la República Argentina (BCRA)",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Abogados.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRGhMT3BaeTU0cWFfU0hLbjI2c1FDOWVLN0U3TTlkRU00ZnFZS3ZqWHppOVRadEJ1UWkxbXZ1Vl9LNXBick5obHBlZ21RemtGcTRxQmVwVl9WNHpSdWhGMmdEb3JYY3dvc2NqdmpnRl93QzNmbzV3cE5TeDZlV2s?oc=5"
+    },
+    {
+      "titulo": "Riesgo país hoy 11 de diciembre de 2026",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Infocampo",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWcmdfcmVOajh2OU1yeFhxS0h5VDZUVWRZSEJVQ1AwWnVjeE5hYXg0akx6Y0FmY000SnFLTG1hYTVBTlJsVlo4djNtMDAyUFFvSGtxaDIzUXQ1TVI3RHhmZUdOUmVtaWM?oc=5"
+    },
+    {
+      "titulo": "Mercados volátiles: el mundo se desplomó por la suba de tasas y Argentina logró desacoplarse pese al alza del riesgo país",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1VjSi1HNGNybnAySzRZUUxuOU9VY3d0eXdGSlVPU3Iyczl0cFhLMlpweS03dHRqbjRmUUN4YlJ0cUhDYU8wa0JWdmFFQWJ4YmZiekVFSGxDM0JseDc0QkpDN054TmR0ZHdLNHRmQklHYkhtNkFLeVhXRHNFWVdoZ2JkYS00dXpxbWg0WUpldXA2VUtfQzZwdHo2dko5bXdtM2Z4THBEY3ZXVjltYmM4aG05Slp4S3ptSl9aR3VYd0dIaFg3RjJmR3RSb3FUd21KVkNpbHBn0gHwAUFVX3lxTFBEcXBMZnU0dUJGQ2ZUc3lwU1NRcWFuWDc4VHIzSFljemxuRllTMFEzb1h1VmNnQ3Y2Q3UzZUtTdGRSRUFaR3lFN2lIa2hnN0lzTUdpSm9tM1FabUE0bVEyeC1jY19rNlhXTUlneUFhak5MOHQxRThGRXREVlVrTnRFRDBHbm90dUx6dUJjN2t4cHQwVFVmOTk5WXl3Rm1ick1ILVlpNWd4YzlqZ2xaV012LUxtRUhzNVRBeGREZkI3bzRrX1JUdE5DcTl6LVkxMmVBTGlielVsT002b2dZdFlWVmxydV9vTF8zMmg4Q2NZbQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbmVWNGNNcEE2NkF0RW5tVEQyaS1ObGdsYlBBRlJzUDZwY0J4NElFS0J3YVJTOUpyaTgtVU81ODNBS2VqcjFTQklGWGdzeHNsUVYzX3pjUnNKemtKR1VGeVVYNWYtRzRFY1hoNmE0VlpZX1gxLVdtbGI3djE3X0QxQ3JXbThMOVg1MzJXS181a2F6SE13S0szU0hqWEdaUk1WQmREVDRHYXpjMkZRQzc3c1RPZVJwSHRVLWVkMEV3YXRuaHJjN3p0dDFoUzNOS3I4bkMxcDlnU2E0VjJCTTlyMlBEclpJX3dRbjdKUFRBcEhZb3VSdElKcdIBkwJBVV95cUxQQmpvRWh6MjNCNTJRcUtmeFlmLVJWUjdOOVhubXkyUHhLZ2NmYTFxdThhdjFmZVpfb0lxZnJzejdMckxycWRqMExYbVV2dU1yd1FVMGl6ZjNrRzd2cXQ5UnBMS2tFM0tHQWhmTXM5UHgzNWtSWXpVN2JVeWVMbi1xa3BaTGxBSWJpa3FOSmlwUWRmdTREb3VjODV5QU05V0lha0Q3VHlZN05XOEQ3NGFHOGUyWmpIRlpOLTBWNGUzZEZOREF5bjA2dktRZUItRlRSdGhLUHk3TWVmZ09WZlduazlMUGYxYXJXRDEyVTdoQVN3cXJPRjZoSkNISWZGeDV4MzcwY0xVSW5WNDliWGJfam5XWQ?oc=5"
     },
     {
-      "titulo": "Banco que mide el riesgo país dejó a Argentina fuera de sus mercados preferidos para 2027",
+      "titulo": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este viernes 11 de diciembre",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "iProfesional",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmdrSE03ekgxLTZaVExackk0SGdjRENUZGQ3NVIwUUgtampMNnlCTl9uZkVsckkxUXQ2eU1HT2JKM1JNZjdHcF90QjB0RVVjdnNaYk9pcUw4YjRvUXpaR255ZWRuZXhNcU9wTTYtX2Jzc3JJOVdJZS1zd3RNSFNJTUJvZDg3VkR1dlEwQ3FXd1kxTWtoV0FDUERTN1NfblJaLTM2MlhOTnBKdG9CTzk2UVJxTm5Oc2FuRGdIdUZyR2VIaW1mc1Z2TXJJdTVHMEXSAdQBQVVfeXFMT2VCTmpZMERiTjM2OG1uaGtXSW1BRlkyZjVIc3k0bkN6RW1tbzNFN3hRTTJFb3BDNUw2RUtrV3lPQ1R1a0lxamF6LTF1cDd2WlhoYm80UnN1bEFzcFZtVXlDX21TUkVWcHFmUER4RjlObXlxVC0tSEhySjRLeFBLeFZJTVBVVU8xLTVjYUdTQnNzQmZZX0piMzZPZFNvN0RWS1g2LTdkeVRwdmdpUV9qeWFkTy1YRTF1X1JoZFczQmVGeENmcnh4QkhaWlFCU1p5RC1rbzU?oc=5"
+      "fuente": "TN",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTkEwZVloMUVoclpRUll2SFg4RzNCeXhOSVA2WTMwdmlGNXZyNVZLTDgta1RuUUNLYVNRNnBTNktFZmxmdDI0bFBGMTYzM1NfVy1STTFMMHF3ZDE3RFRZb3FhSHdWZzVTV0F0UXdWWl9fM2lGZnRCY2xYektaVEJIeVBmSFhWZU1ocDJSenRuZWdFTXc2YjdvNUxOX0xRaGVyU0ZUZHVKeTluanp4aGdQSjZEb0V2b0h3cXpITG1LRXc3VDJYTUV6V25WaFRGVkpJVHg40gHnAUFVX3lxTE9jekZxTW1xUE5lbFdTVkdmcFBITlR0d2FBNlYwemRqX2V2LUlfamRQYWxaMEQyNVJVTXUwZlBWdlNDYmlJaFVCcUEyaVZhLXJqRUhCSzNhRnRrS2tWQkhEWUQ5TlpMZnFxWlBLSDJ1YVFZY0xHQnI0Vi1qWm5hd0dKTWxTdTdUcjZhODJ5d2VQQUhZSUZ4dGNFZWRYVW1wWjlpZ01MaWRxLWF4SElGZUg3ODZ4Wkd3dDVXUnFhbFRJUzBmYjgzMmZmNmVtZXgtbmxMWEpqcFpHZmg1ZHdKOW5URjRjT0s2MA?oc=5"
     },
     {
-      "titulo": "Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cepo a la decadencia”",
+      "titulo": "Dólar hoy: a cuánto cotiza este viernes 11 de diciembre",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMlJ0dXdHcXJqcnFXcmR2bzBMM3lkWm42NV9ja2N5U0NoWFpUSlNoY3VlaV8zOUtpZVl4RW1fY2FqeGRKRFl1dmIxaTBzOXBqZjNTaWlfLUdrRTN2a1NKYk0yejFMNVBicVZRdzhQeWwwMVRKOUNiT2RnVUhlQTZRMHBYM0pCbkNJM3RQQTcyTG5vS0QzbVdxZHJOaXM3N3JmYmQyVThfM3JXMHk2R2Y4ckJCMEVMU0hXZ3NiSGc2RGFZdFpkV1JXVzNySnJXaDQ?oc=5"
-    },
-    {
-      "titulo": "Milei encabezó el acto de reforma del BCRA y clamó: “Carta Orgánica kirchnerista, ¡afuera!” | 9 de diciembre",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmNtbmNEUy03Ym1NVGV0UUlhUlQtaGUyM2YzamtpMWFEcG1LR2tLRzNLTUJ0Mll3cE84SnFPRVVpS1RPaEg5XzJqeHVfeUJDUE9maC10dHpOTDVrUGR6blJQdk1wdDRmRE5DZVJpNmRuaVI5ZFA2ZkZkQVgyMklvN0ctV0VUaGtVaGZWelJxZTZsQ3VJU2E2OE9LbzBwMDZabkp4bEE1cnJJSTRPTHpzZS0zRFRXWGdKb2lSdjduZU1sc2Ja0gHKAUFVX3lxTE9XNklpUXFzUjd6aEdJRkUzcE5JRnRrMnZJdjNNTEVjSTVwUlQxUXRQM3h1bkplVTkzTnQxOTI0SUpRR3pNM0VJenFzdlFoR0dtUlJsN3hrVEU3ZVJ2dGpvRklDcVFnX1dQcVltYlhmX1kzejJCOGR2N2VJX1Z1WDctOEtYS3l6V25qbTV1RXBBY1JkZUFnOUJCYjlFUDVpVFlWdXVUSmlqOHRvc3RNWThYaVh5VXYtZ1EyM1BqOUZwQ0E3M1ZrSHVXYmc?oc=5"
-    },
-    {
-      "titulo": "\"Sacamos el infame cartel\": así fue el momento en el que Milei retiraba el letrero de la entrada del Banco Central",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Clarin.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTzVtOXgzTE5seERnMFlDUEVKTHNvbGVsSGZjaHFwWC1PN2FJdGFNdE1xdUZoN08zdUF3VWFwb2xzUVdHcGVrUXpJbzNCZXhvZkhOYlhFcXBwcDk1eVNCdTZZMG5jbmtYSlJNWEUtUnA4RFBpdHR1cGcwUU9DUWt1RkdoT21VVlF2dVItTklJRkdHTzJQZE9BM2hHbHJrMnNnUWJSc3JpUDNTdUNzLUpjVmNUY1VmeFJ2THkwQkMwYjE5dw?oc=5"
+      "fuente": "El Economista - Últimas noticias económicas y financieras",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnBlbTdLY2dmOVZvcjJWR0J6TVFHcWRhVmhJQUJkbUxybUhRWkp3RUFuUGl3RHJKVkRSd21OZnI1ZjM5N3dhRFJ0MHlkdjJVVV9wNFNnTUY4OUJFSXFFVlZ6Vk9oenNCZVpMbGMyVUFLYk9wdHBCdzd5TjRpQWNRbzVEcDVoOTRlV1FPRmtpNTBTelXSAZgBQVVfeXFMUDlpN1l2TTMzTGVWdEZRQ29XTlExMjRvbUQzaVJ5cGgwcy13VW9aZXhLSi1OM2l2QUZ2SlNNUmt0ZkpzWkwxaTRyUGd2RmpFaHJDU2huSDFJSWxnR29jSE53TWtMcktMNWhYV0Q2SnhrOEY4ZEZzczIxMWtDdGw2MHp3Zi1na0pSVW82S2JuemdBT3Z4blNEdFE?oc=5"
     }
   ]
 }
