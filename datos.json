@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T12:08:15-03:00",
+  "actualizado": "2026-12-12T11:49:17-03:00",
   "dolar": {
     "oficial": {
       "compra": 1605,
@@ -7,26 +7,26 @@
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1650,
-      "venta": 1670
+      "compra": 1660,
+      "venta": 1680
     },
     "mep": {
-      "venta": 1660.3
+      "venta": 1665.4
     },
     "ccl": {
-      "venta": 1756.4
+      "venta": 1761.2
     },
     "tarjeta": {
       "venta": 2151.5
     },
     "mayorista": {
-      "venta": 1630
+      "venta": 1629
     },
-    "fuente": "dolarapi.com, 11/12/2026"
+    "fuente": "dolarapi.com, 12/12/2026"
   },
   "riesgoPais": {
-    "valor": 923,
-    "fuente": "JP Morgan vía argentinadatos.com, 11/12/2026"
+    "valor": 940,
+    "fuente": "JP Morgan vía argentinadatos.com, 12/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -79,52 +79,52 @@
     "fuente": "INDEC vía argentinadatos.com"
   },
   "plazoFijo": {
-    "tnaReferencia": 24,
-    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 11/12/2026"
+    "tnaReferencia": 24.15,
+    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
+    "fuente": "BCRA vía argentinadatos.com, 12/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Javier Milei promulga en un acto la reforma del Banco Central de la República Argentina",
+      "titulo": "Slavinsky: “La estabilidad en la Argentina se llama dólar y la distracción le fue funcional”",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEdIajduN2FkZWVab2pfV0ZUTDlxOTdEcW1tZXhvd3RQMS1acFJGb0ttSUlHMzYwSzZLY2RQYlhmcVZGekJMdFZObHN4S3A2X2l6bmFuVHVubDZqR1F6MW5QY2p6UURYVUhGN2Voc1E0LTljSldqcVpFVjQ3eGlxd1dHakRRbjF5VEN2UHFvbDZqSFoxdDFES0RzUFdma1NyWHfSAaIBQVVfeXFMTTI5ZFEzcHFMdFVmUmxNTFBJTlEwU1pKcmtBTWp5YjVUSTYzQVFjbFpJZ093eEJCX1Z0Z1c2UU1VV0ZrQ0tfRk01RjVtRTZ0MTZkQlVSYUR5bllQdzlOWlMwMFdoOVZqNlhDN2ZfVHRkREkyNE9VWXRha2ZBQmpiaWJZQXBySTI0Z0ZHVFN2MHJMS0VkemlYS0JmX2dLMUgtakJB?oc=5"
+      "fuente": "Perfil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDEwbDczNnFTSGtWbnA2Z3l2OG92UjFDSnQwY1p5WmlZRVVpNHJsY0RVSEt2YTZKckllckV6amljNzI2WXhBaVRPRTFBVVU5OVlPMUJ5ZURjVzYxM1ZfTVoyUXFoeUdyMXVSZHd0NW43V2k3bjRYLTJwTWJDUWw5YU9nejVIeHZPUmd3ak1XTUxRdE9NWVRsQkpSeGE2N25NN2Y0RkRjVU5XX1dfcUlHdHc0RU5GbjhxODhhS3JhWDVTY0p6S0tGZExyLXFOUQ?oc=5"
     },
     {
-      "titulo": "Banco Central de la República Argentina (BCRA)",
+      "titulo": "Dólar hoy en Argentina: a cuánto cotizan el oficial, el blue y el MEP este viernes 11 de diciembre",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Abogados.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRGhMT3BaeTU0cWFfU0hLbjI2c1FDOWVLN0U3TTlkRU00ZnFZS3ZqWHppOVRadEJ1UWkxbXZ1Vl9LNXBick5obHBlZ21RemtGcTRxQmVwVl9WNHpSdWhGMmdEb3JYY3dvc2NqdmpnRl93QzNmbzV3cE5TeDZlV2s?oc=5"
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQREV5aVo2cGJVbG5ya2tkZlVOZWFmamMzYWJXbnhwenlaQnEydU96d2xWMjZheFFOYi1VaEttN2pqbTRYWm51d1BROFM4UEpQdmdaOXV1QWFBalFnejlWNGNTWUdlRnNQOUFwcUVIVzdqeWpkTWtiNjhkcGtnOWNTVnlhTDdQWmxnQnl5Tmw5TjRsZzczMzZycWJqSEdHNlQyeDF3QVZCOExBNHJzWUlnZUQ5VHp2cXMxTkJHS0ViajZDM3lFT0tLMWdoVEY3Qy1JNk9BUURVcE8wbkNCeHNvLXg2TmVPWWfSAfsBQVVfeXFMTlVVR2NqQWl3ZGxiM1NLbTN4cS1TRkJqc2hEZl9JaHczWVd4TG5IYUN5TXp2ckpMcGpKbXM0aGlnWjRDV3pIb21KNUlZZ05nOFdudWR4Q2VkVE9PaDNsUVlkRE9TNEdQdGF2VXhERGtQMUpSaHhBQms1VXpjUzFSVU1IeTAzdzVqYWhic2ZnN1liQ2gwNGItdzlET3U5bFR0RmczQ21JLTNNWDFXUXFfa09yRk1YY3FNai1GZ2lmQXVBQTlxLUlDWTBEYzdNZGFSNFJHc25KU0dLMnFqTENyeXdBUl8zX0xucUNDRU5HUDlKZG90dGpyeEtBVzQ?oc=5"
     },
     {
-      "titulo": "Riesgo país hoy 11 de diciembre de 2026",
+      "titulo": "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infocampo",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWcmdfcmVOajh2OU1yeFhxS0h5VDZUVWRZSEJVQ1AwWnVjeE5hYXg0akx6Y0FmY000SnFLTG1hYTVBTlJsVlo4djNtMDAyUFFvSGtxaDIzUXQ1TVI3RHhmZUdOUmVtaWM?oc=5"
+      "fuente": "Agencia Noticias Argentinas",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU1VWX0JKVlZjQ3Q5OXhWRVpLd2t4SThTLU1HOWExTWlsaTNBNFpkbUxrRUFjN3dXUENMMUtfc2NPSmpncWtOb3VOdlE5dDIzNDBRWnJBQndnZ1hwRURwV21vY2taVUxweVR0U0p1eHVvSmJLTm9PbUVWTG1KMVNUZXBoQnZUZ3g0WW4ya25DenNMVTBvRnVCamRSNGl6LWl2MWNrbWpOUEJrYXMtbjU1OTVVUEl6ZnhXRVRKS19FNnJrYWJuNWJxeGxUZ2FaN09J0gHfAUFVX3lxTE5ucjY1OWlsY2JidHFxRmVSWlBhazVpUHljV3FYTExJalRRNlhiSVM1dmpnRjJIcTlmUVJHV3ZyY243NVM3NnBGbGZHbVlySXdoUWY0enpfZUtNWW1wRUJYNldRMDVJRmlkQ3RpVG9PU0pyTFIwX2JySTN0dFd5cXJlN29xUjRWZVdaaklMR3FuWjF3eVhwY21uTGhnMW11OV9LM3J5YTBYekszVTNwQ210Xzh6aXVxVFRaRkJJVUZYd1VnaEJ6QjVxWWxsWUxpaDFfbFJnMFUxZDNEV1lTTkk?oc=5"
     },
     {
-      "titulo": "Mercados volátiles: el mundo se desplomó por la suba de tasas y Argentina logró desacoplarse pese al alza del riesgo país",
+      "titulo": "Los tiempos de la reconversión: por qué Argentina todavía no puede crecer más rápido",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbmVWNGNNcEE2NkF0RW5tVEQyaS1ObGdsYlBBRlJzUDZwY0J4NElFS0J3YVJTOUpyaTgtVU81ODNBS2VqcjFTQklGWGdzeHNsUVYzX3pjUnNKemtKR1VGeVVYNWYtRzRFY1hoNmE0VlpZX1gxLVdtbGI3djE3X0QxQ3JXbThMOVg1MzJXS181a2F6SE13S0szU0hqWEdaUk1WQmREVDRHYXpjMkZRQzc3c1RPZVJwSHRVLWVkMEV3YXRuaHJjN3p0dDFoUzNOS3I4bkMxcDlnU2E0VjJCTTlyMlBEclpJX3dRbjdKUFRBcEhZb3VSdElKcdIBkwJBVV95cUxQQmpvRWh6MjNCNTJRcUtmeFlmLVJWUjdOOVhubXkyUHhLZ2NmYTFxdThhdjFmZVpfb0lxZnJzejdMckxycWRqMExYbVV2dU1yd1FVMGl6ZjNrRzd2cXQ5UnBMS2tFM0tHQWhmTXM5UHgzNWtSWXpVN2JVeWVMbi1xa3BaTGxBSWJpa3FOSmlwUWRmdTREb3VjODV5QU05V0lha0Q3VHlZN05XOEQ3NGFHOGUyWmpIRlpOLTBWNGUzZEZOREF5bjA2dktRZUItRlRSdGhLUHk3TWVmZ09WZlduazlMUGYxYXJXRDEyVTdoQVN3cXJPRjZoSkNISWZGeDV4MzcwY0xVSW5WNDliWGJfam5XWQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTRGVXl6Y0pRRUpTS1dkOFJYZ09SUkxSTDdUcXZPUEZaaEZ5bl95d0ZVR0FJY2pvUlY5ajVtZ2d2M3FGMklNNV9mTzN3MVZtTmVaZEp3VWdLTHUyWjVOZWpCN1ZTa2VWNDYxRktXTXNqTFBUTUw4S2xYWXhwaWtGWDVseHJPUUdYZWhkU205eWJrcEVtWVZkcnFHRldLSkdxTmdTWXg4T2NoVWROb1hQR3dYTlByUjNoSWd0cmFtdklKazE5aVHSAeABQVVfeXFMTlRhcTFNRjlXcGpRUXJjTlpsQUlJYkpFdHhfT29xUlczUmFET3BDZFl1SXNkTi1OU1BUWndTOW5aVFlkSS1rVmlEa194eF9pblNjRm9FY0hwOVdRT2xKNEdrM29fR0tMcFExNF8tRUFacXBFWUdSLWl6ZmZTbG1xeXpzcHVUY1RrenQwd3Y1dEtRbEl1bDdCcGNYUmRTMzBTRDVLOTZqN09ZTk1Xbkw0eTFWamFrTkZCbzgyMjdYenVJd3BvMjlqejRtSkhNQXdRVlM5VVFhQk9iNXZlbzFKQ2o?oc=5"
     },
     {
-      "titulo": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este viernes 11 de diciembre",
+      "titulo": "Martín Redrado: “Falta una etapa más productivista, con un BCRA independiente, y sin caer en el plan platita“",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "TN",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTkEwZVloMUVoclpRUll2SFg4RzNCeXhOSVA2WTMwdmlGNXZyNVZLTDgta1RuUUNLYVNRNnBTNktFZmxmdDI0bFBGMTYzM1NfVy1STTFMMHF3ZDE3RFRZb3FhSHdWZzVTV0F0UXdWWl9fM2lGZnRCY2xYektaVEJIeVBmSFhWZU1ocDJSenRuZWdFTXc2YjdvNUxOX0xRaGVyU0ZUZHVKeTluanp4aGdQSjZEb0V2b0h3cXpITG1LRXc3VDJYTUV6V25WaFRGVkpJVHg40gHnAUFVX3lxTE9jekZxTW1xUE5lbFdTVkdmcFBITlR0d2FBNlYwemRqX2V2LUlfamRQYWxaMEQyNVJVTXUwZlBWdlNDYmlJaFVCcUEyaVZhLXJqRUhCSzNhRnRrS2tWQkhEWUQ5TlpMZnFxWlBLSDJ1YVFZY0xHQnI0Vi1qWm5hd0dKTWxTdTdUcjZhODJ5d2VQQUhZSUZ4dGNFZWRYVW1wWjlpZ01MaWRxLWF4SElGZUg3ODZ4Wkd3dDVXUnFhbFRJUzBmYjgzMmZmNmVtZXgtbmxMWEpqcFpHZmg1ZHdKOW5URjRjT0s2MA?oc=5"
+      "fuente": "Eduardo Feinmann",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZklWck5tVmFrbUgzaTh5UzRhZnNrVFljb1BCcE9keDE4ekZpWm5NNFhETkNXcUpnQTR0RmYzNk04aDBFNExvbl9DWmpGR3ZzNHdJVGFqX3hpTFcwSU1RZ3RZZ29valBYV0p2VWxJbkUwTWZKN2hUMlhzQjA3RUtQWWg1UzhpTThHSVdhYWZzTlo1OWNucVg5UkdiZUg3UW8zMkhxNkM3VWVPZVUtdS05Yl9QdWNXc0d2aEEzM1dtRmU4TFl2bUF0N0NrQU14dVR0SVZGalIzSk42eWI3?oc=5"
     },
     {
-      "titulo": "Dólar hoy: a cuánto cotiza este viernes 11 de diciembre",
+      "titulo": "Aguinaldo: cómo invertir en pesos y dólares para cubrirte de la inflación y la incertidumbre electoral",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "El Economista - Últimas noticias económicas y financieras",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnBlbTdLY2dmOVZvcjJWR0J6TVFHcWRhVmhJQUJkbUxybUhRWkp3RUFuUGl3RHJKVkRSd21OZnI1ZjM5N3dhRFJ0MHlkdjJVVV9wNFNnTUY4OUJFSXFFVlZ6Vk9oenNCZVpMbGMyVUFLYk9wdHBCdzd5TjRpQWNRbzVEcDVoOTRlV1FPRmtpNTBTelXSAZgBQVVfeXFMUDlpN1l2TTMzTGVWdEZRQ29XTlExMjRvbUQzaVJ5cGgwcy13VW9aZXhLSi1OM2l2QUZ2SlNNUmt0ZkpzWkwxaTRyUGd2RmpFaHJDU2huSDFJSWxnR29jSE53TWtMcktMNWhYV0Q2SnhrOEY4ZEZzczIxMWtDdGw2MHp3Zi1na0pSVW82S2JuemdBT3Z4blNEdFE?oc=5"
+      "fuente": "El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPam1mSnVOV3RiQjd3T1RMZmxjaTZKZHFLQ2hyMS1pQm53YXNBcGlOc3RrQXdieS1mRjhOaE00YXhZX2VFZWszbklGeDlnMjJHdkdpeC1wQXMtMUx4M1lMdWU2Y1pXeEVtT0NJVm1NUFJ5ZWVPQ3RCbUtmald4U1k4UWx3OGdVaFU0V0szamhjUWF3X0tBaENDYkcwc1dJSEE2ZTRxZ1hlOGdWYldsOE9kbl9uTG9FdHl6MHlESncta1ZUWnJIVU9WRlFVVFd6ckZZeE9kb2lXWGZjbExvOFHSAfgBQVVfeXFMT2xjcXVTMlJfOHdwSmVMZE9ldmhNNl9xTXVnako3eml2MTBIOWlIZy11Z242VHlfaXhRUWY2Z2pqc015MFktXzl2UXBJMGJoRmNZalQ4MUQwQlVpRmV5cEVrcnJ6N2lsdHJTSkdtRXVkUFJScUlKRnhScUV6X2dnM1hCR0Noemc0czZaTEtjX19veVUwcUxVeVhCaEszbDZveUszZmhOcXhaaGRXTFBDY3JfNDhKV1kxZFdYZGFfbjctQ0xFZEZVdWI5TWFXT1NDUUw4ellDbmpJYUZpcjNYMl9mckhPbHFQM2t1V1NhYlF4bmxKMWRSbFA?oc=5"
     }
   ]
 }
