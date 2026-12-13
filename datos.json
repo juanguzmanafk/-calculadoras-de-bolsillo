@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T11:49:17-03:00",
+  "actualizado": "2026-12-13T10:29:16-03:00",
   "dolar": {
     "oficial": {
       "compra": 1605,
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1629
     },
-    "fuente": "dolarapi.com, 12/12/2026"
+    "fuente": "dolarapi.com, 13/12/2026"
   },
   "riesgoPais": {
     "valor": 940,
-    "fuente": "JP Morgan vía argentinadatos.com, 12/12/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 13/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24.15,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 12/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 13/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Slavinsky: “La estabilidad en la Argentina se llama dólar y la distracción le fue funcional”",
+      "titulo": "Milei oficializó la reforma de la Carta Orgánica del BCRA: prohíbe financiar al Estado con emisión y redefine su misión",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Perfil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDEwbDczNnFTSGtWbnA2Z3l2OG92UjFDSnQwY1p5WmlZRVVpNHJsY0RVSEt2YTZKckllckV6amljNzI2WXhBaVRPRTFBVVU5OVlPMUJ5ZURjVzYxM1ZfTVoyUXFoeUdyMXVSZHd0NW43V2k3bjRYLTJwTWJDUWw5YU9nejVIeHZPUmd3ak1XTUxRdE9NWVRsQkpSeGE2N25NN2Y0RkRjVU5XX1dfcUlHdHc0RU5GbjhxODhhS3JhWDVTY0p6S0tGZExyLXFOUQ?oc=5"
+      "fuente": "Economis",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWs5aTVjYVJ2eWE4X19IYm1UMzJJeWFNZUczSjk2b0JTTkF2MmtIVWhiQlFoSFh2UjVQRlpZUG9iLTFVaVhWalJqN3laT1NxMUpiamRvNWtMQ1RONTJKckRQQUxXVHFUX2V3bW5PamFiMmFZN2hsbnJTSVpNb0JFYWF0VVpTZ3hDQ3c?oc=5"
     },
     {
-      "titulo": "Dólar hoy en Argentina: a cuánto cotizan el oficial, el blue y el MEP este viernes 11 de diciembre",
+      "titulo": "Riesgo país cerca de los 1.000 puntos: las señales que mira el mercado para fin de año",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQREV5aVo2cGJVbG5ya2tkZlVOZWFmamMzYWJXbnhwenlaQnEydU96d2xWMjZheFFOYi1VaEttN2pqbTRYWm51d1BROFM4UEpQdmdaOXV1QWFBalFnejlWNGNTWUdlRnNQOUFwcUVIVzdqeWpkTWtiNjhkcGtnOWNTVnlhTDdQWmxnQnl5Tmw5TjRsZzczMzZycWJqSEdHNlQyeDF3QVZCOExBNHJzWUlnZUQ5VHp2cXMxTkJHS0ViajZDM3lFT0tLMWdoVEY3Qy1JNk9BUURVcE8wbkNCeHNvLXg2TmVPWWfSAfsBQVVfeXFMTlVVR2NqQWl3ZGxiM1NLbTN4cS1TRkJqc2hEZl9JaHczWVd4TG5IYUN5TXp2ckpMcGpKbXM0aGlnWjRDV3pIb21KNUlZZ05nOFdudWR4Q2VkVE9PaDNsUVlkRE9TNEdQdGF2VXhERGtQMUpSaHhBQms1VXpjUzFSVU1IeTAzdzVqYWhic2ZnN1liQ2gwNGItdzlET3U5bFR0RmczQ21JLTNNWDFXUXFfa09yRk1YY3FNai1GZ2lmQXVBQTlxLUlDWTBEYzdNZGFSNFJHc25KU0dLMnFqTENyeXdBUl8zX0xucUNDRU5HUDlKZG90dGpyeEtBVzQ?oc=5"
+      "fuente": "Rosario Finanzas",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXhwRW9KSlVYQWZPQ2xteUd3MGQ3b1dERUZoZ0pXLVdHQm1ITDBJRnZ3ZDN4enJBUUFpTXlJdHNkbV9hUVFRYmszVVpTSGVkS2I0SzdUMExISzQ2Y183bVFWcG96WTA3dlFSbWJnYlRldVRqZXp4bVBlZ3k5c0ZaQXVGeGZOVGhnS1RqR2hQbVFKLV85TTJ4LUJWNE0wMGR1aG9DYlZMREk2WWFwSTdfVkhCSnJ2a0xjaV95MjVB?oc=5"
     },
     {
       "titulo": "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
       "resumen": "",
       "bolsillo": "",
+      "fuente": "elheraldo.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT00tTkQ5N0ZVUWNqX2ZsaVBsbmczdk9BOUx2eW9PVmYycDJZLTBYWEhKVmhVUkt4Uk92Uk1zaExHVWFUbFMyOUNGcDhGSk9kZ242M3otVVp2d1pYVk5aSnBRQXM4WG5FcEZSSTVzX0h2YTl5ZTZjeUppU09VX3RqVUlQeHhHcUZSQnlfTjZVTnNPNkUxUF9QcW5IOUFsOUNnM2JSUXpOZEZ6TFpuYXcyRnJmYWpEUQ?oc=5"
+    },
+    {
+      "titulo": "Nueva Carta Orgánica del BCRA: entre la épica y la dominancia fiscal",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU5YZmdQcW9Xem93S1FrZjFfNDNGUDFmaFN2akRLanB5alZXSEp1OW5SYlEtc0xxVG9CcnNZcGh0MGZRLVFFV0ZuV3hPOEFETG9yb1docTBiX3BZX09LVGZic3R6bWpsUGRaWGJDbHJsRWpoVy14VFBFb2xsOXZuQi1yRnJ2VnpKOU95bDgtR19HUGtEb1k0QURhOWFOSjVqRE5zM213RHFvWWRqX1JqeW1BckxWdjFX?oc=5"
+    },
+    {
+      "titulo": "Nueva Carta Orgánica: qué tan independiente es el Banco Central en comparación con otros países",
+      "resumen": "",
+      "bolsillo": "",
       "fuente": "Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU1VWX0JKVlZjQ3Q5OXhWRVpLd2t4SThTLU1HOWExTWlsaTNBNFpkbUxrRUFjN3dXUENMMUtfc2NPSmpncWtOb3VOdlE5dDIzNDBRWnJBQndnZ1hwRURwV21vY2taVUxweVR0U0p1eHVvSmJLTm9PbUVWTG1KMVNUZXBoQnZUZ3g0WW4ya25DenNMVTBvRnVCamRSNGl6LWl2MWNrbWpOUEJrYXMtbjU1OTVVUEl6ZnhXRVRKS19FNnJrYWJuNWJxeGxUZ2FaN09J0gHfAUFVX3lxTE5ucjY1OWlsY2JidHFxRmVSWlBhazVpUHljV3FYTExJalRRNlhiSVM1dmpnRjJIcTlmUVJHV3ZyY243NVM3NnBGbGZHbVlySXdoUWY0enpfZUtNWW1wRUJYNldRMDVJRmlkQ3RpVG9PU0pyTFIwX2JySTN0dFd5cXJlN29xUjRWZVdaaklMR3FuWjF3eVhwY21uTGhnMW11OV9LM3J5YTBYekszVTNwQ210Xzh6aXVxVFRaRkJJVUZYd1VnaEJ6QjVxWWxsWUxpaDFfbFJnMFUxZDNEV1lTTkk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZTVPWG02MXpGaC1YYzFpWGQxZnBEbXBBTEJGTTBhajZUXzBXZ1RGOWhMdVUtTGRtM3o2Uk1fN2E3aThpRHpJRU04MWhYUlNCb1dVb0xnc3A2dUNGbjI1aXh0Y0s0Y0JTRWtXaDREcXVsbHNzQkdESzFtTlBzQWgyY2pUMlJad0RqbENuLXhIelMyLVZlNkhIQjVyT0U2b0VmUjI3RTFyQkMzdTZjd2FNdmZmQ044Vl9KZ0pKT2xwUkUweGFCOUJ2MjBKZkN3RmRLcmtCZVEyQmgyemU4dnpOcVhZVGZEUkU3WWVtSkNfUkwyLW_SAYICQVVfeXFMTzhpdGxqVHROQnUzd19USVV4bmUxa2gtZUU0ZFU2WDdpYkRWSXk2ZXFvR19ab1F5SEpOdXRxTktPR29CRGJNaHJJcXZGVUhXd3B5STNOUGhFdW8yYTYydHY1VUsxWlotVzViQU9kWFJQOU5Kd0VwODB0Q0FORWt0YnlUNXI3S1d4aEhGcml4Tk9FaUpVbXRCNVRpSEkxT0VWMThueklTdTBfTnV4Q1ZOR2NmUWpHUnNrM3BybXFSaVFpeGF1V25ySWpIRjk1Q1JnNVF1aUUwa0JlOTUyRVRRWXFYXzFJbnIyUlYxN092TVNTcXBTN3M2aTFPVmpJYm5KZG9n?oc=5"
     },
     {
-      "titulo": "Los tiempos de la reconversión: por qué Argentina todavía no puede crecer más rápido",
+      "titulo": "Heller en Rosario: “El riesgo país está donde está por el sobreendeudamiento, no por el riesgo electoral”",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTRGVXl6Y0pRRUpTS1dkOFJYZ09SUkxSTDdUcXZPUEZaaEZ5bl95d0ZVR0FJY2pvUlY5ajVtZ2d2M3FGMklNNV9mTzN3MVZtTmVaZEp3VWdLTHUyWjVOZWpCN1ZTa2VWNDYxRktXTXNqTFBUTUw4S2xYWXhwaWtGWDVseHJPUUdYZWhkU205eWJrcEVtWVZkcnFHRldLSkdxTmdTWXg4T2NoVWROb1hQR3dYTlByUjNoSWd0cmFtdklKazE5aVHSAeABQVVfeXFMTlRhcTFNRjlXcGpRUXJjTlpsQUlJYkpFdHhfT29xUlczUmFET3BDZFl1SXNkTi1OU1BUWndTOW5aVFlkSS1rVmlEa194eF9pblNjRm9FY0hwOVdRT2xKNEdrM29fR0tMcFExNF8tRUFacXBFWUdSLWl6ZmZTbG1xeXpzcHVUY1RrenQwd3Y1dEtRbEl1bDdCcGNYUmRTMzBTRDVLOTZqN09ZTk1Xbkw0eTFWamFrTkZCbzgyMjdYenVJd3BvMjlqejRtSkhNQXdRVlM5VVFhQk9iNXZlbzFKQ2o?oc=5"
-    },
-    {
-      "titulo": "Martín Redrado: “Falta una etapa más productivista, con un BCRA independiente, y sin caer en el plan platita“",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Eduardo Feinmann",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZklWck5tVmFrbUgzaTh5UzRhZnNrVFljb1BCcE9keDE4ekZpWm5NNFhETkNXcUpnQTR0RmYzNk04aDBFNExvbl9DWmpGR3ZzNHdJVGFqX3hpTFcwSU1RZ3RZZ29valBYV0p2VWxJbkUwTWZKN2hUMlhzQjA3RUtQWWg1UzhpTThHSVdhYWZzTlo1OWNucVg5UkdiZUg3UW8zMkhxNkM3VWVPZVUtdS05Yl9QdWNXc0d2aEEzM1dtRmU4TFl2bUF0N0NrQU14dVR0SVZGalIzSk42eWI3?oc=5"
-    },
-    {
-      "titulo": "Aguinaldo: cómo invertir en pesos y dólares para cubrirte de la inflación y la incertidumbre electoral",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "El Cronista",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPam1mSnVOV3RiQjd3T1RMZmxjaTZKZHFLQ2hyMS1pQm53YXNBcGlOc3RrQXdieS1mRjhOaE00YXhZX2VFZWszbklGeDlnMjJHdkdpeC1wQXMtMUx4M1lMdWU2Y1pXeEVtT0NJVm1NUFJ5ZWVPQ3RCbUtmald4U1k4UWx3OGdVaFU0V0szamhjUWF3X0tBaENDYkcwc1dJSEE2ZTRxZ1hlOGdWYldsOE9kbl9uTG9FdHl6MHlESncta1ZUWnJIVU9WRlFVVFd6ckZZeE9kb2lXWGZjbExvOFHSAfgBQVVfeXFMT2xjcXVTMlJfOHdwSmVMZE9ldmhNNl9xTXVnako3eml2MTBIOWlIZy11Z242VHlfaXhRUWY2Z2pqc015MFktXzl2UXBJMGJoRmNZalQ4MUQwQlVpRmV5cEVrcnJ6N2lsdHJTSkdtRXVkUFJScUlKRnhScUV6X2dnM1hCR0Noemc0czZaTEtjX19veVUwcUxVeVhCaEszbDZveUszZmhOcXhaaGRXTFBDY3JfNDhKV1kxZFdYZGFfbjctQ0xFZEZVdWI5TWFXT1NDUUw4ellDbmpJYUZpcjNYMl9mckhPbHFQM2t1V1NhYlF4bmxKMWRSbFA?oc=5"
+      "fuente": "El Ciudadano",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQellNMUt5eVY5V0ZSREdqQmtUcGJCWGszOFNkNzA1TS1fanJsQWFLcHg0akhSNThPVU5lbHhMaEg5ODRwbjNTcThKcERmaGR2Mk13b3ByZ1IzYTVqUDNtSnd0dDZmeXZwSHFRRHJNWlkxandRZ293MkdzX0o5aW5tUmk3OG1ETGlIMXNIa0JZcEFjSXl5OFFfSnRHQ3p4MXdJaWtKeDd0M2dPT0R4RnJhbGhxZGt6UGVscUxNeURNMk9RUnB4eFVEOVgzS3dxUdIBzgFBVV95cUxQellNMUt5eVY5V0ZSREdqQmtUcGJCWGszOFNkNzA1TS1fanJsQWFLcHg0akhSNThPVU5lbHhMaEg5ODRwbjNTcThKcERmaGR2Mk13b3ByZ1IzYTVqUDNtSnd0dDZmeXZwSHFRRHJNWlkxandRZ293MkdzX0o5aW5tUmk3OG1ETGlIMXNIa0JZcEFjSXl5OFFfSnRHQ3p4MXdJaWtKeDd0M2dPT0R4RnJhbGhxZGt6UGVscUxNeURNMk9RUnB4eFVEOVgzS3dxUQ?oc=5"
     }
   ]
 }
