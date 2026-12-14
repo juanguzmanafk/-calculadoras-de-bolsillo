@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T10:29:16-03:00",
+  "actualizado": "2026-12-14T11:06:54-03:00",
   "dolar": {
     "oficial": {
       "compra": 1605,
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1629
     },
-    "fuente": "dolarapi.com, 13/12/2026"
+    "fuente": "dolarapi.com, 14/12/2026"
   },
   "riesgoPais": {
     "valor": 940,
-    "fuente": "JP Morgan vía argentinadatos.com, 13/12/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 14/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Octubre 2026",
@@ -81,50 +81,50 @@
   "plazoFijo": {
     "tnaReferencia": 24.15,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 13/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 14/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Milei oficializó la reforma de la Carta Orgánica del BCRA: prohíbe financiar al Estado con emisión y redefine su misión",
+      "titulo": "Riesgo país: la recesión argentina, entre la turbulencia global y el bolsillo de los trabajadores",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Economis",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWs5aTVjYVJ2eWE4X19IYm1UMzJJeWFNZUczSjk2b0JTTkF2MmtIVWhiQlFoSFh2UjVQRlpZUG9iLTFVaVhWalJqN3laT1NxMUpiamRvNWtMQ1RONTJKckRQQUxXVHFUX2V3bW5PamFiMmFZN2hsbnJTSVpNb0JFYWF0VVpTZ3hDQ3c?oc=5"
+      "fuente": "elDiarioAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdEhGYzRuSV9uWmlyUjQ4V0tmbUV5cnNaOHdld0N6V1hUaVZlblNxX253enFqcTVZSHpsdU1td2pELWJONWd5VFRaa0pvLTJ4bFpzTXJjMGhKTUZsOVBWekdrYkJXajRfc0Q0UmthMzdCV25ZaG83bkdHMHo2bHcyS0ljUkxvQXhGX25UWHVMZ3hFTnE5ZUlsd0pfRGFNZVdMZ2hJeHdrVmR6LXdHRnA5eHJSalhwc2RnQk5od1puZGrSAcYBQVVfeXFMTlViSHVnVUg3TDlrUVRhU1VJT015T1o0OF92TDh5al96czMxaFBjNUJwQzh3QldpRldvTm85R3ZzS2tIRFphNHp0UmZvLWdXZEdGSmxJbFp1MzBxT0VRekJVWEU5aXdsaWNUc1NsMmloSmxEdE9aaHdzYUlmWmNNeXU3TEg2WklabVF0ODRRNEpQZXpfYXpVVVQ4d3h3X2pRZHc0VjVRc1MyUVJrQWpmQmhrcjVIb0pHRUhRUVAzdFIyYjlOZXd3?oc=5"
     },
     {
-      "titulo": "Riesgo país cerca de los 1.000 puntos: las señales que mira el mercado para fin de año",
+      "titulo": "Riesgo país hoy 14 de diciembre de 2026",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Rosario Finanzas",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXhwRW9KSlVYQWZPQ2xteUd3MGQ3b1dERUZoZ0pXLVdHQm1ITDBJRnZ3ZDN4enJBUUFpTXlJdHNkbV9hUVFRYmszVVpTSGVkS2I0SzdUMExISzQ2Y183bVFWcG96WTA3dlFSbWJnYlRldVRqZXp4bVBlZ3k5c0ZaQXVGeGZOVGhnS1RqR2hQbVFKLV85TTJ4LUJWNE0wMGR1aG9DYlZMREk2WWFwSTdfVkhCSnJ2a0xjaV95MjVB?oc=5"
+      "fuente": "Infocampo",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZXNVVDdoVVhlTVB5TG0zbzVqdnZtVkxwdjRuak1wOHRjR3RjTFZ0ajh6a2xBRlcyWUVIOTlrbDNvOEVKUmZHMEFhUWdabW9GTjdmck02MmVRTWZ1c3NYaWNzUVdNUU0?oc=5"
     },
     {
-      "titulo": "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
+      "titulo": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este lunes 14 de diciembre",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "elheraldo.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT00tTkQ5N0ZVUWNqX2ZsaVBsbmczdk9BOUx2eW9PVmYycDJZLTBYWEhKVmhVUkt4Uk92Uk1zaExHVWFUbFMyOUNGcDhGSk9kZ242M3otVVp2d1pYVk5aSnBRQXM4WG5FcEZSSTVzX0h2YTl5ZTZjeUppU09VX3RqVUlQeHhHcUZSQnlfTjZVTnNPNkUxUF9QcW5IOUFsOUNnM2JSUXpOZEZ6TFpuYXcyRnJmYWpEUQ?oc=5"
+      "fuente": "TN",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbHJFbmtkRDRjMjRKVkNTTTUyLWw4QTZxTncwWUNpRHdWaDFSQS1fWTVTaDFEak5HRVFSTHBFbjZiYklQT2t2VXNqbGdaSXhSOXdZOGFTbm1rTWRQVUpabXp3Y2k1Sjg5Smk1WjNxNTk2N1pZMHJNTktEYkkwS1gyMGtJdTNTWVRGNTgxck1KOVVTbXJodUlYYkNXa28wS0NzejV6YjZWa3VGZ0RPTWJxMW5Yck1NZkgtV1VQN2RNMzFaSUU3VFJyWnZOYVNTcDl30gHkAUFVX3lxTE95Y2pfVE5PeHFoQXRtUFUxZkJFWVNqS0wyQXJGZUd4MWx1VDcxZm03QklKTThJRVpmM1VJOWI3X3hGeXd5dG9XQm5jTXZua2ctOUpWVTc1OERJLVRySzJzb2M2d2E1dnNMeXlnUkxrVm9qdU5HSGszS0lZTDItOGZTdmM0LTdGQnd4TTZsUFZyMFluNVBXS1VUWURhQW1yZ3oxZFJqQkxBSDJpeXhlUjRSSTVYNmdXcDdaSlJrQlI5RmJ0WWliLUh3MDVNNTdsOEllZFNINXc5SlZJXzVzazNGWFhSMg?oc=5"
     },
     {
-      "titulo": "Nueva Carta Orgánica del BCRA: entre la épica y la dominancia fiscal",
+      "titulo": "Cinco claves para seguir esta semana: el dato de inflación, la posible recesión técnica y un desembolso del FMI",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU5YZmdQcW9Xem93S1FrZjFfNDNGUDFmaFN2akRLanB5alZXSEp1OW5SYlEtc0xxVG9CcnNZcGh0MGZRLVFFV0ZuV3hPOEFETG9yb1docTBiX3BZX09LVGZic3R6bWpsUGRaWGJDbHJsRWpoVy14VFBFb2xsOXZuQi1yRnJ2VnpKOU95bDgtR19HUGtEb1k0QURhOWFOSjVqRE5zM213RHFvWWRqX1JqeW1BckxWdjFX?oc=5"
+      "fuente": "La Gaceta",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbTIxQmF5LW1JYVVPamUtbHNOcmtKeTFjQXpMODJLVGdKdmN5d19iN3FoVTJURU45dFdVWC1oWWhTR1hiNWxmZmQ4V2hqazBlV2xicERkTnJSVU1DQmVGY1htaHpTX0tiZkdzXzhmOHhOMVdaMmNjaTkyV3lJVFc3Z3ZmOVBBSm1rcEdwMC01ajZsaHkxOWR5RG1ZWk5QVnl5amZFRDFDbHpXc1ppMldVaEZxN2cxOVd2ZmpYcXRGVlR3M3BZNnhTbVhQbXNQSWxzUzRFVUQ3cGhaaTI4LWFV0gHkAUFVX3lxTE91ejhkbkV4Z1hYNTViNnk4V21SVnlLS1VXN0RUQ2ItWVNLT2l1LTBkVVhUbk5FT1VfUzY4VkU0OXFaZjlGbWlSWU5mQ01oSkMtR1FzaUdfdTJKa0VQT2diN29CckdVNU9xZXBDMHBzRUsxckFOQ3ljTVRKNkRKTTJMN3d3eF9hcVNLN0hZSk9Pdjk0Z3dRMVd3bjNoM0dLTFRJZFE4N25ON19EU1J6Nzd2VU44YVBuWHZTTTFSeHA2ajZpSDNtV0Q2TkpuZ2o0WUdPb1owejh2Vkw0amtrSE5wQklpQg?oc=5"
     },
     {
-      "titulo": "Nueva Carta Orgánica: qué tan independiente es el Banco Central en comparación con otros países",
+      "titulo": "El riesgo país supera los 950 puntos por una nueva caída de los bonos en dólares (mobile)",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZTVPWG02MXpGaC1YYzFpWGQxZnBEbXBBTEJGTTBhajZUXzBXZ1RGOWhMdVUtTGRtM3o2Uk1fN2E3aThpRHpJRU04MWhYUlNCb1dVb0xnc3A2dUNGbjI1aXh0Y0s0Y0JTRWtXaDREcXVsbHNzQkdESzFtTlBzQWgyY2pUMlJad0RqbENuLXhIelMyLVZlNkhIQjVyT0U2b0VmUjI3RTFyQkMzdTZjd2FNdmZmQ044Vl9KZ0pKT2xwUkUweGFCOUJ2MjBKZkN3RmRLcmtCZVEyQmgyemU4dnpOcVhZVGZEUkU3WWVtSkNfUkwyLW_SAYICQVVfeXFMTzhpdGxqVHROQnUzd19USVV4bmUxa2gtZUU0ZFU2WDdpYkRWSXk2ZXFvR19ab1F5SEpOdXRxTktPR29CRGJNaHJJcXZGVUhXd3B5STNOUGhFdW8yYTYydHY1VUsxWlotVzViQU9kWFJQOU5Kd0VwODB0Q0FORWt0YnlUNXI3S1d4aEhGcml4Tk9FaUpVbXRCNVRpSEkxT0VWMThueklTdTBfTnV4Q1ZOR2NmUWpHUnNrM3BybXFSaVFpeGF1V25ySWpIRjk1Q1JnNVF1aUUwa0JlOTUyRVRRWXFYXzFJbnIyUlYxN092TVNTcXBTN3M2aTFPVmpJYm5KZG9n?oc=5"
+      "fuente": "mendoza24.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1ZxbV9oczAxVGo5bkRxMEZCek5JNVNQZU95ZDk4ZF80SDJycmNGMjU1aHRMcUc5TlctSzdRY3BLeVFVN3p4a2ZmVi12cmNLem1kXzVlNkZkV1Q4QkFRckhwYjJ3dVNVRG0ybG1yNGNHWTVmSXRxYk93UnJJZnJfVDRrYUk3NmtQNkRwOHU5ZW1JOVNhUm9YQlZ1M25DY3lkZnJoNkN2QmY1Tlp2c2pqcV9tSG5Md3lRS2k4ZEh4RHRqdXdaejhKM053?oc=5"
     },
     {
-      "titulo": "Heller en Rosario: “El riesgo país está donde está por el sobreendeudamiento, no por el riesgo electoral”",
+      "titulo": "Ansiedad financiera: los dólares que llegan esta semana para afrontar los vencimientos de enero",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "El Ciudadano",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQellNMUt5eVY5V0ZSREdqQmtUcGJCWGszOFNkNzA1TS1fanJsQWFLcHg0akhSNThPVU5lbHhMaEg5ODRwbjNTcThKcERmaGR2Mk13b3ByZ1IzYTVqUDNtSnd0dDZmeXZwSHFRRHJNWlkxandRZ293MkdzX0o5aW5tUmk3OG1ETGlIMXNIa0JZcEFjSXl5OFFfSnRHQ3p4MXdJaWtKeDd0M2dPT0R4RnJhbGhxZGt6UGVscUxNeURNMk9RUnB4eFVEOVgzS3dxUdIBzgFBVV95cUxQellNMUt5eVY5V0ZSREdqQmtUcGJCWGszOFNkNzA1TS1fanJsQWFLcHg0akhSNThPVU5lbHhMaEg5ODRwbjNTcThKcERmaGR2Mk13b3ByZ1IzYTVqUDNtSnd0dDZmeXZwSHFRRHJNWlkxandRZ293MkdzX0o5aW5tUmk3OG1ETGlIMXNIa0JZcEFjSXl5OFFfSnRHQ3p4MXdJaWtKeDd0M2dPT0R4RnJhbGhxZGt6UGVscUxNeURNMk9RUnB4eFVEOVgzS3dxUQ?oc=5"
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZTYyekpocC1tOXYxOXVYc2JxaVVTNmtGQkF5b0VsUlhrWGRxVnNudzN2WG9jSzhJOUlGTTlacEd4RFo2WkExeWgwWHl6UjYxSldwSFhyWkFWVm5IVTk0VXV1ZE9JMENzcEd3c2NxNGdXR01aU2ZmYlNKM0RuZUZNSnJidHUzcEplb2lVTkhmYlpfZGN2WjNwWXZXMXVIQ1BVMHNqTnkwa3g3RDVNaWV5TWI3UnloMmNZckJ4MC1UV2hKWDlleGQ3XzhOYjNWUTM2OWh2V1Jn0gHwAUFVX3lxTE0tc2NZZm1MUFZUNks0eTNVX2llaTZfSk04eG1ITmRYWnlxSUY0MG1DQ3Z2cl9zQ05VbEFBampsQXFSUk9UVUNCQ1F3MFlXeTN2NzktLVZNcTFLbFhCNU92cHN3U1hYN2VDeTJySGpzLTJ5MG9sZEczUGhIMFozUXpEY0ZMc1diZkd0eUZ6VkRkOFBjVTBmSk1NRTlNSVp1QTA5WkdXNnZZSXcwc25jYllEZ1NrQWlfVmFMcFdoMmNPN0hWbEpkcEhaT0V5dTB0a2RHb00xdV9Xb0ZncklnakE3alZoUk1VdVFkSWxqMXdDUw?oc=5"
     }
   ]
 }
