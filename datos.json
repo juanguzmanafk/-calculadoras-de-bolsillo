@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T16:32:40-03:00",
+  "actualizado": "2026-12-16T08:44:45-03:00",
   "dolar": {
     "oficial": {
       "compra": 1600,
@@ -11,10 +11,10 @@
       "venta": 1705
     },
     "mep": {
-      "venta": 1662
+      "venta": 1672.6
     },
     "ccl": {
-      "venta": 1758.7
+      "venta": 1759.9
     },
     "tarjeta": {
       "venta": 2145
@@ -22,17 +22,17 @@
     "mayorista": {
       "venta": 1625
     },
-    "fuente": "dolarapi.com, 15/12/2026"
+    "fuente": "dolarapi.com, 16/12/2026"
   },
   "riesgoPais": {
-    "valor": 971,
-    "fuente": "JP Morgan vía argentinadatos.com, 15/12/2026"
+    "valor": 947,
+    "fuente": "JP Morgan vía argentinadatos.com, 16/12/2026"
   },
   "inflacion": {
-    "ultimoMes": "Octubre 2026",
-    "mensual": 2.2,
-    "acumuladaAnio": 26.4,
-    "interanual": 33.1,
+    "ultimoMes": "Noviembre 2026",
+    "mensual": 1.5,
+    "acumuladaAnio": 28.3,
+    "interanual": 31.9,
     "serie2026": [
       {
         "mes": "Ene",
@@ -73,58 +73,62 @@
       {
         "mes": "Oct",
         "valor": 2.2
+      },
+      {
+        "mes": "Nov",
+        "valor": 1.5
       }
     ],
-    "proximoDato": "Noviembre 2026, a mediados de diciembre (ver calendario del INDEC)",
+    "proximoDato": "Diciembre 2026, a mediados de enero (ver calendario del INDEC)",
     "fuente": "INDEC vía argentinadatos.com"
   },
   "plazoFijo": {
-    "tnaReferencia": 24.15,
-    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 15/12/2026"
+    "tnaReferencia": 24,
+    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
+    "fuente": "BCRA vía argentinadatos.com, 16/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Ranking de inflación en América Latina: en qué puesto quedó la Argentina y qué pasó con los precios en la región",
+      "titulo": "Argentina registra en noviembre una inflación del 1,5% y se encamina a cerrar el año en torno al 30%",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "TN",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYnJIMEJkUEV6aldQelVmdjJOcjdUdDFjWGotQ1JfSHpxRGxVZnhBd3pSVWoyUkFtaEotVU5zX1RkZ1VlSGtzRjM3ZU03UUZBb0RJUTBxeWxGTjdaWUJZdmtoY2JkUmtSSmRYaTJFQWJOWnAzTDJpYnNNRjFrWnRobTJqTkVXeVdYbmVNTmg0Y01NUG5HXzR4NXdmVlVKVXZqVlNKaUZZQXh6cy03czliVVVRb01KRTVrRkVLc3ZNWnNqaTJtdS1PV1Q1aVQ3SHFJSFdqVUhKcVlYNDZJRGZ3MWNyVXDSAfgBQVVfeXFMUGhGUUJYNjFQMlU2b2o5UGJCM3hybVhxbjdCUlQ3VGh1SHMtZURqLXRUbWRPZ0JpZ2RwdEp5OERQN2FrWDRTRGJ4YnRzcXhsMUdlS19TRHRoSVZSbFRnNGFCZGRySUt3bWVHQ2JTMUY0TE1wR01vME1hU293LTNpX2ZqYVI3aUVyTk5CWkdNTk42bE9kUERnOWE0LUg5Z0diMVFjUWNhOGJLLUdmN3hPWEg5b2luOW11V0U4dEtnLTFzVFdpcFVzdGl2VFlMVVlaNkxjNUtsMWNMUThQeDJabHNfbFgza1NUbkN0ZjczUVdwSGlQTXRyTHQ?oc=5"
+      "fuente": "EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUmZwQ3kxZzRwRl9pZ2ZUV3B5R1NRWVFKMkVxQ0xfcG9zNXZwQ001OEM4cGtXZFpZZ1BUYkVEcjFVT2YzLTI3ZG1rNDNnazFrMktfMkJpcWVOMExkYkp6SUVQdDFhMUV3RGdmX25qTXl2cW44Q3JCcElnSDdzWDE2bjB3TEY5UFJOMUozN0xPZjN2N0c4R05tRU5sb196VnRHSTB0Z1p4Ni1uYnRSMkpoU3VBU3NFZ1AtTjdRUVplQVA2ZlRVMy1sWkVLUWlDZC1UcDVmeFNvSW13UdIB7gFBVV95cUxOYTRuR0Q2ODZVbE9wTFVCZzVCbzU2SmNkV2RqTXQ1VklyN2hfbFAySGZXS0NrUWEwZGpvZmFaODMxTnNxb2FyRTB6SzBzeW42Z2ZtZ2VxSjFtSXJVWEtzRm54a2p4LTVSVFNscUN5UVF3OE16M1pBUXM1bmRueV84bHlrN0RzUzZfbktkd3pYNDFPdGxjTHlaelpMYmpWNTVfZmZtM0J5dERfX0Ezb005ZGFyTHMwbFBYQldVek5pWDRLNnhrakZfMVJXcG15UEpwYWVmUTk4MDBhaXZOM2F4WV9oeUVFMndCcHJUSk1n?oc=5"
     },
     {
-      "titulo": "Riesgo país de Argentina sigue firme, miradas financieras apuntan a EEUU",
+      "titulo": "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VOXJzcHRiVG1DWm42eG93ektTZ3gwNUtrdmdnQ0VqZHJQNVNoUG5GMmxOVlpoc2dsQ1UwdGIzS29JeUVfcGM5WjgxWXBHSGFYVnRqRHp4b0JKODVxLWFpc1U5S003czV1VzdZQkhXdlBkSVU4OHhB?oc=5"
+      "fuente": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFsajVwNzNFYXlERWFDNVFnOGhReFhIdFFtQ2QtUW5hd0V6bWdpdFhvMHJOYXV0bFJpR2F1TlN4T29INlUyd2d1bV9XN2xxeXRrUE1RX2VZSW9zOW9yTHpDZkxlOWxkWGg3TW5MbWFidU5XQmFKa3kzZTd4VEo2QkJuRHk4aGRLblBIckh4RThsUWtnWFU4X0hQNXBrUV9XalczX2tlQWd6OU4zbG5oZF81LU03dHJMZ0l1aVlRMEsxaWlC?oc=5"
     },
     {
-      "titulo": "JP Morgan espera un dólar fuerte para 2027: Argentina, en otro partido",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "El Cronista",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmw2UXJiWmhBZ1VnVUhlTlVINFhmU2xDa3FHT0tXSW1SRW92RURDUDB1dWloZklkczh4eGhtY0JqQjEtdlpyX01iTjFFdUVQRGQzc2VtWlB5Uk5lTWNHUHd1WGhyU09MaEFIZE1BNFItMVVKYUxYUlZvQmFMTUxBc1M5TnljRkNhai1ZdEc1UmdDVjVacy1LcmVrWDJjNnZDUGZDMGpHVDdaWThrd3Z6Wm5R0gHMAUFVX3lxTE03M0JJMXRkWS1qTGVLempfQWNZV0lnOVRDams4QU1kU3B0Mk5Gc3FjSkZ1OG9lcEdhN2puUmFkV3Q1UWp4WGNwN1ZLeVY4TllSX2dFX09vSXNuSTFWdnMzcm5ZZVlMWER5aFo3VmtFMmxzcHdFNjU3VDRWaUR2eTlFdmpaYlNIZmo4WVo5LWNScW5kWkZWTlBrdm5NRXBPNkFQY3VKM1RIYUFvM1NmODIwdGw4enBzeGxpZWtxMG8ya0x6Znl5bmFQTm93YQ?oc=5"
-    },
-    {
-      "titulo": "La inflación en noviembre fue de 1,5% y acumuló 31,9% en los últimos doce meses",
+      "titulo": "Los tres factores que blindaron a la Argentina frente a la caída global y potenciaron la baja del riesgo país",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzZTakIzc1lhWGcxTXRoUlRZRTlneU5tMGZ5aXRvVEF0dW1WOGVyRGVYcXZCNGE4RlJUaFVaYnlEOFhmeFd2aVRIMkhwbTA2NDR0ZWZqZ1BtT0gtcHdGajBocjY0R01FdlJOZHNmSTcxbG5MVDZaLXY5bHNTSkZTd1ZHR2pDSzVYZWs2SzVYQlRHbmduOVd0NEF4a3BQTXVlT01lUXMxVjBtYmd0NDJYSUZObTdoamJCdEFGR9IB1wFBVV95cUxQTGpkbFRxTTdrTkRwU1RjZXV1dTBxQklEZmI4bjM5ZjVzcTJNRklpdml6OTd4OTgzQk5tb054azBEWXF2RlBsbG8yT2JHN1hEaG9KUEU1dkdmU3FqNWJnT190eUZBaDdFa3BOcmNlTTNNSGt1SUMyNDZRYnA3OE9QU3duOTZqbUdGM09ndm1sYVNFYlNiakxTdW9LeFZWc2NCeTFlblc0T1ppNGNLMkpPRnFsOU1XMC1tcHdmVHhEZjI0VTUzMWRSdGRsQl8tTHVuZlJwWVdtdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkpIb0FnU2xBYlV2TzRWckNaX3laZnBfVHF4UnNlR2xoYnkzNmN1aDJ0bi1OdEQyLXNaNUllZnQ1a24wVTJKY0hBZGhxMzBVU010ODdvT2JCSkNfVXBfd2NBa3FxSmpXZXhrdmh3LXpZWWpzV0QyTXV2Q2tlU3VETjd3UzgtSnl6d3l1WGhsbmpUT011UUpFNDlHV2xGaWNQUGJ1MndONVA0cW1JdE5jcFVYU3Y5ak1jRTE4bGtZYndwal9zcFdSZlVZNmlaSmtWMXlnc204b1NZMlIxWnpzZXdPVWcybzVRN2fSAYQCQVVfeXFMTjY3NWl6d0pMMHZwMTh4Zl9zMzRpYUdiSmQ2MnRIN0M0aWplR3JRUnBLbG1ZVDkxamM1TzhLU0pLMkFiWWRkRVdoOUNSMkhndWtZMnFsX2t3OHN4VlJhb3pIVlpsOTJteVJCZ3ppYVkwZjJvdThOZ1VQYkJ1azZmblhXZnZaamF5Uk9vMms4bGtnRDJXaFJNdEFCaGplbDJCZC1xV3pZYzgtMWNuUFJqZWZYSXMySkc1S3VXakJCMXRNRnNiVWV6R1hFX04yT002X0RFNEZ1UnlYVzY4TlFYeEJvY1Z3cnM1Y3VycS1SMU5ZWkdRdHlYYTQ3THlYMmhLcUtXTzE?oc=5"
     },
     {
-      "titulo": "Riesgo país hoy 15 de diciembre de 2026",
+      "titulo": "Inflación en Argentina cede en noviembre y marca la suba mensual más baja del 2026",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Infocampo",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OWnlPcjlNdXhsbmJtOVgyd2ZOdFNyQWJKcXAwRVBvdTJXV3Y5ZlVuamRPWHhpOXFLVHJJUDNzcVktYTRSdUU3RHRSTlFPMW9WT3hxam5XVkUwTmFEQWJZZUFsZnpvLUU?oc=5"
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWk93ODNyazJ3OXVNZnE3LTRubXJYTzNOSXRkeU9MN2s4bWxFWTN6V0YtdEh5YklVSjNyUjRJYVhndEREQjdCYnJNQ0NnQUl0Wi1HVGtaa2xlWFZIWDN0bUpQVDk3M0pmeUsxQzMyX1dLVFhIaFQyR3VRdDBDY3p2amVlNWYxTUpvZXJGQnlNTVNRaWdGcW1HbkluaFFXc1lyNTdNR1JUZ2dUYks3WXViSExCeVdWSGNmRk0wWXBubHMzdVEwcFkxTWFZX1BaT2RJZE9LLdIB6AFBVV95cUxQUEVxdkdjWlhzWll6R3NJUWE4MkptcFg2WXloY1oxSHhLN1p4ZmJzSkFEY1RsU3N2YjJnRVpzU3F1bDVnZlZyRDJiLTJlUjhOMlh1SnNxYmpOQXhuZXdCMmw4MDVNdzhwamJmS2NIZjJoXzBhZW9OczNhOXMwTjJxb1FVZnZBZEFPeGE4QXJ3azh2NWVqSkxyVVFDdk1GQWg1eGVCb2RIeFA2ZHgwT0FkdkctbWk0cnZKVGlNR00tSWt4dWNSLUVzeTZrU0Jvcmp6d3c4LVExekd0Z24xcmE2YW5fUU9ZcG9l?oc=5"
     },
     {
-      "titulo": "Uno de cada tres trabajadores en Argentina destina el cobro del aguinaldo al pago de deudas",
+      "titulo": "La inflación de noviembre de 2026 fue del 1,5%, la más baja de la gestión de Javier Milei",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Página|12",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOE0yekdYdWdBZUhwOWUzNWF4TDl2QlpyblhSTm1ZTE9DSmRDUjBfUF9zWWhYYXk3VkpWZnZhWXNuNzRzb1R1WHlobnBJdThEc01FYjJNblNSNy1xOFNEanphaFI0dFZhSUsyZmw4UXdHZXVLVU1YZmROR1o1eGdJZHp1WXpJTlQ2eUh4VmdCSzR0djhCRW9SdElScGFha09jamJMaHBYN0hCQU1zZVFIX3VUTUg0a1BkQXJ6MVVnNVJ5aThVdmVsNkhaVQ?oc=5"
+      "fuente": "Chequeado",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVmFiVzJLSHpyaG1ZNExDN2xyV1J0c2w3SjNrbDNwOExYRWlSdEVWWjBrMV93OWxXdHBRNmlfYkk2NkRQQUR1ZGZWSnR0WjRSaTRDbDQ4NWxPVTM2dzh4NGM3YWRCeldYU3hncFVjd1ZaQ0gxNG1sanpZOGZsdkRfeTc1eDM4WkJLbXVhOXM3OGduYjlidFl3NWFBTW5ZcTAzaGRydkQ4RTBKNkp1bnRTMVU5d2FaaExCcHdHWmNPdnY?oc=5"
+    },
+    {
+      "titulo": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este miércoles 16 de diciembre",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "TN",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYkFuVDh3eDVXS0NUQnBnTmotTHNlb0gyOVNiYVFYM1FzUUFwaEhyaThMa2sxOV8zS0xtbTVqTGlGb0huYXByZ1FnZHJPd1JzUHUxa3c2TFJjbGhmeE4wLVJBX2xCNHEwLWtLc083b0Y1U25BSlExX3IzQ2FBSlBzakxEZTJyUVBDRUJlRzVhOEE5QXFnd1R5OTBRem5EcWEtR3NQLWxnbl9LUnRfWDdfY083dmEzY1lDLTd6Snphc2s0ZFVOc0FQXzFvY201UVZWb1BaZU5n0gHqAUFVX3lxTE9ra1NkZDlXZ1lDSEFZQmp4cjZ3aWk1a2lFRGwtNV9DNWxkdXI5UDM4MFdYYTA5WHMxd2dXdzQ0ZEpWSjhHaG1kTllHbTJ0MldjNU9oMkNzTW54d3JYMlVfZHYwUHVqMV9jdTRtLVVydUdqOHROZ3JBb2xKVVRFQ2hWNHNLYWt2dmtlS2tGaXhaZkY3MTlqbExFWC12NUxjMHc1N3pyamJGYjhYMml5NjIyM2laMm9YNmllazVLRFZ6UjZqNDdfdElQUTNkNXVJRmY4b3VCLVJIeWxkeFUxTFR1a28zSlN6OHB3Zw?oc=5"
     }
   ]
 }
