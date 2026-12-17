@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-16T08:44:45-03:00",
+  "actualizado": "2026-12-17T02:53:44-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1600,
-      "venta": 1650,
+      "compra": 1595,
+      "venta": 1645,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1685,
-      "venta": 1705
+      "compra": 1680,
+      "venta": 1700
     },
     "mep": {
-      "venta": 1672.6
+      "venta": 1653.6
     },
     "ccl": {
-      "venta": 1759.9
+      "venta": 1746.3
     },
     "tarjeta": {
-      "venta": 2145
+      "venta": 2138.5
     },
     "mayorista": {
-      "venta": 1625
+      "venta": 1618
     },
-    "fuente": "dolarapi.com, 16/12/2026"
+    "fuente": "dolarapi.com, 17/12/2026"
   },
   "riesgoPais": {
-    "valor": 947,
-    "fuente": "JP Morgan vía argentinadatos.com, 16/12/2026"
+    "valor": 877,
+    "fuente": "JP Morgan vía argentinadatos.com, 17/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -83,52 +83,52 @@
     "fuente": "INDEC vía argentinadatos.com"
   },
   "plazoFijo": {
-    "tnaReferencia": 24,
-    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO BICA). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 16/12/2026"
+    "tnaReferencia": 24.15,
+    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
+    "fuente": "BCRA vía argentinadatos.com, 17/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Argentina registra en noviembre una inflación del 1,5% y se encamina a cerrar el año en torno al 30%",
+      "titulo": "EE.UU. y la inflación le dieron un respiro a Milei, pero se confirma la recesión de la economía en Argentina",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUmZwQ3kxZzRwRl9pZ2ZUV3B5R1NRWVFKMkVxQ0xfcG9zNXZwQ001OEM4cGtXZFpZZ1BUYkVEcjFVT2YzLTI3ZG1rNDNnazFrMktfMkJpcWVOMExkYkp6SUVQdDFhMUV3RGdmX25qTXl2cW44Q3JCcElnSDdzWDE2bjB3TEY5UFJOMUozN0xPZjN2N0c4R05tRU5sb196VnRHSTB0Z1p4Ni1uYnRSMkpoU3VBU3NFZ1AtTjdRUVplQVA2ZlRVMy1sWkVLUWlDZC1UcDVmeFNvSW13UdIB7gFBVV95cUxOYTRuR0Q2ODZVbE9wTFVCZzVCbzU2SmNkV2RqTXQ1VklyN2hfbFAySGZXS0NrUWEwZGpvZmFaODMxTnNxb2FyRTB6SzBzeW42Z2ZtZ2VxSjFtSXJVWEtzRm54a2p4LTVSVFNscUN5UVF3OE16M1pBUXM1bmRueV84bHlrN0RzUzZfbktkd3pYNDFPdGxjTHlaelpMYmpWNTVfZmZtM0J5dERfX0Ezb005ZGFyTHMwbFBYQldVek5pWDRLNnhrakZfMVJXcG15UEpwYWVmUTk4MDBhaXZOM2F4WV9oeUVFMndCcHJUSk1n?oc=5"
+      "fuente": "CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNXl2UGR5QlRuMzV2NllDTXlXYlVmSFl1ZjZWeHdIaXB5SFFHeFdoMUxNdVcwZnZtVFg1WExGNkthRUdQMEx4dVVJMnJLOUVlVUM4U09TNjVDTWZ2SUhGYUVicFl1UnVvTXZIWFd2d0F5clB5MW5FeGpmanlwUkMxTU84VkFtNVluS2JGOTRUSE1YWHZVWjBUZE41MDE3dEdOUEdB?oc=5"
     },
     {
-      "titulo": "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%",
+      "titulo": "La inflación de noviembre en Argentina es del 1,5 % y acumula un 28,3 % en lo que va de 2026",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYjZUaFVCME1vVkh0bzZRMTY5Xzg4M29rb1Y4UmZNMmo3b21ha0dUcnB3VzlsaFVibXVCTW1wN0pfb1lsdkx1UXdqYm9RNnRZYnhkWEREY2NDWXMySlVXdkt2OXNoTzVEcXdMOUZQbXJmVUxyckx6cF9uSGp2WE50UG50MFB5YTFNak1FTEQ2YVRsQVNRMzVPWnZSLVNTMkxlSTVRRWFMbHFGWVBEcVdNNUJac3FRWWZRYWprejAxcHVtSTdhcnFobjQtR0N6ODRONGc?oc=5"
+    },
+    {
+      "titulo": "El riesgo país de Argentina cae tras los anuncios del respaldo financiero por parte de Estados Unidos",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Diario Digital Conclusión",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTEtdkR0VHcyYnhYTDJCTVRZUm5KU1FhMDNWRmJOa2RncXdnZnh6SzBDVUFPd3hwREVDaEE0OXNpZU1qRm05Tmg2TjZkV0ZSOGI5dHJLZC1LX3JOSG9hMV9XWjRIMGFQNFcxMzRFTFZtYjc2b2ZQeWJqdldJbnJlb0lUYTg4Ri1vbXUyUmN1VGdUWGpOc3lkNDNXVGVIUVZ4Q2k4anpkZzN0Ml9YbHR3T2t6ajk1UWc3a002cnFycmh3bVAtTkF6ekFEX3VDZmRHQ3pMLURlTGgzcDRhcjMxcGhaNmY1MUZNS2FEbGZDSQ?oc=5"
+    },
+    {
+      "titulo": "La inflación en Argentina se desacelera en noviembre",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVBaOXFIYnhfcGJQaUVsLW94RU5Rc2tFTFZDN1Y3bzRJXy01XzliQzBtTzhuY1RyWGt0NF9mRk1mNUFmMGZaS1hHc1VsUFpYQ0dzZjhESWFheC1ZdjhzT2FMajVRRC1wb1hzTVV3UzJqVER3WWtjVmhaNFFNTUJQVVRWdzlIeEZ3Q250dXJLRkd6RlZZbWpVVkhienBXWW9iLU8wZ1dyU2RmV3FsR040?oc=5"
+    },
+    {
+      "titulo": "Elogios, advertencias por el dólar y riesgo 2027: qué dice la letra chica de la última revisión del FMI sobre la economía argentina",
       "resumen": "",
       "bolsillo": "",
       "fuente": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFsajVwNzNFYXlERWFDNVFnOGhReFhIdFFtQ2QtUW5hd0V6bWdpdFhvMHJOYXV0bFJpR2F1TlN4T29INlUyd2d1bV9XN2xxeXRrUE1RX2VZSW9zOW9yTHpDZkxlOWxkWGg3TW5MbWFidU5XQmFKa3kzZTd4VEo2QkJuRHk4aGRLblBIckh4RThsUWtnWFU4X0hQNXBrUV9XalczX2tlQWd6OU4zbG5oZF81LU03dHJMZ0l1aVlRMEsxaWlC?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR0VhYW5ESGR1d3J4UFQyS0ltZy0yN1l0MkU1UkFKZWdOcFR5Z095SG9OUnVnSUhFMDVBaVNCVHljRTJoZXktVGJieW83YS11Wk90WE5PUXpNa1NIZ3Nva2xTaEIxdE85R3NfZXlEcjlzOFBReDlnVy1fc21tUlYxUmwxalUyUHRCNHh3NDdINDA3ei1SN2R6VlRkUjc0SEtxYm44U3h5b0JsTXpKdTNHbmI3U0d0R250SFk5T1U0blRwV2dwdTZ5T2Z6RG1LYkNjTENKYkJ5X19VSXdocWNIMQ?oc=5"
     },
     {
-      "titulo": "Los tres factores que blindaron a la Argentina frente a la caída global y potenciaron la baja del riesgo país",
+      "titulo": "Los bonos argentinos rebotaron hasta 4% y el riesgo país cayó debajo de los 900 puntos básicos",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkpIb0FnU2xBYlV2TzRWckNaX3laZnBfVHF4UnNlR2xoYnkzNmN1aDJ0bi1OdEQyLXNaNUllZnQ1a24wVTJKY0hBZGhxMzBVU010ODdvT2JCSkNfVXBfd2NBa3FxSmpXZXhrdmh3LXpZWWpzV0QyTXV2Q2tlU3VETjd3UzgtSnl6d3l1WGhsbmpUT011UUpFNDlHV2xGaWNQUGJ1MndONVA0cW1JdE5jcFVYU3Y5ak1jRTE4bGtZYndwal9zcFdSZlVZNmlaSmtWMXlnc204b1NZMlIxWnpzZXdPVWcybzVRN2fSAYQCQVVfeXFMTjY3NWl6d0pMMHZwMTh4Zl9zMzRpYUdiSmQ2MnRIN0M0aWplR3JRUnBLbG1ZVDkxamM1TzhLU0pLMkFiWWRkRVdoOUNSMkhndWtZMnFsX2t3OHN4VlJhb3pIVlpsOTJteVJCZ3ppYVkwZjJvdThOZ1VQYkJ1azZmblhXZnZaamF5Uk9vMms4bGtnRDJXaFJNdEFCaGplbDJCZC1xV3pZYzgtMWNuUFJqZWZYSXMySkc1S3VXakJCMXRNRnNiVWV6R1hFX04yT002X0RFNEZ1UnlYVzY4TlFYeEJvY1Z3cnM1Y3VycS1SMU5ZWkdRdHlYYTQ3THlYMmhLcUtXTzE?oc=5"
-    },
-    {
-      "titulo": "Inflación en Argentina cede en noviembre y marca la suba mensual más baja del 2026",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWk93ODNyazJ3OXVNZnE3LTRubXJYTzNOSXRkeU9MN2s4bWxFWTN6V0YtdEh5YklVSjNyUjRJYVhndEREQjdCYnJNQ0NnQUl0Wi1HVGtaa2xlWFZIWDN0bUpQVDk3M0pmeUsxQzMyX1dLVFhIaFQyR3VRdDBDY3p2amVlNWYxTUpvZXJGQnlNTVNRaWdGcW1HbkluaFFXc1lyNTdNR1JUZ2dUYks3WXViSExCeVdWSGNmRk0wWXBubHMzdVEwcFkxTWFZX1BaT2RJZE9LLdIB6AFBVV95cUxQUEVxdkdjWlhzWll6R3NJUWE4MkptcFg2WXloY1oxSHhLN1p4ZmJzSkFEY1RsU3N2YjJnRVpzU3F1bDVnZlZyRDJiLTJlUjhOMlh1SnNxYmpOQXhuZXdCMmw4MDVNdzhwamJmS2NIZjJoXzBhZW9OczNhOXMwTjJxb1FVZnZBZEFPeGE4QXJ3azh2NWVqSkxyVVFDdk1GQWg1eGVCb2RIeFA2ZHgwT0FkdkctbWk0cnZKVGlNR00tSWt4dWNSLUVzeTZrU0Jvcmp6d3c4LVExekd0Z24xcmE2YW5fUU9ZcG9l?oc=5"
-    },
-    {
-      "titulo": "La inflación de noviembre de 2026 fue del 1,5%, la más baja de la gestión de Javier Milei",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Chequeado",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVmFiVzJLSHpyaG1ZNExDN2xyV1J0c2w3SjNrbDNwOExYRWlSdEVWWjBrMV93OWxXdHBRNmlfYkk2NkRQQUR1ZGZWSnR0WjRSaTRDbDQ4NWxPVTM2dzh4NGM3YWRCeldYU3hncFVjd1ZaQ0gxNG1sanpZOGZsdkRfeTc1eDM4WkJLbXVhOXM3OGduYjlidFl3NWFBTW5ZcTAzaGRydkQ4RTBKNkp1bnRTMVU5d2FaaExCcHdHWmNPdnY?oc=5"
-    },
-    {
-      "titulo": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este miércoles 16 de diciembre",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "TN",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYkFuVDh3eDVXS0NUQnBnTmotTHNlb0gyOVNiYVFYM1FzUUFwaEhyaThMa2sxOV8zS0xtbTVqTGlGb0huYXByZ1FnZHJPd1JzUHUxa3c2TFJjbGhmeE4wLVJBX2xCNHEwLWtLc083b0Y1U25BSlExX3IzQ2FBSlBzakxEZTJyUVBDRUJlRzVhOEE5QXFnd1R5OTBRem5EcWEtR3NQLWxnbl9LUnRfWDdfY083dmEzY1lDLTd6Snphc2s0ZFVOc0FQXzFvY201UVZWb1BaZU5n0gHqAUFVX3lxTE9ra1NkZDlXZ1lDSEFZQmp4cjZ3aWk1a2lFRGwtNV9DNWxkdXI5UDM4MFdYYTA5WHMxd2dXdzQ0ZEpWSjhHaG1kTllHbTJ0MldjNU9oMkNzTW54d3JYMlVfZHYwUHVqMV9jdTRtLVVydUdqOHROZ3JBb2xKVVRFQ2hWNHNLYWt2dmtlS2tGaXhaZkY3MTlqbExFWC12NUxjMHc1N3pyamJGYjhYMml5NjIyM2laMm9YNmllazVLRFZ6UjZqNDdfdElQUTNkNXVJRmY4b3VCLVJIeWxkeFUxTFR1a28zSlN6OHB3Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLTJBNlBIYXdrT0g4MENUX08wbXczSFh0eWtNS2ZDeElBQjlCTFZNQ2VQdWNQUUtrZkhWLWFyWVcyZG9kMGItZDNJNmJpRmRQMV8wZy1aWGhlamZ5SVpBX2pNejE2WTljbTRIQmd6UFQxdThrYmZaOS15WXloTGxmbTZSTkQzWUhxclJyZGIwT0FINExZLWxiS0lmSXRubmtOU0NUbHZad3dhOXROYjh4VFo2WWxPMXQ5aTBEUUF6cFRxbUstRjB2NVZMY2QzWVFia3MxZNIB7wFBVV95cUxQMERrRmczeVF5TFV4S1pHdnhfUVlHdnBMRVk2SEF2anF4d1R3QnhCLTh2eHZ4cGozYW5ISV8tQ3FQaFBVaDZkUmJVakFxOVVpR2FRSXNzRTRnX3JSWmctVG9HckNZd3ltTWFleDQweUkzMXJPOVdnZlI3aU5nckw2ZzVLQzBRMGs5N0FsN0dvMExLYzJWY1ZabGdJV2hyUkZ4UGk2WENzakJIYU1xUkFzbnVZVFEwVU9RYkpOWjhkaTVKTWtIQXlpN1RNZlBVb2hlX1FHcW1UX0R0YXRDTFF5VFJrazBRRXZscWlpYmZTaw?oc=5"
     }
   ]
 }
