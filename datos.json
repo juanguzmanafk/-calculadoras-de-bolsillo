@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T02:53:44-03:00",
+  "actualizado": "2026-12-18T02:24:36-03:00",
   "dolar": {
     "oficial": {
       "compra": 1595,
@@ -7,26 +7,26 @@
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1680,
-      "venta": 1700
+      "compra": 1675,
+      "venta": 1695
     },
     "mep": {
-      "venta": 1653.6
+      "venta": 1678.5
     },
     "ccl": {
-      "venta": 1746.3
+      "venta": 1746.7
     },
     "tarjeta": {
       "venta": 2138.5
     },
     "mayorista": {
-      "venta": 1618
+      "venta": 1619
     },
-    "fuente": "dolarapi.com, 17/12/2026"
+    "fuente": "dolarapi.com, 18/12/2026"
   },
   "riesgoPais": {
-    "valor": 877,
-    "fuente": "JP Morgan vía argentinadatos.com, 17/12/2026"
+    "valor": 816,
+    "fuente": "JP Morgan vía argentinadatos.com, 18/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -85,50 +85,50 @@
   "plazoFijo": {
     "tnaReferencia": 24.15,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 17/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 18/12/2026"
   },
   "noticias": [
     {
-      "titulo": "EE.UU. y la inflación le dieron un respiro a Milei, pero se confirma la recesión de la economía en Argentina",
+      "titulo": "Dólar en Argentina: hasta dónde puede subir en enero de 2027 según la banda del BCRA y qué proyecta el mercado",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "CNN en Español",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNXl2UGR5QlRuMzV2NllDTXlXYlVmSFl1ZjZWeHdIaXB5SFFHeFdoMUxNdVcwZnZtVFg1WExGNkthRUdQMEx4dVVJMnJLOUVlVUM4U09TNjVDTWZ2SUhGYUVicFl1UnVvTXZIWFd2d0F5clB5MW5FeGpmanlwUkMxTU84VkFtNVluS2JGOTRUSE1YWHZVWjBUZE41MDE3dEdOUEdB?oc=5"
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQX2tBdHkxeElEbGxKRTlQWEpIN21wN3VPVkxLV0JwRzBrZGxxbmRVQnJvSzFNNG5MOUNXcW12QmZrRmdhZmpwVFBYWkJpVXVZVnZBSXVnaWcyWHRhUmZTWnp4YUg0WXFqUTI4YTQyZElTTFdxcGhmT2tRM3B6MVlWVWZaLW9laTY1RTJyc3FHUV9vQWtsMkpGc2hpQXJjazktaG1IVVZVNVk4RTZRMEZYMF9lZWt4aHgySnFsR0lxWnpJV1hWR0ZkbVhFOFpoY3BZc0JBc1E3TFFzMjl6eEprMXk0cGVmZlhfdzFybFFwbmxnYVVLYTBfN9IBjAJBVV95cUxQTU9UQmFRSlE2eGpHemxoRXRiODRsbzl5OHVjamRBX0RHVWZFSDRmbmVZZVFvcU5jOVlmcmpYeGlsSFdPRVpyM3ZPbGEwUWUwMmNkYzRmeDVwWHhiZ1ZwOTllWTlKN1VzdXQ5MHRkUUVIczhkTjkyVl9wTmMtZDdVRDhPNEEwUnplYUR4YmxDZmJVbWNZeHJuSjhXRVhGbUtBd2lYV0N5RnNLZVdrSmtDWjZmYlI2M3dRZ2NPMmt4Snk0SkVyOW83S3JxUkJRUlNVU0RmLTB1QVhPem15Q3FTUVBZdlBJQTcwYmt1YVhZMzF6b19EZUw3UUlHN1JiU1N1YXdiQ0VrTV9RMnll?oc=5"
     },
     {
-      "titulo": "La inflación de noviembre en Argentina es del 1,5 % y acumula un 28,3 % en lo que va de 2026",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "FashionNetwork France",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYjZUaFVCME1vVkh0bzZRMTY5Xzg4M29rb1Y4UmZNMmo3b21ha0dUcnB3VzlsaFVibXVCTW1wN0pfb1lsdkx1UXdqYm9RNnRZYnhkWEREY2NDWXMySlVXdkt2OXNoTzVEcXdMOUZQbXJmVUxyckx6cF9uSGp2WE50UG50MFB5YTFNak1FTEQ2YVRsQVNRMzVPWnZSLVNTMkxlSTVRRWFMbHFGWVBEcVdNNUJac3FRWWZRYWprejAxcHVtSTdhcnFobjQtR0N6ODRONGc?oc=5"
-    },
-    {
-      "titulo": "El riesgo país de Argentina cae tras los anuncios del respaldo financiero por parte de Estados Unidos",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Diario Digital Conclusión",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYTEtdkR0VHcyYnhYTDJCTVRZUm5KU1FhMDNWRmJOa2RncXdnZnh6SzBDVUFPd3hwREVDaEE0OXNpZU1qRm05Tmg2TjZkV0ZSOGI5dHJLZC1LX3JOSG9hMV9XWjRIMGFQNFcxMzRFTFZtYjc2b2ZQeWJqdldJbnJlb0lUYTg4Ri1vbXUyUmN1VGdUWGpOc3lkNDNXVGVIUVZ4Q2k4anpkZzN0Ml9YbHR3T2t6ajk1UWc3a002cnFycmh3bVAtTkF6ekFEX3VDZmRHQ3pMLURlTGgzcDRhcjMxcGhaNmY1MUZNS2FEbGZDSQ?oc=5"
-    },
-    {
-      "titulo": "La inflación en Argentina se desacelera en noviembre",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVBaOXFIYnhfcGJQaUVsLW94RU5Rc2tFTFZDN1Y3bzRJXy01XzliQzBtTzhuY1RyWGt0NF9mRk1mNUFmMGZaS1hHc1VsUFpYQ0dzZjhESWFheC1ZdjhzT2FMajVRRC1wb1hzTVV3UzJqVER3WWtjVmhaNFFNTUJQVVRWdzlIeEZ3Q250dXJLRkd6RlZZbWpVVkhienBXWW9iLU8wZ1dyU2RmV3FsR040?oc=5"
-    },
-    {
-      "titulo": "Elogios, advertencias por el dólar y riesgo 2027: qué dice la letra chica de la última revisión del FMI sobre la economía argentina",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR0VhYW5ESGR1d3J4UFQyS0ltZy0yN1l0MkU1UkFKZWdOcFR5Z095SG9OUnVnSUhFMDVBaVNCVHljRTJoZXktVGJieW83YS11Wk90WE5PUXpNa1NIZ3Nva2xTaEIxdE85R3NfZXlEcjlzOFBReDlnVy1fc21tUlYxUmwxalUyUHRCNHh3NDdINDA3ei1SN2R6VlRkUjc0SEtxYm44U3h5b0JsTXpKdTNHbmI3U0d0R250SFk5T1U0blRwV2dwdTZ5T2Z6RG1LYkNjTENKYkJ5X19VSXdocWNIMQ?oc=5"
-    },
-    {
-      "titulo": "Los bonos argentinos rebotaron hasta 4% y el riesgo país cayó debajo de los 900 puntos básicos",
+      "titulo": "El BCRA suspendió la operatoria de un banco regional por 30 días: qué tienen que saber sus clientes",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLTJBNlBIYXdrT0g4MENUX08wbXczSFh0eWtNS2ZDeElBQjlCTFZNQ2VQdWNQUUtrZkhWLWFyWVcyZG9kMGItZDNJNmJpRmRQMV8wZy1aWGhlamZ5SVpBX2pNejE2WTljbTRIQmd6UFQxdThrYmZaOS15WXloTGxmbTZSTkQzWUhxclJyZGIwT0FINExZLWxiS0lmSXRubmtOU0NUbHZad3dhOXROYjh4VFo2WWxPMXQ5aTBEUUF6cFRxbUstRjB2NVZMY2QzWVFia3MxZNIB7wFBVV95cUxQMERrRmczeVF5TFV4S1pHdnhfUVlHdnBMRVk2SEF2anF4d1R3QnhCLTh2eHZ4cGozYW5ISV8tQ3FQaFBVaDZkUmJVakFxOVVpR2FRSXNzRTRnX3JSWmctVG9HckNZd3ltTWFleDQweUkzMXJPOVdnZlI3aU5nckw2ZzVLQzBRMGs5N0FsN0dvMExLYzJWY1ZabGdJV2hyUkZ4UGk2WENzakJIYU1xUkFzbnVZVFEwVU9RYkpOWjhkaTVKTWtIQXlpN1RNZlBVb2hlX1FHcW1UX0R0YXRDTFF5VFJrazBRRXZscWlpYmZTaw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWnBUVDliMDNkdThnUXdEX19oR3EzNlNfNWxNY0ZkVmpzcjY5RE5hLUpMSERWRVFLRTl5MTZQV0xjVUZTYXdMaVR5bEFtY2lnZTA5Uktla1I4dlFJbG5RVVptVXRNWG9LaDFMU3hqNFl4ci1mM19QdTNmNlpDNUFyVTEtRklidFpwZlhzb21MY0VOZTJpOEN2V1lXeHUtRWN5R0RMdGZkOEJpNnUxY0o1TXNpLVJFaHNON3VtOThxTm13N2R4cTZTWlM2OUMxbEdFU3FzN3dkYTRtbW_SAfYBQVVfeXFMTUFsOXJkcGJJRHBvZ09XLVp3N1VwNVZjUGk4ank2U1dER0sycTBRNlhMUXRTTGhrMzJnYmtkME84enR1MDRDWGNHNXlmTFg1N1VrcEY2VTY0NnRKRDFlbzZQampjVVo0TVdEN1V2MmlXRkdHVjlVejd2eUZ5OW5rZ3dwd1pLWnEwaGptQ3prZTJLNHR6RkRNMldsbVMyYlkyWHdyWXFaVWJLWjJjQlNsaGc5VVp2V1gyS1VXRlF0aHZIZDdpNjhJdjlqNS1FeEEtdm5Cb3Y5REw4dHU0QXpMdWpyQU5VREItMGNsWk9yazdFeG1mS0NR?oc=5"
+    },
+    {
+      "titulo": "El BCRA suspendió por 30 días un banco regional: qué pasará con las cuentas y los depósitos",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTjBmb1lDQXhsa3VMbWJWSGk5ejJsUTdjTEVQN2pCNmV2TW96cFRITVJma2xRYl9JclJyWmNXUzIwNU82MDQyem12TEE4VFZiTkJtXzlsa242M0FyWm10WmFVamxzUmhzVVlhcDUtaWlfcldRVjhySnV5RGZyNU9uUnFxbVJKZUhWdnFsMktpdktkNkJzZzhFYXRldGxST0RkRTZxbFpxLVk4N0tHTVZjZHJnRl9nMnc5UVc5bUxpbTdsVVU2Y0c0SVVqcGpTRnNTU2fSAdoBQVVfeXFMTVRCX3RuekxJZkdaVDlLOHUtQ2x1cDFhYTZNV1hmR19yVGRIYUJ2SEhQSHEtX2lFSW8zNG5FOU9mR0ttRm9odFJkUGNlRWdNTnBmd0NiX2UtT3BjcUo2WXl4TzFRU0ZzdDlkY1pEZ1F5Qjg3UnlfN2E2a1J3TmhUSHB5THBCWFJrSDdJazIzQ3pxcGsyeWIzMGRKYmdDem41aEtmdktycUVZbndIbm5NZWZKRERFUXVMbzlXQlRENDlWNU43WTY2S0JOQVY4eVFpdTdUcWRrQmFDcGc?oc=5"
+    },
+    {
+      "titulo": "Milei, en el America Business Forum de Miami: \"Estamos aniquilando la inflación\"; el BID prevé prestar $6,000 millones a Argentina",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Yahoo Finanzas",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLU1OSE5yRmhkUFdVY2JYWWlCbWdFOW5jeTI1d0dSWUp5QVZ1MG95bUlpV1JUZTJEZ2VmMHNLZVEwZVRka1BMX1pGRHBkNDk5bDl6STQzTi1wSFI4bGE4YUpkZ0ZTdmVGdUxLYmFsTk51QnJtRDE3NzNjOTNYemdWUFRMM1hRSnNHal92ZVBXMFNQVzg2U0E?oc=5"
+    },
+    {
+      "titulo": "Entre el \"meter una ficha\" de la City y las dudas por el 2027, el Gobierno tiene un fin de año inmejorable",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "El Economista - Últimas noticias económicas y financieras",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbF9SMlhqcDBKRHBsZ1NGazBDdC1NSVR3em1yRXJWQkppdDZiVEFuN2M5Z081T2VKWmFmbFlOXzJ5LUVfMFg5MnlJMXNCcFQ2NW5TSVRLdm1yUThaQVhrczVSTGNEakxOMW9MVDhMdWNpY0VpYVJCUFpwSE01SDI1djdCbGxJbjZRenNDb2E0SDA1RFRwaGgxTWxrTnJEN3FGZVhOVTF6LW5JU1JhQ3p2eHgtenFHTTVq0gG-AUFVX3lxTFBuLWtqNXdQUzhtWV9SSEhZeTJMWXFWRmpIOTFDMElQZzV4SHJvYTJJNHR4V2NxLUJWRS0tSms1UWFUVDFrV25vRWoxckJFUGpQc18tZU9zNTNDdGRDclVLUkt3SXlITVRiN2w2Z2hjNmY1OVlyNmFLU2FxZjVONWt6eWpCenoyZkhuSUZCaUl3Qk1weGZwQm0zZnRYTlpnRUFEb2Foa2VTOUZKSVB5MWJ5Ny1nZi1RYXhjQ0xTOFE?oc=5"
+    },
+    {
+      "titulo": "Dólar hoy y dólar blue hoy: cuál es la cotización del viernes 18 de diciembre minuto a minuto",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQmlpMTlNMHNCTzdqVWE4MmFPZnVDdGNjaVM0SXBoUDBWd242SmFnRDRIYzRrWXUzMmJOSzIwTm9reFdyWW1tQlc5Mk1CZERMampPYU1xSld0aTNHazRGUjNBdUpoRGJfTFB1emNKYWdyV3hMS2VJaVd0aEhmRzEzSHFxZmF0Tk1mU3R4ejA2bWw4RjQtRldId3YwSEo3UUJYNC1HOVk0bzdUMzQ2ODFuNUtZYmc2Nms1bVBqVDMzM3YyLUpFZjJVLWFDbTVpZGplZmfSAewBQVVfeXFMTmFIQ1dFZHBONkdzbV9WU2g2Z3RZQThvT0k2b1ZHMHg2djh1aGd6Q25wcjdoRDg5cFlDaWdSaFpLbWVGSkk1T2pnbWx5eTNnNHZBOGluVHRXNEJKRWtQcTgxUk1HaF9jZHZOS2RPMjE4UEZLYl9oYTg4dklIdjNwUHowbWVuTUFIMGlSUF9oVkFHd1M0Rm5JX3otZHQxLUhNZ1NOSEVTV3JpRU5PRXRzMHRWcFluUFlHTmhpanBiU1pwSDFhb3lSWHN4V0hZVzIzZFRVdUdFUUNQTVZJLUNJWVNlc3NZSkt4TzlSdTA?oc=5"
     }
   ]
 }
