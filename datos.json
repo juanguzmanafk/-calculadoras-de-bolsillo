@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-18T02:24:36-03:00",
+  "actualizado": "2026-12-19T02:14:19-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1595,
-      "venta": 1645,
+      "compra": 1600,
+      "venta": 1650,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1675,
-      "venta": 1695
+      "compra": 1670,
+      "venta": 1690
     },
     "mep": {
-      "venta": 1678.5
+      "venta": 1661.3
     },
     "ccl": {
-      "venta": 1746.7
+      "venta": 1748.2
     },
     "tarjeta": {
-      "venta": 2138.5
+      "venta": 2145
     },
     "mayorista": {
-      "venta": 1619
+      "venta": 1625
     },
-    "fuente": "dolarapi.com, 18/12/2026"
+    "fuente": "dolarapi.com, 19/12/2026"
   },
   "riesgoPais": {
-    "valor": 816,
-    "fuente": "JP Morgan vía argentinadatos.com, 18/12/2026"
+    "valor": 805,
+    "fuente": "JP Morgan vía argentinadatos.com, 19/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -85,50 +85,50 @@
   "plazoFijo": {
     "tnaReferencia": 24.15,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 18/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 19/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Dólar en Argentina: hasta dónde puede subir en enero de 2027 según la banda del BCRA y qué proyecta el mercado",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQX2tBdHkxeElEbGxKRTlQWEpIN21wN3VPVkxLV0JwRzBrZGxxbmRVQnJvSzFNNG5MOUNXcW12QmZrRmdhZmpwVFBYWkJpVXVZVnZBSXVnaWcyWHRhUmZTWnp4YUg0WXFqUTI4YTQyZElTTFdxcGhmT2tRM3B6MVlWVWZaLW9laTY1RTJyc3FHUV9vQWtsMkpGc2hpQXJjazktaG1IVVZVNVk4RTZRMEZYMF9lZWt4aHgySnFsR0lxWnpJV1hWR0ZkbVhFOFpoY3BZc0JBc1E3TFFzMjl6eEprMXk0cGVmZlhfdzFybFFwbmxnYVVLYTBfN9IBjAJBVV95cUxQTU9UQmFRSlE2eGpHemxoRXRiODRsbzl5OHVjamRBX0RHVWZFSDRmbmVZZVFvcU5jOVlmcmpYeGlsSFdPRVpyM3ZPbGEwUWUwMmNkYzRmeDVwWHhiZ1ZwOTllWTlKN1VzdXQ5MHRkUUVIczhkTjkyVl9wTmMtZDdVRDhPNEEwUnplYUR4YmxDZmJVbWNZeHJuSjhXRVhGbUtBd2lYV0N5RnNLZVdrSmtDWjZmYlI2M3dRZ2NPMmt4Snk0SkVyOW83S3JxUkJRUlNVU0RmLTB1QVhPem15Q3FTUVBZdlBJQTcwYmt1YVhZMzF6b19EZUw3UUlHN1JiU1N1YXdiQ0VrTV9RMnll?oc=5"
-    },
-    {
-      "titulo": "El BCRA suspendió la operatoria de un banco regional por 30 días: qué tienen que saber sus clientes",
+      "titulo": "Semana financiera: el riesgo país cayó 140 puntos y las acciones argentinas escalaron hasta 15% tras el respaldo de EEUU",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWnBUVDliMDNkdThnUXdEX19oR3EzNlNfNWxNY0ZkVmpzcjY5RE5hLUpMSERWRVFLRTl5MTZQV0xjVUZTYXdMaVR5bEFtY2lnZTA5Uktla1I4dlFJbG5RVVptVXRNWG9LaDFMU3hqNFl4ci1mM19QdTNmNlpDNUFyVTEtRklidFpwZlhzb21MY0VOZTJpOEN2V1lXeHUtRWN5R0RMdGZkOEJpNnUxY0o1TXNpLVJFaHNON3VtOThxTm13N2R4cTZTWlM2OUMxbEdFU3FzN3dkYTRtbW_SAfYBQVVfeXFMTUFsOXJkcGJJRHBvZ09XLVp3N1VwNVZjUGk4ank2U1dER0sycTBRNlhMUXRTTGhrMzJnYmtkME84enR1MDRDWGNHNXlmTFg1N1VrcEY2VTY0NnRKRDFlbzZQampjVVo0TVdEN1V2MmlXRkdHVjlVejd2eUZ5OW5rZ3dwd1pLWnEwaGptQ3prZTJLNHR6RkRNMldsbVMyYlkyWHdyWXFaVWJLWjJjQlNsaGc5VVp2V1gyS1VXRlF0aHZIZDdpNjhJdjlqNS1FeEEtdm5Cb3Y5REw4dHU0QXpMdWpyQU5VREItMGNsWk9yazdFeG1mS0NR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdjZNdnRVVXZJVjdqdmhoOE9Qci1aRG1aTkd3MnZPcFJvVHhnT0d0Ujg5ZTBZczdmSFVYMUFkM2xzd2pwNGN0cjUzN1psYXpFLUxCbU9QWWx2NS1PTFp5d3NfWFlwSkhzQXF4QzZReDBxT0ZWNzZocHNfMEJVM043NnVmcnlKa1RCVm1DblJjWjVqakc4Tk1NNHh1cTd1SEFqaXBZX2NtVjBBSGNsbDZPZF92bFR3WVJoVlZfYjVzLVJNQ283eFZ2Vzd4UDIxbklBcWw3VTlhNlZWc0VoT1g0ZzUxMFV0OEhtcXRDUElNTWxoMDFYVUHSAZACQVVfeXFMUDRCdVJBM25FZjh5QzhMVFJIbHNUMWNTT1VMQTBheThya3JsdE1OVkVlbkRnZmJXXzk1Z293bFAyZ1VfdXNJNmdiaDAzZVExdi1MdFQzeUd1Wm5kakE4OGJvb3ZXdVZlWFM4eDViak8wS1AwWXpzczVjTmtRSF9KeEQ4NXM0dFJqd1g1Mm85Y0l6WjJFdkRiM1l3RUJ2Qkd3ZkZ6UUEwdXlUSVNDMklHVUpPVG9qVHpROHBIekQzMzAyTGJSb1N2NWN5ZWptc2tiU1JPX3lHUGk4ZXJrSnZWcTZxa21UNkkyNU8zUEJtLUZoUWJKYWRvbDQtYjMtX2pOUFJnTGs2eUJBSU5WWjVDTHU?oc=5"
     },
     {
-      "titulo": "El BCRA suspendió por 30 días un banco regional: qué pasará con las cuentas y los depósitos",
+      "titulo": "Riesgo país de Argentina se hunde y cierra la semana en su nivel más bajo desde octubre",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTjBmb1lDQXhsa3VMbWJWSGk5ejJsUTdjTEVQN2pCNmV2TW96cFRITVJma2xRYl9JclJyWmNXUzIwNU82MDQyem12TEE4VFZiTkJtXzlsa242M0FyWm10WmFVamxzUmhzVVlhcDUtaWlfcldRVjhySnV5RGZyNU9uUnFxbVJKZUhWdnFsMktpdktkNkJzZzhFYXRldGxST0RkRTZxbFpxLVk4N0tHTVZjZHJnRl9nMnc5UVc5bUxpbTdsVVU2Y0c0SVVqcGpTRnNTU2fSAdoBQVVfeXFMTVRCX3RuekxJZkdaVDlLOHUtQ2x1cDFhYTZNV1hmR19yVGRIYUJ2SEhQSHEtX2lFSW8zNG5FOU9mR0ttRm9odFJkUGNlRWdNTnBmd0NiX2UtT3BjcUo2WXl4TzFRU0ZzdDlkY1pEZ1F5Qjg3UnlfN2E2a1J3TmhUSHB5THBCWFJrSDdJazIzQ3pxcGsyeWIzMGRKYmdDem41aEtmdktycUVZbndIbm5NZWZKRERFUXVMbzlXQlRENDlWNU43WTY2S0JOQVY4eVFpdTdUcWRrQmFDcGc?oc=5"
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTEtoZWxSd3VHM2hmWjZtZDBEVklMZWNKZVRSZkdnSFBwemk0dEYtZXNDdTFpNlUzN2ExeWY1QlZjTEdOREZ4TlBBYWRtMlhyVTBlUzRsODMtMFRlTzc3MkFHdVdsZmhUNUs3cUJOLXVMaG8tWXh4OWJsTVhfUTREanAyNlhqaGxISzhEQzYzSFhQNnd0ZkxicU5yT3daNFBBUXRJdGNOVHVSNzFEdjlpNXhfY2k3OXRMYUlqandHNGNZelBCY21ORVBJUEpEZVBxZ3JBdDBJX2Z1RVHSAe8BQVVfeXFMTXRybU5raVpFeVpFRGpNODhfMWRnYzV1NjVWVVVsYVBhX3pQYTNRRXZyel83bUE0ZmFvQjBacWZkUXZMRkl1c3h6SXJheHpjWDExNWcxcm9sZFZnTUozYzdDZEtvd1pnaU5wcUd5TFpiams1b3N2cUNUMXBpT0p2d3RzaVpDX0dTelQ4cXh2SEZieHNCWjZsNm1NRzFRbHdObVgtNEtSazJXOTJjeTNLWm9obHJ3YmR3TUp0TG1oTUotOWRGSlJNcHJMV2RmbURTY1IxbmNzUjlhNDEwanctSTl2M1BhaTlWWFRNbUIyb28?oc=5"
     },
     {
-      "titulo": "Milei, en el America Business Forum de Miami: \"Estamos aniquilando la inflación\"; el BID prevé prestar $6,000 millones a Argentina",
+      "titulo": "El riesgo país de la Argentina cerró la semana en 805 puntos básicos",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Yahoo Finanzas",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLU1OSE5yRmhkUFdVY2JYWWlCbWdFOW5jeTI1d0dSWUp5QVZ1MG95bUlpV1JUZTJEZ2VmMHNLZVEwZVRka1BMX1pGRHBkNDk5bDl6STQzTi1wSFI4bGE4YUpkZ0ZTdmVGdUxLYmFsTk51QnJtRDE3NzNjOTNYemdWUFRMM1hRSnNHal92ZVBXMFNQVzg2U0E?oc=5"
+      "fuente": "Agencia Noticias Argentinas",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEgyaXd3ZmRTU18wb3pxeS1PczZjT0VlQ1FXQzZpQzhoaG8wUF9uM01Xd0RTdVRDT1gyV3N1eUxqZ2ttd2lRbGZ1Q25la0pDSXlGbzJUNHM2cXZ2Z2ZCY0NZNG1EdkNQNmdac3p1VkRjRjg3aFd6NTZCbHlQbnA1NlhRbUxfZEFDS3g3Ny0zcmREV3JmRnBpcFV0bEVSOTVJLVN3UEx2XzJ4RXFFT0ZvLWx2OU8tX1RWbTkyMEJhUlh2bWxjNXZkd01YajE4YlHSAd4BQVVfeXFMUE1iV1FHNTFvQzROS3JRNFVfa0tBQzgwX2FJN1JpeVl4Mk9TdGV3czhycVdocl9QSkJlSFB2WndGQjNLS2ZVQXkzZ19SbHVLQnJCVDdqQzlxMG9UWC1ZNEZIR2JuaTBDbVpmbWQ0bUNBRXRNY2lfblZhaFZKcm1FWi0zd0lXZHdBaHdyMDRVQUlKTVZPeEJKZ0ZiUF9XQ2VYZzZNclJKay1sSU9KMHN6bzEyYWpVWWM3Sm9US2lmeUdaTHBzZGFpeWVkS3BqWWNPOGRfYkZhbWFYSzBRemx3?oc=5"
     },
     {
-      "titulo": "Entre el \"meter una ficha\" de la City y las dudas por el 2027, el Gobierno tiene un fin de año inmejorable",
+      "titulo": "RDEco: el riesgo país perforó los 800 puntos y crecen las expectativas sobre la deuda argentina",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "El Economista - Últimas noticias económicas y financieras",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbF9SMlhqcDBKRHBsZ1NGazBDdC1NSVR3em1yRXJWQkppdDZiVEFuN2M5Z081T2VKWmFmbFlOXzJ5LUVfMFg5MnlJMXNCcFQ2NW5TSVRLdm1yUThaQVhrczVSTGNEakxOMW9MVDhMdWNpY0VpYVJCUFpwSE01SDI1djdCbGxJbjZRenNDb2E0SDA1RFRwaGgxTWxrTnJEN3FGZVhOVTF6LW5JU1JhQ3p2eHgtenFHTTVq0gG-AUFVX3lxTFBuLWtqNXdQUzhtWV9SSEhZeTJMWXFWRmpIOTFDMElQZzV4SHJvYTJJNHR4V2NxLUJWRS0tSms1UWFUVDFrV25vRWoxckJFUGpQc18tZU9zNTNDdGRDclVLUkt3SXlITVRiN2w2Z2hjNmY1OVlyNmFLU2FxZjVONWt6eWpCenoyZkhuSUZCaUl3Qk1weGZwQm0zZnRYTlpnRUFEb2Foa2VTOUZKSVB5MWJ5Ny1nZi1RYXhjQ0xTOFE?oc=5"
+      "fuente": "Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa0F3WDd2bGdaeWlYcTVDZ245UTlqbnlEODFkamZvbUtwQkxMcG5tbWVlb01pSTdxT0JickF6Zm0wZzNGZUlab0lXcm8wRlc2XzVLN2hMLTVQZFh1RlpJV1Y3Yms3OVlpdVJwZnRrU1V0c2h2S0RYTVFvTnBCbzh4OWZGd2I4am10bnRGM2dYVUw5VmZaYkt5aHBTTGRNU1ROeTBrVUxrRjVwdVJ5Z2QzU01LZ2x2UHNxM1ljcUhZVThQZUpReG5qbXFGTFlZQnNqVFdURXdfaHc?oc=5"
     },
     {
-      "titulo": "Dólar hoy y dólar blue hoy: cuál es la cotización del viernes 18 de diciembre minuto a minuto",
+      "titulo": "El riesgo país cerró en 805 puntos y cayó 135 en una semana",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGExdW1XTXBFemQwSkZiUnJzTEhTa01nV1hCcnZLRlJEOS1IWTBBWVN3dkN1NVlDUTF2RUlON0ZFZFZLay13MnlpejdvRGZkUDgycDM1SVJwemtqRXNpc1dpNVpHSTk0WVJBRTN1MXlleUQwejBoLU5EVXdkQzd2aU53RF9RSGpMNFkyZUc0Q2xEb0dkU3VXMTh4Y3p2WTM4UlNlUjkySlU5OTBqUVMySnh1OVVlMGt2U2c?oc=5"
+    },
+    {
+      "titulo": "Dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre con el MEP y el CCL",
       "resumen": "",
       "bolsillo": "",
       "fuente": "El Cronista",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQmlpMTlNMHNCTzdqVWE4MmFPZnVDdGNjaVM0SXBoUDBWd242SmFnRDRIYzRrWXUzMmJOSzIwTm9reFdyWW1tQlc5Mk1CZERMampPYU1xSld0aTNHazRGUjNBdUpoRGJfTFB1emNKYWdyV3hMS2VJaVd0aEhmRzEzSHFxZmF0Tk1mU3R4ejA2bWw4RjQtRldId3YwSEo3UUJYNC1HOVk0bzdUMzQ2ODFuNUtZYmc2Nms1bVBqVDMzM3YyLUpFZjJVLWFDbTVpZGplZmfSAewBQVVfeXFMTmFIQ1dFZHBONkdzbV9WU2g2Z3RZQThvT0k2b1ZHMHg2djh1aGd6Q25wcjdoRDg5cFlDaWdSaFpLbWVGSkk1T2pnbWx5eTNnNHZBOGluVHRXNEJKRWtQcTgxUk1HaF9jZHZOS2RPMjE4UEZLYl9oYTg4dklIdjNwUHowbWVuTUFIMGlSUF9oVkFHd1M0Rm5JX3otZHQxLUhNZ1NOSEVTV3JpRU5PRXRzMHRWcFluUFlHTmhpanBiU1pwSDFhb3lSWHN4V0hZVzIzZFRVdUdFUUNQTVZJLUNJWVNlc3NZSkt4TzlSdTA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDJMMUlWajBVam9vNGpkOUdaaHJkR0tTQzQySERvbHhrNVkwU1hDVUw1d3hyX1pGSEVRRkNNWUZOOVFWWmsyRHk4SFR4Z3E3ckZ6cXRFbktzYXZxMEYyNHV3WWhrUGRlUjBaWl91Nld5clgyZWoxNC11RUNPeUZNd2Etb3lLeUM2OWJGYWpjZ21HSHdnak03VFFoWW9OR0JhX3RZMzc2S1JNanZIZ0FtNjZRMldjLW40cmhSSjJQZ9IB2gFBVV95cUxPMjBYbHJHbjRIRjNZVjhqWk16MldmTnJ3QnlGbVBzZ2lLTG9QT3cyUElFSzFjX0VwTHpDdm81akpLUDhJaURYcVAzdzdSdUpXbnp5VlVYOVV4MlhrdTIxYW9kVWh1eDNfOTVEUEx1U1VFTnFpVHpfWE96SHBTMWFqMi1QcnRfX2RRSWcwMUVpWFRIOTk4UlZVaHBDS0ZMSkUzRzJjY0lzbDJXazVDNDloVHJ6SUpaZTdhRFBKbFkwSFdraHJTVUdFSXg0WEtwc29CcjVFdk5BSWJiUQ?oc=5"
     }
   ]
 }
