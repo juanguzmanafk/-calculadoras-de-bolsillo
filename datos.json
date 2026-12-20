@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T02:14:19-03:00",
+  "actualizado": "2026-12-20T02:01:36-03:00",
   "dolar": {
     "oficial": {
       "compra": 1600,
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1625
     },
-    "fuente": "dolarapi.com, 19/12/2026"
+    "fuente": "dolarapi.com, 20/12/2026"
   },
   "riesgoPais": {
     "valor": 805,
-    "fuente": "JP Morgan vía argentinadatos.com, 19/12/2026"
+    "fuente": "JP Morgan vía argentinadatos.com, 20/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -85,50 +85,50 @@
   "plazoFijo": {
     "tnaReferencia": 24.15,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 19/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 20/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Semana financiera: el riesgo país cayó 140 puntos y las acciones argentinas escalaron hasta 15% tras el respaldo de EEUU",
+      "titulo": "Economía. Desafíos de la desaceleración de la inflación en Argentina",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "La Voz del Interior",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDQzSi10M3VLczFUcWstZTBuSmVHSnVISUlCM3lyVF9PeEtRVXFTRmp1LVV5dW8taXRDY09GbXpxMEp2M19td3NtUGtlS0lpRzlYMmRjb25ER01PdG1fZ3NEUnNjVThrQUE2UW0xazg4X3hraGtOQmJzS0w5VVlRWlJ5eUhDY2JZczVGclpOQ2RVZ1k3SHludkdhQU53Sm5XSWc5UlhCUQ?oc=5"
+    },
+    {
+      "titulo": "Cómo seguirá la desinflación tras la sorpresa positiva de noviembre: el límite que ponen los precios de servicios",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdjZNdnRVVXZJVjdqdmhoOE9Qci1aRG1aTkd3MnZPcFJvVHhnT0d0Ujg5ZTBZczdmSFVYMUFkM2xzd2pwNGN0cjUzN1psYXpFLUxCbU9QWWx2NS1PTFp5d3NfWFlwSkhzQXF4QzZReDBxT0ZWNzZocHNfMEJVM043NnVmcnlKa1RCVm1DblJjWjVqakc4Tk1NNHh1cTd1SEFqaXBZX2NtVjBBSGNsbDZPZF92bFR3WVJoVlZfYjVzLVJNQ283eFZ2Vzd4UDIxbklBcWw3VTlhNlZWc0VoT1g0ZzUxMFV0OEhtcXRDUElNTWxoMDFYVUHSAZACQVVfeXFMUDRCdVJBM25FZjh5QzhMVFJIbHNUMWNTT1VMQTBheThya3JsdE1OVkVlbkRnZmJXXzk1Z293bFAyZ1VfdXNJNmdiaDAzZVExdi1MdFQzeUd1Wm5kakE4OGJvb3ZXdVZlWFM4eDViak8wS1AwWXpzczVjTmtRSF9KeEQ4NXM0dFJqd1g1Mm85Y0l6WjJFdkRiM1l3RUJ2Qkd3ZkZ6UUEwdXlUSVNDMklHVUpPVG9qVHpROHBIekQzMzAyTGJSb1N2NWN5ZWptc2tiU1JPX3lHUGk4ZXJrSnZWcTZxa21UNkkyNU8zUEJtLUZoUWJKYWRvbDQtYjMtX2pOUFJnTGs2eUJBSU5WWjVDTHU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQajVqWWhsWlB3dm1taDhOV3dEU2lneVAzNlNudE1NSjFJUUE5bHE1OXlacjY5anFDQTNORFFzTW5sUllka2lLU3c1ckc2RHFxZHZFSVJyNGIwc0dPa3RIZHljcG1YQ3VJU2JNZTVrRkJaTTlPcXk0VXNveVBPajZSVlNxMFZGdk9XeWIyYWs0VHpLYnZGY1Y2ZlJfWkJ6WHJFeHFlV1JlU0ltZ0hiR2VtMklIbk1KRDJ5OGpHMTItLUttUUd2bzQwQmdJMVFWNFUtY2NNVVpHbzBJek81UDV5X1Z5U1Jvc0NpOGFES0V30gGIAkFVX3lxTFBwUjVhU0laYlpua0tvdmRHLXd3ZWdEZHpib19uY3l1NWk4cVVtRlowU0FnQklsTzc2aGZURnJ4TDlXQ3JpRG9jY1BSUFltN1VxRFA1ZHQ0bXJJN2c2THFuSlQzT3NhbnJYbGZrY210Ujc1QTR0QWFKbkl3X3NsMEg2NkVqVG9pNlFuZmg4d2JFRk9INHFHeFY1QVJIX0EyTUcwd3RFdVJqQ2d3Q2s1VTNvMVJWVXgyWFk0ZERBN3g3OTJpR0pHNGVORmJvZi1FMUE2V1NwWHlMeDlVblJuZmNCeDcwalpDc1QxOVNScU8zd1RXSHJpb0xMaEVhOW83ZHVLSXZ1bHJHcw?oc=5"
     },
     {
-      "titulo": "Riesgo país de Argentina se hunde y cierra la semana en su nivel más bajo desde octubre",
+      "titulo": "Una palabra que vuelve a sobrevolar a fines de 2026: ¿Estanflación?",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTEtoZWxSd3VHM2hmWjZtZDBEVklMZWNKZVRSZkdnSFBwemk0dEYtZXNDdTFpNlUzN2ExeWY1QlZjTEdOREZ4TlBBYWRtMlhyVTBlUzRsODMtMFRlTzc3MkFHdVdsZmhUNUs3cUJOLXVMaG8tWXh4OWJsTVhfUTREanAyNlhqaGxISzhEQzYzSFhQNnd0ZkxicU5yT3daNFBBUXRJdGNOVHVSNzFEdjlpNXhfY2k3OXRMYUlqandHNGNZelBCY21ORVBJUEpEZVBxZ3JBdDBJX2Z1RVHSAe8BQVVfeXFMTXRybU5raVpFeVpFRGpNODhfMWRnYzV1NjVWVVVsYVBhX3pQYTNRRXZyel83bUE0ZmFvQjBacWZkUXZMRkl1c3h6SXJheHpjWDExNWcxcm9sZFZnTUozYzdDZEtvd1pnaU5wcUd5TFpiams1b3N2cUNUMXBpT0p2d3RzaVpDX0dTelQ4cXh2SEZieHNCWjZsNm1NRzFRbHdObVgtNEtSazJXOTJjeTNLWm9obHJ3YmR3TUp0TG1oTUotOWRGSlJNcHJMV2RmbURTY1IxbmNzUjlhNDEwanctSTl2M1BhaTlWWFRNbUIyb28?oc=5"
+      "fuente": "Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3hyWXZ0M1paMFdPQkR4d0FYN0U3ZmthU09pZVlhS1NISm1MZXBwNlNNRFl2ZUpJZWdwT2NEbG41b2VuV3hZVGtKSlR6NC1xenItVXRGZ0o4Tmh6akVuRVd2bUtJdTd6cUJSLWRQNUdQTldDN3I2VDE5WklEYXNhSUY1bUtaaS11eHl6VUtNNWxvdU5CQzBtcjFrRWFpTmk3SFZ5LdIBrAFBVV95cUxPY0pyNUczZThRNG5pb2tRaVlMWXBVQ2hrU2Q2MFF0Y1gxYVVJd18tTS00a1E5N1JRM2lYelExbFFkMmVxYXNrRndicFFOWVFfeklKUnItMlpzZXhsSk9qUWstMU9yVFVKYnUybmhHVWl6a0lodE5pR1V3NENKS2k2dXV5bFc4eDlkRzNEcjlBNVN3Y0hwWVJ1aFViNDdEOGtiMWMxTnVvUTNlZ0pL?oc=5"
     },
     {
-      "titulo": "El riesgo país de la Argentina cerró la semana en 805 puntos básicos",
+      "titulo": "Cepo al dólar: el FMI detalló qué necesita la Argentina para terminar de levantar las restricciones cambiarias",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEgyaXd3ZmRTU18wb3pxeS1PczZjT0VlQ1FXQzZpQzhoaG8wUF9uM01Xd0RTdVRDT1gyV3N1eUxqZ2ttd2lRbGZ1Q25la0pDSXlGbzJUNHM2cXZ2Z2ZCY0NZNG1EdkNQNmdac3p1VkRjRjg3aFd6NTZCbHlQbnA1NlhRbUxfZEFDS3g3Ny0zcmREV3JmRnBpcFV0bEVSOTVJLVN3UEx2XzJ4RXFFT0ZvLWx2OU8tX1RWbTkyMEJhUlh2bWxjNXZkd01YajE4YlHSAd4BQVVfeXFMUE1iV1FHNTFvQzROS3JRNFVfa0tBQzgwX2FJN1JpeVl4Mk9TdGV3czhycVdocl9QSkJlSFB2WndGQjNLS2ZVQXkzZ19SbHVLQnJCVDdqQzlxMG9UWC1ZNEZIR2JuaTBDbVpmbWQ0bUNBRXRNY2lfblZhaFZKcm1FWi0zd0lXZHdBaHdyMDRVQUlKTVZPeEJKZ0ZiUF9XQ2VYZzZNclJKay1sSU9KMHN6bzEyYWpVWWM3Sm9US2lmeUdaTHBzZGFpeWVkS3BqWWNPOGRfYkZhbWFYSzBRemx3?oc=5"
+      "fuente": "TN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNGtJbGJYMWI4UnhjN2Z4M2JDbzNlc0JldTlXa3hKOVdEbEluVnRlQTRPQkU4alBKRGVyZ25RMmgtMUlJSmFKUURMT3hnSWNFWlk2OF9uZHNZMVVDX3NzMVNUckNMYV9GUjV5S1FvR1JPTW9yTTRPNFRETmZtTllKdzBUcWh5TGNoVGh1ckRLZC1DYUh4SkMwbFJyUExBYVN1WlFaVWJNUm1JMDZaOWxGMm9mY3llUGU2OHo5ZGl6dXpuSDlyRktr0gHbAUFVX3lxTE9vbWkyV3Z4M2ljWkhOdVpLRU5SeU1SQVEtR3JBR1pEVnF0azYxaGQ3em1TZ1BNY2FsS01GZU5MTXZvOW94SUhORnZLVlNUaERCTW9EWGhiTmhvSHdhbjQ4SXQ2dmEzcEZUbk5GdTFCTmt5bmhmTG10dDJBbEQtejFBeFZjUzZzZDdHZnFXeFlwdWVWTEpkekt4QnB4dWVtUlozQlFValVTN3dNUTgwdHlJTjdpRzVocmhXa2tRem9sMVZxd0xfR2wwdUpFMmsxa2kzcTlRYWFWeS1pOA?oc=5"
     },
     {
-      "titulo": "RDEco: el riesgo país perforó los 800 puntos y crecen las expectativas sobre la deuda argentina",
+      "titulo": "Cuándo podría terminar el cepo al dólar en Argentina, según las proyecciones del FMI",
       "resumen": "",
       "bolsillo": "",
-      "fuente": "Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa0F3WDd2bGdaeWlYcTVDZ245UTlqbnlEODFkamZvbUtwQkxMcG5tbWVlb01pSTdxT0JickF6Zm0wZzNGZUlab0lXcm8wRlc2XzVLN2hMLTVQZFh1RlpJV1Y3Yms3OVlpdVJwZnRrU1V0c2h2S0RYTVFvTnBCbzh4OWZGd2I4am10bnRGM2dYVUw5VmZaYkt5aHBTTGRNU1ROeTBrVUxrRjVwdVJ5Z2QzU01LZ2x2UHNxM1ljcUhZVThQZUpReG5qbXFGTFlZQnNqVFdURXdfaHc?oc=5"
+      "fuente": "Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUh4NWs3d0h0TVI5R2NTdU9KNlhpVEJGWHN1U19wMkl6WU1kQlFTc1BkTU5LaVJ0VkhWakxUM1ljRnVMZXhhaHF6QTkxQnQ0VGNHRnVsRi1VMngySGJ5ZGtYS2RfZ1E4d3d1eDRpdFZndU04dmZaWjU5T1IwdEZ0ZTFSd09LTHJ1ME5RWjd5bUluSjFiR3ZsSWd4WGpzOVV2aU92WlZMTHo5ZGgtSXhTTjRwalBqTU0tcnNHN9IBwgFBVV95cUxQQ1ZfNGV0bExCVnE3VWlLMzRLYk1MSFZjMWl2U2pUczRzNkpmTF9SZmx4dU5XUjdDYVl1WkJFQzkzZ3B6dFQzVDlEUUhRejFzWk84Y0hwUjN5SkFsWHhDV1lBTnJnWHJ3VUdhUU8zSERGTU50MDl4M0tuSnNoYVRCZ1FQYmFxdTVKbnl5YWRUUHVkR2pHM05acWJZWXFuZ0lwbm5tOVk4YmY5TkF6NndORzhEUHp0WHc0X195WDJvZzhmQQ?oc=5"
     },
     {
-      "titulo": "El riesgo país cerró en 805 puntos y cayó 135 en una semana",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Cadena 3 Argentina",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGExdW1XTXBFemQwSkZiUnJzTEhTa01nV1hCcnZLRlJEOS1IWTBBWVN3dkN1NVlDUTF2RUlON0ZFZFZLay13MnlpejdvRGZkUDgycDM1SVJwemtqRXNpc1dpNVpHSTk0WVJBRTN1MXlleUQwejBoLU5EVXdkQzd2aU53RF9RSGpMNFkyZUc0Q2xEb0dkU3VXMTh4Y3p2WTM4UlNlUjkySlU5OTBqUVMySnh1OVVlMGt2U2c?oc=5"
-    },
-    {
-      "titulo": "Dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre con el MEP y el CCL",
+      "titulo": "Qué necesita la Argentina para terminar de levantar el cepo al dólar, según el FMI",
       "resumen": "",
       "bolsillo": "",
       "fuente": "El Cronista",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDJMMUlWajBVam9vNGpkOUdaaHJkR0tTQzQySERvbHhrNVkwU1hDVUw1d3hyX1pGSEVRRkNNWUZOOVFWWmsyRHk4SFR4Z3E3ckZ6cXRFbktzYXZxMEYyNHV3WWhrUGRlUjBaWl91Nld5clgyZWoxNC11RUNPeUZNd2Etb3lLeUM2OWJGYWpjZ21HSHdnak03VFFoWW9OR0JhX3RZMzc2S1JNanZIZ0FtNjZRMldjLW40cmhSSjJQZ9IB2gFBVV95cUxPMjBYbHJHbjRIRjNZVjhqWk16MldmTnJ3QnlGbVBzZ2lLTG9QT3cyUElFSzFjX0VwTHpDdm81akpLUDhJaURYcVAzdzdSdUpXbnp5VlVYOVV4MlhrdTIxYW9kVWh1eDNfOTVEUEx1U1VFTnFpVHpfWE96SHBTMWFqMi1QcnRfX2RRSWcwMUVpWFRIOTk4UlZVaHBDS0ZMSkUzRzJjY0lzbDJXazVDNDloVHJ6SUpaZTdhRFBKbFkwSFdraHJTVUdFSXg0WEtwc29CcjVFdk5BSWJiUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY3pra0QxX2U1SjdSeHlKTjlOWU81MWd2STdBUGNiZ3FWLTNVbnQxWG14aHRCMUU5OExOMDFjVzFlY0ZQaVFGYjJ2U3U0dk5DUjIya2tQNHF2RUxINFl1RDRZUjA0cWs3V3c4T2JQMTBPR1NqOFZrSmotYmE2SzVleFNsak5ERjY0M0ZkSVZkXzFnLXdpSDFIcmNFWG5JbnZRZnM1eXl1NnNFU2stbzNNWFNQQllSNGkteHdGb19QWUM0dlVEUGc3MkZvYXFJWFlFWS000gHuAUFVX3lxTE5HTVlmQ2VrUmdVem5WZHRfYzFlRzJxZ2Y2N0t0Y0lzTi1KWVctU0ZRcDBtYURSakZLSmJKSlJHSTdfLVdpc0R6UzBJX3FEbW92WGJhNFBsZ29tYm11N1NuODNaSDYyMHkyci1lQ0V1TzVWSlFHUTRBNXZyTUpENjZfSUhFc2ZhNk5uaGpFeUl6TmxjcHpFNG1IaXRGamNLZUk3b25ReWhyTlVHUmtISVU4T09MYTd6LWhqTmtMS0l3T1pMQ252bHd5a3hfcDVKSTFxNzl6Sk82WGQ5OF9HZjNnNTFpMmtKbVowYjlJYWc?oc=5"
     }
   ]
 }
