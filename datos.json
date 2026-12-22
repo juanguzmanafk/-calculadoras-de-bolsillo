@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-21T02:42:01-03:00",
+  "actualizado": "2026-12-22T03:44:43-03:00",
   "dolar": {
     "oficial": {
-      "compra": 1600,
-      "venta": 1650,
+      "compra": 1605,
+      "venta": 1655,
       "fuente": "Banco Nación"
     },
     "blue": {
-      "compra": 1670,
-      "venta": 1690
+      "compra": 1685,
+      "venta": 1705
     },
     "mep": {
-      "venta": 1661.3
+      "venta": 1672.6
     },
     "ccl": {
-      "venta": 1748.2
+      "venta": 1762.4
     },
     "tarjeta": {
-      "venta": 2145
+      "venta": 2151.5
     },
     "mayorista": {
-      "venta": 1625
+      "venta": 1628
     },
-    "fuente": "dolarapi.com, 21/12/2026"
+    "fuente": "dolarapi.com, 22/12/2026"
   },
   "riesgoPais": {
-    "valor": 805,
-    "fuente": "JP Morgan vía argentinadatos.com, 21/12/2026"
+    "valor": 785,
+    "fuente": "JP Morgan vía argentinadatos.com, 22/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -83,52 +83,52 @@
     "fuente": "INDEC vía argentinadatos.com"
   },
   "plazoFijo": {
-    "tnaReferencia": 24.15,
-    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 21/12/2026"
+    "tnaReferencia": 24.25,
+    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO MERIDIAN). Los bancos grandes suelen pagar menos.",
+    "fuente": "BCRA vía argentinadatos.com, 22/12/2026"
   },
   "noticias": [
     {
-      "titulo": "Information about the structure of financial institutions",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "BCRA",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXpZZnE0ZHBjRmxpU3hZVTlObGNhYmthX3RLcGxDUVFZRGEwVkVJUGgxZHJwc19taG9pMHlXdFdrWC0yQm5sanVMSFl6S1N6MGtJd01jTlpEdDNGQXVaOGd2UGc3dUs4NWhmMWt1Z0lIdFZYNmNGd3Q0bDcyd0VtWGtWQk8tYUw1aEc5eFBLaU8wRVN0UTdyVjRSbFRGRkZLTTQyZGdFcXFtRmFHS0lZYw?oc=5"
-    },
-    {
-      "titulo": "Dólar e inflación: qué espera Citi para Argentina en 2027 y por qué descarta una devaluación brusca",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "RoadShow",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVFlZVkdrcFRFU3N2bkdsbHViem0zZGw4UFB0TXlfb3VPTmEwazF4Y0hGQzFCVndtZzZPYXdXSHRlTHB1QTZPU2RoYkNJRzdaOU5kNkxFQ2NleUdtbjdVY3N6MERlYkdKeHNqQXJtWXJCNjV0V1VtUUtVTTFnMkk3cG9sT2I4UW5MalhtZHhhXzAtdDRhLU1vcEpvZDU0cGFuR0dKdEtqU2lyeFhNNFBaUkRFRDctaUxtVVpCYkMzS1ZEbFV0V1E?oc=5"
-    },
-    {
-      "titulo": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "La Nación",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0NwQ2R2N0t3NUM5WFRzcEplc2pqYm5UbzR3eVQ0MnVzZ0Y3THhkNWdOY3BZZURvbm5TTDIweV9kdTlZekJxYVlvbHpmelN4UWRDeWNfRTFYQ3VwNTNndzFIbWhrRmtyNlpCQ1JDa0lBREhHTTFEeG9vMFJneGpGSktPejlUUEJTMm12czcwb2toR0JMcmNFek5VOG1maERkNjhtUjNnZTNqY1JiUFFZSEdndFBscE0zQ2ZtMWx1d3RvczJRd2ZJd0d0UmhncnhZTTF4WXZIc21iZ1gzbVFv?oc=5"
-    },
-    {
-      "titulo": "Baja el riesgo país y mejora la deuda argentina",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Identidad Correntina",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU1Ga2tmdWVqUm5qaUlNN3FZaUlraFhGSUstNUFxVmFFQVFrZGJpZDgzQUVRVkRZNkxzbUtDOU9LeDVWTmJjSE1zY1JZSUVVNVFzUUltSDdya282YncwNXE1S28zbDR6SThwVXRON3JFSXJNc0RBd0d4OUFSZktuV3duN3VJVnRyMkp2M2F1YnhXeE5wV2x5VWtPbF9scC0zRDJYelhn?oc=5"
-    },
-    {
-      "titulo": "Abren convocatoria de empleo para el BCRA este lunes: quiénes podrán postularse y cuántos ingresan",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd25yZFV2d0xhTVRQWVZzSTdndUlCbWhrNGZpMEV6R1U3aWtCTjVYSTFhYjVrSlpqLXg4SkkzaGN6YjdJNlM0RTBfYkRNYUZ0TG9jSUN4WmJ6VzJOUUpYc2J4cWxTSy1wU1h2aGpoNTMxMHZOQUppU1MzSkJxTFI0XzNMMzExdGpQMjE2SGx3T0l1YUdtMG03TVowU2h0cWZRcjk1SFlET0h2N19iTnhwZUtOZ3VGZG11dHd0b1ZRT0RNcHp5T05NR25VSUFHXzhVWDZOTUpwck5rT3U1?oc=5"
-    },
-    {
-      "titulo": "¿Qué va a pasar con el dólar en 2027?: el superávit comercial y el swap con EEUU, dos barreras contra la presión cambiaria",
+      "titulo": "Volvieron a subir los bonos de la deuda argentina y el riesgo país cayó debajo de los 800 puntos básicos",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQmJNNlg2WDB4TDF0TW5YN2lxM1ZNTXJSOWRaQ2h3U1EzWUNXX29xRVFramVKWGZtX2VCRC1qVmhRZDBXY0JkMjNrQm5uSDlORGF1bVpzanM3blVQbFJ5emhJMHAzNWU3QkhFS2pRUEF3RF9wajZ4b0VjalVMT2p4TEtkVlAtNG9KQTFhdFNoYmdrWU90SGItVC1OX2JRLU1ETTBUTHpMSkxhZUlIa3dnSzBKcDk3WUF0ZFlnaFNUeEw3c2t5dE0tbVp4Y1BodGI1blhOOEg5S0t1Y0FYV19UUjNFa3BrOW5Tc3dkV1Mtb2VUcUhJeHfSAZACQVVfeXFMUDlHNm4zUlc0ZzRQVUp2TS1Ncms4dkZFY2pmMUZWeHNQeEpjWkpKbk5iMGlCdTZnVk9WR2NsMk51c0haR3R2MVVXN2otcXo5UnVIcXp5d2pIOVBrNFk4ODQwS0pwYzRKVXlIaGptVGUwOGVrLVpTUndaaHF0UlNEbm9SRnpPSWRTc2o0ZXoyaTQ1SmhYZDlDck1wajFBNXdEaGVtQ3dSMF8tZUJoS09WWlo1MThpSVBYMzB5SEUwMHllbkMtN0dPakJmYVBQcGZjU0xfMnhza2NyLTR2UFlhSnlBeE9xNXVCZWo0LUhadFRFczljbFJ1REIxVkh2MmJndmpZb2NzMmgwb1JNZVB3M2k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2p1Q0pSVHNCdnZsLUVNcjhkUkhrQ2lPN1NwTVI3RFc0bTY0Z19sQTRmakZsc1RjUjc5VXlUdFc1cHJlUFI2OHVFbmJMLWdWOGVLYjFXSTkxM3BCZzRfMXJtY20ydzR5RVpidmdaWVJoYnVjQXRPTGRsZllmUnpMZTF3R21RZFJhTzRrSVN2WWRndlFxYXB6Mzg3QUxyUVRIOHdCY2wxUURIclVCX1AySDdQMkZaVjNvS1pjTFJoMHNCbmdNWjdIV0tIS0FwZkFOMHZkdmdSamlyOUd0dGUw0gH6AUFVX3lxTE9sOFpiT3NObGN6TUN6OWZUWHYwSEZReTNSTWQxai1RQXJ1Qm82Z1llUmJiMy05amVJX0JyYlZXc1I5b2YtVlVXRHY0LUdOLTVjSmFtZWxKUlNCUHRNT1FDdjdjMTl6dXpybnVhWkJ2ZGh4U1MtNlJNNnBCVl9UeWxPRUE1d1Zma0ZlejRvUzZoa29JYUFlY2VHcmEzQzZ6Y0QyTXpLM2tvRGdBNE5RS3JEeVBUYjFudDkwM0NXei11MFVTNVZlcG90S1FQVTNnOEN0VzZFeDZYNFRWVWlVQV84UFlsaTVvcHpsVVNhdkNzQ1dULWdlYU5HU1E?oc=5"
+    },
+    {
+      "titulo": "Argentina: el riesgo país perforó los 800 puntos y los bonos vuelven a subir",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Alerta Digital",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc3BqQ0FRN0hpWFM2LUVqcWNXb291OVVwbmJDV0F4RllJd05fWGtsT3hEby1mMmZRQ1VBcThJdVdhZUFJX1NMZnZSSlU2dExfM3ZCQllhd0Jnd3VaSEZuVmFhTFhzMi1WblpZV3NkQWt5MnZFN1I0MkQ5N3B5aVBvQmNBNk9OUENNNVJQajhNN3pYVzNoTVh4OWFWVGp0TS1LYXNUeGdHaDgxWWphcHdWajUwbkRlcXJCWTE4TlVmYkpNR25QUHVOOHZRZ9IB0AFBVV95cUxOc2ZaaER1VGJ2WEg1d3UtcTV5Tmx1ZVM4NU1pbDIxbzdicVN6aDZrVmg3QkIwbXA0d0JnQ2w1SDRwdW9VNUZ1Y1dYUUFjRlhsUG1OYU56UHNwd1hWQWFqczl1QWxMeWRNUlN6aTlKTEFfQ0FfYmt0VjV1N0dNeE5KS3lGVU9tcnItaVRFVG51ZVJxQ2tNSXQ0SHNWbVNRN2VlVzN3U2ZZRFBwUmRVSnhVblJiS2NJckticXo1WEh3RFJ5VHhpaXJtcHdLZzJGX3R6?oc=5"
+    },
+    {
+      "titulo": "El BCRA abre 100 vacantes para jóvenes profesionales: quiénes pueden postularse y cuándo es el examen",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMVgycmc3eXpfSjVUSmR3REJnT1VvcjRYX2tUNUo4MUIwYTRtYldUN0ZzeG9yT0NqenlWNVFqTVFxNjJjVVZzMDB0YTBCLXBtYXRwT1JiQl9QbTRpWVViOHRaQW5VWnN3RmtkOVR1SDJONXRNUmRraXhTbkFqblYyYjJoakY1RnVPS0t5d1Jyalc0R2hWWFhMYVMwbm5Tc0Y2bUVodWtKNGR0RWg1U09FOXVHTE5OTlNkTEVUaC1BVjFFX2cwREtWaUpmVHRfMXNPc2NQUHRBMjVVVVVlZUFQcW5hclNtS3ZLcnp1QdIBgAJBVV95cUxNSHliLVNZQm9tVHVMcjVYbDVodVFsWWd3VmJxX3VJV2V4MVIwcWNOZjdmbDdUV0pGdXkwVldCSEtiel90VHBydGFRS0MzczlPN2FCT2hKMEppY0hrTWFJZ1Z3aWZtZWNURVNJRnV3cm5pM09ZWU1oMTN3NEozNFRlWjc1cE5XeF9ud1Nzdi01bnpjZ0RCQnh2MElvQnhtR2l4c0J4Wmp1QndjUjRwWmlnRGdZQzRhQ0hkclJRSFdSTHUtSGZOYnNpeVZGbldJc2JkeDY0NWFhZU9zWFF6OG5lMEhMemJwanpCM0RieFJGMXl0SjNfR1h3Mm9UOUtOc0JT?oc=5"
+    },
+    {
+      "titulo": "El riesgo país perfora los 800 puntos gracias al rally de bonos y al reaseguro de los dólares",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "A24.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWxhU0FSNm1KMXg4VFowS2FwQzZWZUtYcjFoQV92Z2hrVXF6clNBMlUzbmdXeXpreUxEVHdQVzdZbEVrVXg1Zkg4eGxWN0NBbnRhWGVHQS11clFRREE0N2RLNnV5eFZqMTJHM004RDZubks3ODdCRzlzbU0xY09yMmVad1A4Xzl1TGRjdGlmSnoyTGZkU0drUzVnRVFpaWhpVmVwS3FUaWFaalNOLXhWeXlmbUIwLTZRdHlWZlcyM2pjNWvSAcgBQVVfeXFMTUxQdkdLcDRhM1dfUTcwXzFUZm9ERThtWTVCSGNPR0ptcFpBX3dFbmpqZll5aWpZVG5pZmJ1Tmx1ZG1FZTNvSy15OUllMzU0aXpqZHpWVUZ6MFBfRm9wQURVN1VkSXo2SEYxR1BfR2NwdmM2bE82aG1IUThyV053M21YZmxyemdLYlBXaVN4WlRvVEhuSlBmSXJHUGlabm5pU0xnRmNfQ3hkVGEtQlRMaHI4QnV6enVNbmZOajBjNmFMc0pBS3NaTVQ?oc=5"
+    },
+    {
+      "titulo": "¿Hay bancos el 24 y el 31 de diciembre? La definición del BCRA sobre la previa de Navidad y Año Nuevo",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "La Nación",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVVFucV9oc0lCOS1fcGpqei00b0FGbmdiQ1FuT0l0R2l5bVkwZ2VUNGxpMmxfV2JwaDJZMlpKVjZtVDdRUUVWTXFxWTI5Uzh0QWVYWmtuNXBEakRaZTRweU5iNVJhQWI2WnBYODRuUW1XWHYxcWhJTEc5S2tQUHk4MnNLWlZ6VWxFLTQtQ1ZJZ3I1Nm85aVptVFdKY3NNV3BKRWhXTGQ4WGxFcmpGUVBTUl9QczlnUkc1Wl9DaGVpVTgtY1hxdGFpTWlxSjVfUV9KTmFUVHRqMU1teWJfZEEwcjFRcF94d2pCMHc?oc=5"
+    },
+    {
+      "titulo": "El BCRA refuerza su liquidez con el swap con Chino",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Radio Nacional Rock",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmY0dXZGVkZ0cExLTnR1VFRtR3RqSlZBaE9jLXppbjk0WXZGSnZINFRaWHZnengxT2JWTmFNaXpNUWhGM3ZUaEk2bndjUWpTWm9YU3ZWM0ZlZEhGcUNidHM4aktUVVZyNk1QSmJBcm9kQ29ld0Fucm5rVjhwVTFTZk1zeWc4V3M1Rkl6MQ?oc=5"
     }
   ]
 }
