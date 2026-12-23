@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T03:44:43-03:00",
+  "actualizado": "2026-12-23T03:01:32-03:00",
   "dolar": {
     "oficial": {
       "compra": 1605,
@@ -11,10 +11,10 @@
       "venta": 1705
     },
     "mep": {
-      "venta": 1672.6
+      "venta": 1673.7
     },
     "ccl": {
-      "venta": 1762.4
+      "venta": 1757.6
     },
     "tarjeta": {
       "venta": 2151.5
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1628
     },
-    "fuente": "dolarapi.com, 22/12/2026"
+    "fuente": "dolarapi.com, 23/12/2026"
   },
   "riesgoPais": {
-    "valor": 785,
-    "fuente": "JP Morgan vía argentinadatos.com, 22/12/2026"
+    "valor": 793,
+    "fuente": "JP Morgan vía argentinadatos.com, 23/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -85,7 +85,7 @@
   "plazoFijo": {
     "tnaReferencia": 24.25,
     "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO MERIDIAN). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 22/12/2026"
+    "fuente": "BCRA vía argentinadatos.com, 23/12/2026"
   },
   "noticias": [
     {
