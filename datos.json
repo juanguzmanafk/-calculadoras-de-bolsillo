@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T03:06:16-03:00",
+  "actualizado": "2026-12-25T03:00:37-03:00",
   "dolar": {
     "oficial": {
       "compra": 1605,
@@ -11,7 +11,7 @@
       "venta": 1705
     },
     "mep": {
-      "venta": 1663.1
+      "venta": 1928.8
     },
     "ccl": {
       "venta": 1751.3
@@ -22,11 +22,11 @@
     "mayorista": {
       "venta": 1629
     },
-    "fuente": "dolarapi.com, 24/12/2026"
+    "fuente": "dolarapi.com, 25/12/2026"
   },
   "riesgoPais": {
-    "valor": 792,
-    "fuente": "JP Morgan vía argentinadatos.com, 24/12/2026"
+    "valor": 791,
+    "fuente": "JP Morgan vía argentinadatos.com, 25/12/2026"
   },
   "inflacion": {
     "ultimoMes": "Noviembre 2026",
@@ -84,51 +84,51 @@
   },
   "plazoFijo": {
     "tnaReferencia": 24.25,
-    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO MERIDIAN). Los bancos grandes suelen pagar menos.",
-    "fuente": "BCRA vía argentinadatos.com, 24/12/2026"
+    "detalle": "Tasa más alta a 30 días que informan los bancos al BCRA (BANCO DE COMERCIO). Los bancos grandes suelen pagar menos.",
+    "fuente": "BCRA vía argentinadatos.com, 25/12/2026"
   },
   "noticias": [
     {
-      "titulo": "El BCRA emite una moneda conmemorativa de las Cataratas del Iguazú",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "BCRA",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3JQSmJNYWlhcmhQd1k3UENtZHV2TWFIR3psUWNmdXZVUHNVcHAxTzVxcHd6Sl8zOUMwTlBHQ0pwemdELWtzbUx3TC1lWDJHVnUzVjdVN0tCdXZDVTVFUGZRQkRNY0llS01OVllsTlVtQjAtMlc2d25FM0kySDFsWQ?oc=5"
-    },
-    {
-      "titulo": "El BCRA lanzó una moneda conmemorativa de uno de los destinos más populares del país: cómo es y dónde conseguirla",
+      "titulo": "¿Atienden los bancos en las fiestas?: después de la polémica con el gremio, qué resolvió el BCRA para el jueves 31",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQU9wUDVtNXo3NzI5d21VdGpuUzNyQjBsNExiUWd2OHpkVnRSbXE3aExVNC12ZTNSMmFleEM0cDAwQ282ZGplQi1NVlNJdHBmajhyVHphNXBROTRiMXZWSnVKbV9KUWV4ZFdleUU2YVM5cG95VTVBcUdjU2JoZ3liaW92enVBeDVXQllBZ2JvUHdwTDhtUFdmbFFwUWlmcnVjWnBWSlRhSTJheThQYXdXQk1qWkk3UXNNRGxCcDhjcUJMVkJTcTNScWhDQTNWNkhHcjNPVGZfbkFPd3c0Q3Z1U2Y2b1J3X3hudDlINWp30gGIAkFVX3lxTFBfSWxYaGZVdU1jOTN3eHFkVERFYi1fT0hrR1BIQnJLaktaVGhwa1hTUlB2LUQ3RVN2YVozeV9NSjg0R01PYi14cmFrSFk5TFNjT1FTb3dTMEdYVTVOTFBOa2FNWXJZWm02R05ocXF2YzVVWHp3alc2NGg2SklzNHV5dWtHSGMwWUYzWkkxaDFkVWFldkNpX1BvU1FXOUwyNi03TDhyd2NLX2lpX2ZxYS1aOV9SSEo0SU91cWJlRk5aaGRQUnRGMjlQRHctWUlqanlYMXk0bFNVY3BqbERBYmdva2lNRVpRZ2Q1X0o2UVJ3NFU2el8xMFZ3b2pDb0FhRy1ZRWpGZjRINg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGt2M3FwUFVaNlBMZWRQeC1IdzVBRHpBZXdhQmZXRnhGVUVhMlZfaUdPT3Y3LXdfdndaLUl6Y29iUlpqMFJaSVp1eEtOckRyLXhOUlE5ZVBhWFdZc1k2ZlNfZm5ob3dYV2J0NG4zVElFcUJJQjQzRkZSeFV4cENKemJOdW1ITTRNSF9HOG1lX2xGb2M5alhUVlJrZWVSUnZfZ2V6Qk5UMm5VV1RBeGdyS3VXOWxadFBaSU94XzNmVV9XMERWYl9idWFJc1BDZTBSYkkwamlzQTVjamxLdWtxUWkwMDB3ZjlQWnNF0gGGAkFVX3lxTE9sVFRuWktSd2haeVZkd0dkZ25mQ2FqeGgxbThzcUN4VGt4UzE1eU1jTThwelZidkdqS2QtRTBGU05MLW40SUtKSnQ0N3Rid1pQZHJoZzVwcTBpWEgtZHNqTXVRUjg0TVk5cC1lZUhYWlNQcEZvaktyM3pmeHk4ek42OUswVUFFTDZCRTZ4Y1pmMWoxb3RyZi0wZTg2anNKTGM4bzJ5YjlmT0NDcUd2QVZBVmdJSDFXdTVndXZJcTJ4OEZ6SXNIRDBuV1VnWm1LZ2tMVGltdUFBdnRMaUdBVDhXMFpXektBdE9EV0hmY0NoanVMZ1U2WExnNFJVbDBGUE9nMzRWaEE?oc=5"
     },
     {
-      "titulo": "Alertas por fallas de seguridad financiera en Brasil y Uruguay: qué cambios hay en Argentina para bancos y fintechs",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Ambito",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVI2eGxKUWJkVGtrclZTLWZRSGZ4d0VxTzJIeE9SWE85bUxISHNPbDE3X0RvU1VXa1p5Y3NXai1EcjgyNVdreE4xbkR3NTYyWkhVd1RMUlZraHo3MlRyNU5Zc2RESGpxbWp4SXVmRUZnS2RuXzVncWktLW9iRWp6VzVXTDhveTRRYndvNDlldnlRVU5leTFOdlFEcEVyM1JEZXRNRTFpUTJQSkdrMURGeUwyZlIxMkRfYmxQMTduUGktS254dEd5WEtJY2FiZzQzYTBv?oc=5"
-    },
-    {
-      "titulo": "Aumento de prepagas en enero de 2027: cuánto suben las cuotas y por qué superan la inflación de noviembre",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLWRTNVVyM21uNkdlMjljUW9Kbnd5c2VPNV96Qi1CaVNKdnZCVGhkSlQ0bEtJUUhBWVotX2pDRlBrN294eDg1Ti01aGU3eHg0eDQxVkxZVWpiVGJfcm45YkNUSkJRRWp4SUFlaFhSaW90SGxDNFExeHRQTjFWN0xRdWdmbG1uZHVIamhKbm5tQkwyMW5GbkxlVVlXSmR6aktEeU5Ucmw4c1lwZXQzLWpoMWx2UFA2ME1TTjBiX3VMWWU5TUJPMUduVkJ0N19mMFNqYS1jS19Lbk1IZW1UZlg2U0hGWEpmcVd4LTloMHZsdTRvUdIBhgJBVV95cUxOenMxYzd5Zl9BNW1qOUFMNnczNzFsNlczRVAtMEFmQUpGX3VLSVpKWmVFeklRRk1iZ3JQUFV0MWhoR0U0SnNteVJWa1JTalJPQjQxX25SMWcyazdIYV9qUUxUR1NGaVh4dGxJVDNnZ1pyQ013TjlvUUdPUWlCcXB5WXYtb2NLM3ZpSmplZFRpQnYwSmh3enl0YWhyX0dJVjJhZko0MXVjeVQ1WUZLUjI4YThqazFrWmh0c1RmRGNuYlZjQ09GMGI5UUNPa0M1OFYzOGQ0cTlBX1JsSzluWnBxSi16Qm5tWnpIUHNoWGpQRDc1eWVxRXJkNUVNS3JvekhmNnA4aUh3?oc=5"
-    },
-    {
-      "titulo": "El BCRA emitió una moneda conmemorativa de las Cataratas del Iguazú en plata 925",
-      "resumen": "",
-      "bolsillo": "",
-      "fuente": "Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2pHZEhUNnM4blo5VEZ3RGFoMk1tUjZUdVo1TDl4SGp6TUEyV1E1MUc0NFJWNGxuQ3VqV2pEZlJBbjFaMmVhRHlYQzJYOHFyaGJlODhqSEdEbmNCbnhUeFpZNG9qUVdnQzFIQXhSdHgtSFdBQUdfTkxLdzVINjR5Z1pZbk55ZGNDQ1RZbGFHQkdvQzRuRFJGRDRsMlphcXFZYk92S2NoNlhLdmxjMzUzb0lxSnMtZnFtemgtbWRjbXhBdXpmTTYtcDQzSDJJa2JtRktuT1IwbDVfMXdwcUNz0gHuAUFVX3lxTE1FMElEaG51SnJWU2VLbllMQl9TdnhPeHZ4MHlNQ0YydkVCM3Bxd25ySDRxQy1jLWpZVlRoem9kc1pvY1NXX2J0UEhuZzZja2tQOHRYcEtaMWRPdjV0LXhMVUhzbEFZTzRpb1JBdE9QVGJPS2VtTnFlUldZOHk0dDNiNkZBRVRObG5lSWh1a05ySWdVcndURnQ2bGppalFlNnlxNTVFUF9aalhWcGp3WFR5UEpaX1k5dWlxeGloX1JielhubHRGRTV2QkFkTzF4eXN5d3hmRVF5Mnl1YmJYbWktMWpSUWg3bEZEeW9sbGc?oc=5"
-    },
-    {
-      "titulo": "Dólar y riesgo país hoy: cómo cerró el mercado tras los US$120.000 millones que anunció Javier Milei",
+      "titulo": "El Gobierno cerró el último pago del año al FMI, mientras que las reservas del BCRA quedaron en máximo desde 2019",
       "resumen": "",
       "bolsillo": "",
       "fuente": "Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX1B6UWI2a1dmUW1DRkRUcE5vaXRLU0NlQmZETUJ0d2VhN0dFRXRQSlVtMTdMYmNMdzR5eUFLbGhPYVlTZG5OVk9YT2lTczNDNWhRalpZTmNZM2R1YmtHTkVqcnVaaUhoWWJaX05PNy1sREJVRXMxMjNyeXpFWmZTNmlaUnRvRVZveHdwUTNkWDVqd2l0N2JaZGRjLTFuelFkb2M5TnJjY29hWEEwYXB2cnlqajd4N1BYcTFkS2Q4NlhsMzEyVUR1RTBfLUNrTWV0RlNocFhDejVkV1hURjJLOF9fUVRiYlFMWmotanJZd9IB9wFBVV95cUxNN3JIZWVTZno0M3lTUlUta2g0WlJBQXlJMVNmblZ1RkJpMzZJSnRwSE1CU1NJQTVlcnFLZ2pDaHNUcmYtTzFrQ1pSWUVhWXVnQkpIM1FoUFlkTG5QVE9VVy1IbGNVSmcxdGxIdUFqWGoxemh0Z25kZGk1NG1weG95WG9xMHQzNkljYl9pZDFIWGl2MldEQ0dIYnQtU25DNnNWTjJpWXNEajdFVGdCbHVETTVkOEpBU1hOWGFUSkE5NlVRMXlnTmdqSHZaa0hMVzViYkk5ZjZOUVZJanJPMUNzcVlBUjA4YTFYOVV3M2Ytd3VHVmtIMzU0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFg2NENPdTVacE9hbFJVUFlNNmdZRHFkbXVMRzF2YVBVRE1yc0d6QUF2SE5RdEtyem11Tm9pRHJ0cDVLUTJxeGNzcEV4VUsxbkFyNnZVVXVpSnVLY2dhRXdocDhnWXA1bmVueXBnOFhOR1B5WldzTFp4ZjJoN1ZSd1A3Q3FjRF9ObVY0VDEySHNNLXEwb2Z0QjZTZ0ZmVWVLaTh1dzBMOTVrTzVnSmVaXzFjanRVYmptdUloaENHUllkYnF6RVlGRWw3amxfN3FhZDdHc2ZhRTR6SGRwazgyQmpBck_SAewBQVVfeXFMTk5MczJvaTAweU5zcUlYbnUxTkZ1MkczR3FMcXBFTGZVWUMzV0hTSkNhQWFDeWM1ck5DY3JMYUhSR28yY3ZyR1loanJfRWtUQ1FvRlZUMkRfaURCVTZRQVBSZGxxbEJCZV9Fb3R0U0dkUFFVNzBMLVN3UWF5dTV0Q3lWdWdKRW14YzN6U2I0WU5ieXI5TG5xNHJCOXF3c0NwazdQNnp3QlplUG5pMVhidXFvZlVJTFYxeVYzV3V2bnVkcHQ2OTVtZmxfQ28tUzNwbjIwNFNZcmhiZDA4UFQzdGE0QVhxdnc4OEgtVlk?oc=5"
+    },
+    {
+      "titulo": "ASUETO EL 31",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "La Bancaria",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oOTFwWWhveHl6ZUZ6R0hGSThnUjNqbTI4SGRLbTA1NUhLbHpNeExnTlByeE1MR05abFpVTUhoZnpyNFo0XzhJVzF4N1o?oc=5"
+    },
+    {
+      "titulo": "Cómo finalizó el Riesgo País de Argentina previo a la Nochebuena y Navidad",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "El Litoral",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQTNVM0gyTF9ZRHFwcmFEcURQSllWYWVQbXhCTV9PbHNLNTdQZFF2Y0JBUmN1ekZWdWtWbTRraWlhbTBVZnhsTlBHMVQySFdPay1vNlJtYUljMXJ0Z1Y3ekpMTHZ2bEI2SXZjSDNCQ3NKTy02UkdQSzBOSHRYNTI3TVVlYlFGaVNtUjJzRjRXOXpmbFZEMW9OOEpqTmhMVXVtUGRlT2ZvcmFoV2RURHNJUGw0cERLS0RYX2F1WUZNY1N6RTQxU2diVUpXM0k1d1AxYjFlS2MtdDRONGFRRDFMMzVLQndDMTEtdUE?oc=5"
+    },
+    {
+      "titulo": "Las reservas del BCRA cerraron cerca de los u$s53.000 millones, nuevo récord desde 2019",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "iProfesional",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDJOcERyY0VhNGhic0JOQW1HcTJDMnhuWFFmWERtY25NanBHT21VOWRQa0JGUHNSQzIyc296cE5wTldnZEM5QUMyekFMcDVObU5RSmVjRjlKZzAzWVJsakpBeUlnejlnSjdCdEw1M0VaQmR3STRxZzdodC1WNHlLbkpnRFllS202b2JjT1N3TjFiWkk3MWJ4Q1FfcWdaMHZrWjNVdXdZZ2FfLW1SaTVGNVlwdzFLT2E1S3RnSzRBbmozZjk2aGc5N2hWRXZrekNs0gHWAUFVX3lxTE03aEY3MXNHbXFGbGNDQXFGcm1udGVUWV8yekJpVDhrcGdPM1VJS09XQnUxbHo2bWZ4eERzVzI5bERRMTVkM0FaV3o0SzZmMi1uWkp2QzkxUkFzNVVRUVZmbGM5N1l1RzdOUFo1OG56VFFQajZFdG0wVW1Zc19nTGpIaG1rV1pPUTREMlZSZU9IckNzNmstX1JkMmpNd1dEU2V6RHpPa25CbkVHSm5ONzl6OFZOZTRkVTRxQ1puQ2ZaNkFEd1c2WUctUkVUV2I2UFhtVm9wNFE?oc=5"
+    },
+    {
+      "titulo": "Después de un reclamo del gremio, el BCRA dio asueto para el 31 de diciembre y no abrirán los bancos",
+      "resumen": "",
+      "bolsillo": "",
+      "fuente": "Clarín",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUV1UmhzUVVMRmFhTzBWdmFYdUo4Z0kxelVTeG00UlRFSnV3NmVTRFFBenJCWG1GOGVRMEtTSTBFemMxQmQtODVxbTRLTTdhdkZ0SHZyTUh6aDlVNXh2T1JZaU8wUnhVRnFpX3VJWng0NUpBMEFsSUQyX3FCYk9WeFhHMFNyUWMxSExnOGdtOFM4RHZJaU9HbV9Oemg5YWx2WHBzZmdsckpySHl3S3RUWF8zOXpqOWc?oc=5"
     }
   ]
 }
